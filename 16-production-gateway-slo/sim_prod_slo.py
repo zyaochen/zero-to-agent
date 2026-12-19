@@ -2,7 +2,7 @@
 """Production LLM gateway, SLO/cost routing, multi-model failover, quota, and 12-item launch gate simulator.
 
 Covers:
-  1. routing: Full Frontier vs round-robin vs 3-tier semantic routing + prefix-cache affinity.
+  1. routing: Full Frontier vs round-robin vs 3-tier semantic routing + prefix-cache affinity vs self-hosted MoE.
   2. failover: Direct retry vs dual-region same-tier vs 3-tier circuit-breaker failover during outage.
   3. quota: Unisolated shared pool vs 3-axis (TPM/RPM/daily USD) tenant isolation under 8x noisy burst.
   4. checklist: 12-item production launch checklist (G01-G12) scorecard across 3 release candidates.
@@ -97,7 +97,7 @@ LAUNCH_CHECKLIST: tuple[LaunchGateItem, ...] = (
 def simulate_gateway_routing(
     monthly_tasks: int = 1_000_000,
 ) -> list[RoutingRow]:
-    """Compare 3 gateway routing + cache-affinity policies across a 3-class traffic mix."""
+    """Compare 4 gateway routing + cache-affinity policies across a 3-class traffic mix."""
     # Traffic mix:
     # - 45% Simple (classify/extract/lookup): 2 turns, 8k in, 220 out
     # - 40% Standard (multi-step tool execution): 4 turns, 16k in, 420 out
@@ -151,7 +151,7 @@ def simulate_gateway_routing(
             weighted_cost += share * c
             total_in_weighted += share * turns * in_tok
             total_cached_weighted += share * turns * cached_tok
-            # Model 1.35x tail factor on complex / standard for P95 approximation
+            # Model 1.25x tail factor on complex / standard for P95 approximation
             latencies.append((share, lat_s * 1.25))
 
         eff_hit = effective_prefix_hit_ratio(int(total_cached_weighted), int(total_in_weighted))
@@ -294,22 +294,25 @@ def simulate_tenant_quota_isolation() -> list[QuotaRow]:
     # - batch-etl (P2): 200k TPM demand, guaranteed 250k TPM, $70/day budget
     # - runaway-bot (P2 noisy neighbor): normal 100k TPM, suddenly loops 8x -> 800k TPM demand!
     # Total demand during incident = 1,600k TPM vs 1,200k TPM capacity (133% overload).
+    # (name, priority, normal_tpm_k, incident_demand_tpm_k, cap_tpm_k, daily_budget_usd, normal_spend_usd)
     tenants = [
-        ("core-prod", "P0", 350.0, 450.0, 240.0, 185.0),
-        ("dev-copilot", "P1", 250.0, 300.0, 130.0, 108.0),
-        ("batch-etl", "P2", 200.0, 250.0, 70.0, 56.0),
-        ("runaway-bot", "P2-Noisy", 800.0, 200.0, 60.0, 60.0),
+        ("core-prod", "P0", 350.0, 350.0, 450.0, 240.0, 185.0),
+        ("dev-copilot", "P1", 250.0, 250.0, 300.0, 130.0, 108.0),
+        ("batch-etl", "P2", 200.0, 200.0, 250.0, 70.0, 56.0),
+        ("runaway-bot", "P2-Noisy", 100.0, 800.0, 200.0, 60.0, 60.0),
     ]
     total_cap = 1200.0
-    total_demand = sum(t[2] for t in tenants)
+    total_demand = sum(t[3] for t in tenants)
     shared_ratio = total_cap / total_demand  # 0.75 -> everyone gets 25% HTTP 429!
 
     rows: list[QuotaRow] = []
     # Mode 1: Shared Pool (No Isolation)
-    for name, prio, demand, _, budget, normal_spend in tenants:
+    for name, prio, normal_tpm, demand, _, budget, normal_spend in tenants:
         served = round(shared_ratio * 100.0, 1)
-        # Runaway tenant consumes 50% of cluster tokens and blows 4x past its implied $60 budget
-        spend = round(normal_spend * (4.1 if name == "runaway-bot" else shared_ratio), 1)
+        # Actual served TPM scales linearly with demand * shared_ratio vs normal_tpm
+        # (for runaway-bot: 800k * 0.75 / 100k = 6.0x normal spend).
+        served_tpm = demand * shared_ratio
+        spend = round(normal_spend * (served_tpm / normal_tpm), 1)
         rows.append(
             QuotaRow(
                 mode="Shared Pool",
@@ -324,11 +327,11 @@ def simulate_tenant_quota_isolation() -> list[QuotaRow]:
         )
 
     # Mode 2: 3-Axis Isolated Quota (TPM + RPM + Daily USD Hard Cap)
-    for name, prio, demand, cap_tpm, budget, normal_spend in tenants:
+    for name, prio, normal_tpm, demand, cap_tpm, budget, normal_spend in tenants:
         served_tpm = min(demand, cap_tpm)
         served_pct = round(served_tpm / demand * 100.0, 1)
         wait_ms = 110.0 if prio == "P0" else (180.0 if prio == "P1" else (240.0 if name == "batch-etl" else 0.0))
-        spend = round(min(budget, normal_spend), 1)
+        spend = round(min(budget, normal_spend * (served_tpm / normal_tpm)), 1)
         rows.append(
             QuotaRow(
                 mode="3-Axis Quota",

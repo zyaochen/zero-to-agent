@@ -298,7 +298,9 @@ def scenario_strategies(tier_key: str, turns: int) -> None:
     """Scenario 1: Five compaction strategies on a 60-turn long-horizon session."""
     tier = MODEL_TIERS[tier_key]
     wl = CompactionWorkload()
-    print(f"=== Scenario 1: Compaction Strategies Comparison ({tier.name}, {turns} Turns) ===")
+    print(
+        f"=== Scenario 1: Compaction Strategies Comparison ({tier.name}, {turns} Turns, keep_recent_turns=6) ==="
+    )
     print(
         f"{'Strategy':<24} {'Cuts':>4} {'PeakCtx':>8} {'HitRate':>8} "
         f"{'MainUSD':>8} {'SumUSD':>7} {'TotalUSD':>9} {'Retain':>7} {'Status':<8}"
@@ -310,7 +312,14 @@ def scenario_strategies(tier_key: str, turns: int) -> None:
         "structured_checkpoint",
         "tiered_offload_compact",
     ):
-        r = simulate_compaction(tier, strat, turns=turns, workload=wl, watermark_ratio=0.75)
+        r = simulate_compaction(
+            tier,
+            strat,
+            turns=turns,
+            workload=wl,
+            watermark_ratio=0.75,
+            keep_recent_turns=6,
+        )
         status = "OVERFLOW" if r.overflowed else "OK"
         print(
             f"{strat:<24} {r.compactions:>4d} {r.peak_context_tokens:>8,d} "
@@ -327,7 +336,7 @@ def scenario_watermark(tier_key: str, turns: int) -> None:
     wl = CompactionWorkload()
     print(
         f"=== Scenario 2: Compaction Watermark Sweep "
-        f"({tier.name}, structured_checkpoint, {turns} Turns) ==="
+        f"({tier.name}, structured_checkpoint, {turns} Turns, keep_recent_turns=4) ==="
     )
     print(
         f"{'Watermark':>9} {'TrigTok':>9} {'Cuts':>5} {'HitRate':>8} "
@@ -384,7 +393,7 @@ def scenario_sawtooth(tier_key: str, turns: int) -> None:
         watermark_ratio=0.50,
         keep_recent_turns=4,
     )
-    print(f"=== Scenario 4: Sawtooth Cache Trace ({tier.name}, Sampled Turns) ===")
+    print(f"=== Scenario 4: Sawtooth Cache Trace ({tier.name}, keep_recent_turns=4, Sampled Turns) ===")
     print(
         f"{'Turn':>4} {'SW-InTok':>9} {'SW-Uncach':>10} {'SW-USD':>8} "
         f"{'SC-InTok':>9} {'SC-Uncach':>10} {'SC-USD':>8} {'SC-Cut':>7}"

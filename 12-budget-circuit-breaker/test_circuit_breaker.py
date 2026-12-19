@@ -49,6 +49,46 @@ class TestCircuitBreakerSimulator(unittest.TestCase):
         self.assertEqual(tiered.normal_done_pct, 100.0)
         self.assertGreaterEqual(tiered.complex_done_pct, 90.0)
 
+    def test_hybrid_guard_detects_three_step_cycle(self) -> None:
+        # Pure A -> B -> C -> A -> B -> C cycle with distinct obs and positive progress
+        # so ONLY the period-3 cycle check can trip at step 6 (not exact_hash >= 3 or zero-progress).
+        actions = [
+            ("edit_file", "step_A"),
+            ("run_lint", "step_B"),
+            ("revert_file", "step_C"),
+            ("edit_file", "step_A"),
+            ("run_lint", "step_B"),
+            ("revert_file", "step_C"),
+            ("edit_file", "step_A"),
+        ]
+        trace = [
+            sim.StepTrace(step=i + 1, tool=t, args_norm=a, obs_hash=f"obs_{i}", progress_delta=1)
+            for i, (t, a) in enumerate(actions)
+        ]
+        self.assertEqual(sim.run_loop_detector("hybrid_progress_guard", trace), 6)
+
+    def test_cross_model_downgrade_pays_cold_prefill_without_kv_reuse(self) -> None:
+        # On downgrade from frontier -> balanced at step 9 (ctx=18,000), first balanced turn must
+        # pay cold prefill (cached=0), strictly exceeding a hypothetical warm-cache turn.
+        balanced = sim.MODEL_TIERS["balanced"]
+        base_cost = sim._trace_cost_usd(8, "frontier")
+        ctx = 6_000 + 8 * 1_500
+        # Hypothetical warm-cache cost (erroneously reusing frontier KV cache on balanced)
+        wrong_warm_recov = (
+            base_cost
+            + balanced.turn_cost_usd(ctx, ctx - 1_500, 420)
+            + balanced.turn_cost_usd(ctx + 1_500, ctx, 420)
+        )
+        # Cold-start first turn on balanced, then warm on balanced's own cache
+        cold_start_recov = (
+            base_cost
+            + balanced.turn_cost_usd(ctx, 0, 420)
+            + balanced.turn_cost_usd(ctx + 1_500, ctx, 420)
+        )
+        five = sim.simulate_state_machine("five_state_breaker")
+        self.assertGreater(cold_start_recov, wrong_warm_recov + 0.01)
+        self.assertGreater(five.mean_cost_usd, wrong_warm_recov + 0.01)
+
     def test_five_state_breaker_recovers_pseudo_loops_at_low_cost(self) -> None:
         no_brk = sim.simulate_state_machine("no_breaker")
         hard = sim.simulate_state_machine("immediate_hard_kill")

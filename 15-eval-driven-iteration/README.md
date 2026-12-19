@@ -1,5 +1,7 @@
 # 15-eval-driven-iteration
 
+[![在 Colab 中打开](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/zyaochen/zero-to-agent/blob/main/colab/15-eval-driven-iteration.ipynb)　CPU 模拟器与单元测试可直接在 Colab 中运行。
+
 AGT-15《离线与线上 Eval 驱动调优：回归集设计、Pass@k 统计与灰度对比》配套 CPU 模拟器与单元测试。仅依赖 Python 3.10+ 标准库，共用 `common/agent_specs.py` 中的模型档位与计费基线。
 
 ## 文件说明

@@ -8,7 +8,7 @@
     ["core-prod (P0)", "350k", {"text": "75.0%", "tone": "risk"}, {"text": "100.0%", "tone": "good", "bold": true}, {"text": "1850ms 降至 110ms", "tone": "good"}, "否 ($185)"],
     ["dev-copilot (P1)", "250k", "75.0%", {"text": "100.0%", "tone": "good"}, "2120ms 降至 180ms", "否 ($108)"],
     ["batch-etl (P2)", "200k", "75.0%", {"text": "100.0%", "tone": "good"}, "2120ms 降至 240ms", "否 ($56)"],
-    ["runaway-bot (噪声)", "800k", {"text": "75.0% ($246)", "tone": "risk"}, {"text": "25.0% ($60)", "tone": "main"}, "在网关边缘直接限流", {"text": "原越界 4.1x，现拦截", "tone": "good"}]
+    ["runaway-bot (噪声)", "800k", {"text": "75.0% ($360)", "tone": "risk"}, {"text": "25.0% ($60)", "tone": "main"}, "在网关边缘直接限流", {"text": "原越界 6.0x，现拦截", "tone": "good"}]
   ],
   "highlight_row": 0,
   "tone": "good",

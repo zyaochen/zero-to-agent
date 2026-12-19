@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Idempotent tool invocation and error-recovery state machine simulator (AGT-06).
 
-Pure Python 3.9+ standard library. Uses shared model tier pricing from
+Pure Python 3.10+ standard library. Uses shared model tier pricing from
 ``common/agent_specs.py`` so retry overhead and LLM self-repair costs align
 with the rest of zero-to-agent.
 
@@ -143,7 +143,8 @@ def simulate_dedup(
             acked = False
             base_payload = f"charge:order-{idx}:amount=199"
 
-            for attempt in range(max_retries + 1):
+            max_attempts = max_retries + 1  # 1 initial attempt + max_retries retries
+            for attempt in range(max_attempts):
                 if acked:
                     break
                 # On retries, LLM sometimes subtly mutates arguments if not locked by runtime.
@@ -305,7 +306,11 @@ def simulate_backoff(
     return results
 
 
-def simulate_saga(workflows: int = 5_000, seed: int = 202606) -> list[SagaRow]:
+def simulate_saga(
+    workflows: int = 5_000,
+    max_comp_attempts: int = 3,
+    seed: int = 202606,
+) -> list[SagaRow]:
     """Scenario 3: Simulate 5-step tool chain rollback & Saga compensation reliability."""
     # Steps: 0=Reserve(L1), 1=CreateOrder(L2), 2=Charge(L2), 3=Provision(L2), 4=SendEmail(L3)
     step_fail_probs = (0.015, 0.025, 0.045, 0.050, 0.010)
@@ -359,12 +364,12 @@ def simulate_saga(workflows: int = 5_000, seed: int = 202606) -> list[SagaRow]:
                 else:
                     dirty_residue += 1
             else:
-                # Saga + persistent outbox retries (3 attempts) + DLQ reconciliation.
+                # Saga + persistent outbox (max_comp_attempts total = 1 initial + max_comp_attempts-1 retries) + DLQ.
                 # Note L3 (step 4) is placed last as pivot/commit-barrier so it never runs before failure.
                 needed_dlq = False
                 for _ in reversed(committed):
                     comp_ok = False
-                    for _ in range(3):
+                    for _ in range(max_comp_attempts):
                         total_steps += 1
                         if rng.random() >= comp_fail_prob:
                             comp_ok = True

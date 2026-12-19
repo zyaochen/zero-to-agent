@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 420" width="1200" height="420">
 <rect x="0" y="0" width="1200" height="420" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
-<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">头部注入易变字段令缓存归零，二十轮费用暴涨四倍七</text>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">头部注入易变字段令缓存归零，二十轮费用暴涨 4.76 倍</text>
 <text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">Frontier 档位 20 轮（累计输入完全相同 1,136k tok），仅因四区排布不同导致缓存与费用悬殊</text>
 <text x="249.2" y="176.5" font-size="14" fill="#1F2329" text-anchor="end">尾部隔离（91.2% 命中）</text>
 <rect x="263.2" y="157.6" width="896.8" height="28" rx="4" fill="#F2F3F5" data-role="track"/>

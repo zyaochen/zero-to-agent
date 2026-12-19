@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """MCP protocol and on-demand tool loading simulator (AGT-05).
 
-Pure Python 3.9+ standard library. Uses shared model tier and prefix KV cache
+Pure Python 3.10+ standard library. Uses shared model tier and prefix KV cache
 pricing from ``common/agent_specs.py`` so token budgets, cache hit ratios,
 latency, and USD costs stay consistent across zero-to-agent.
 
@@ -113,7 +113,7 @@ def simulate_explosion(
         schema_tok = count * tokens_per_tool
         context_pct = (schema_tok / tier.context_limit) * 100.0
         acc_pct = tool_selection_accuracy(count) * 100.0
-        turn1_input = base_prompt_tokens + schema_tok + 400
+        turn1_input = base_prompt_tokens + schema_tok + per_turn_delta_tokens
         turn1_ms = tier.turn_latency_ms(turn1_input, cached_tokens=0, output_tokens=1)
 
         usd_cached = 0.0

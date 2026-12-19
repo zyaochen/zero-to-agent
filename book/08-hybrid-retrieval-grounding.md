@@ -6,7 +6,7 @@
 >
 > **配套代码与练习**：脚本位于 [`../08-hybrid-retrieval-grounding/`](../08-hybrid-retrieval-grounding/)，包含纯标准库 BM25 与 RRF 引擎 [`sim_retrieval.py`](../08-hybrid-retrieval-grounding/sim_retrieval.py) 与 11 项单元测试 [`test_retrieval.py`](../08-hybrid-retrieval-grounding/test_retrieval.py)，零第三方依赖，可直接在 [Colab 练习本](https://colab.research.google.com/github/zyaochen/zero-to-agent/blob/main/colab/08-hybrid-retrieval-grounding.ipynb) 中复现正文全部表格。
 
-**主线衔接**：上一篇 [AGT-07｜记忆｜工作记忆与长期记忆分层](./07-memory-hierarchy.md) 把 Agent 跨会话沉淀的四层记忆架构建稳，解决了「该存什么、怎么遗忘、如何防投毒」的写路径难题。本篇接过读路径与证据注入的接力棒，拆解如何在毫秒级延迟与有限 Token 预算内，把记忆库与外部文档精准召回、去重压实，并让最终输出经得起逐句溯源审计。至此「上下文、工具、记忆」三大数据底座全部完工，下一篇 [AGT-09｜运行｜检查点与断点续跑](./09-checkpoint-resume.md) 将正式切入长运行阶段，探讨多小时任务的状态机持久化、幂等日志重放与故障恢复。
+**主线衔接**：上一篇 [AGT-07｜记忆｜工作记忆与长期记忆分层：写入筛选、时间衰减与防污染校验](./07-memory-hierarchy.md) 把 Agent 跨会话沉淀的四层记忆架构建稳，解决了「该存什么、怎么遗忘、如何防投毒」的写路径难题。本篇接过读路径与证据注入的接力棒，拆解如何在毫秒级延迟与有限 Token 预算内，把记忆库与外部文档精准召回、去重压实，并让最终输出经得起逐句溯源审计。下一篇 [AGT-09｜记忆｜状态持久化与断点续跑：事件日志、确定性回放与跨进程接管](./09-checkpoint-resume.md) 将收官记忆阶段，探讨多小时任务的状态机持久化、幂等日志重放与跨进程故障恢复。
 
 ## 导读：五条量化结论
 
@@ -64,7 +64,7 @@ $$
 
 ![BM25 与向量在符号和语义查询上互补，RRF 重排拉满 0.958](assets/08-hybrid-retrieval-grounding/fig-02.svg)
 
-在 RRF 产出的前 $`M`$ 个候选片段（典型值 $`M = 20`$ 到 $`30`$）之上，再运行一层轻量**交叉编码重排器（Cross-Encoder Reranker）**。与双塔向量检索把查询和文档分开编码不同，交叉编码器将 `(query, chunk)` 拼接在同一段 Transformer 输入中做全Token 交叉注意力打分，能同时识别精确错误码命中、否定词逻辑（「不能做什么」与「应该做什么」）以及跨句语义约束。虽然交叉编码无法对百万语料离线建索引，但只对 $`M = 30`$ 个候选做单批次推理仅需约 40.5 毫秒，性价比极高。
+在 RRF 产出的前 $`M`$ 个候选片段（典型值 $`M = 20`$ 到 $`30`$）之上，再运行一层轻量**交叉编码重排器（Cross-Encoder Reranker）**。与双塔向量检索把查询和文档分开编码不同，交叉编码器将 `(query, chunk)` 拼接在同一段 Transformer 输入中做全 Token 交叉注意力打分，能同时识别精确错误码命中、否定词逻辑（「不能做什么」与「应该做什么」）以及跨句语义约束。虽然交叉编码无法对百万语料离线建索引，但只对 $`M = 30`$ 个候选做单批次推理仅需约 40.5 毫秒，性价比极高。
 
 ### 2.3 MMR 多样性目标与同源相邻窗合并
 
@@ -242,4 +242,4 @@ M=100 重排 + 合并 Top-8 (重型)         100     8    2,688        153.0    
 
 ---
 
-[目录](./README.md) ｜ [上一章](./07-memory-hierarchy.md) ｜ [下一章](./09-checkpoint-resume.md) ｜ [在 Colab 打开](https://colab.research.google.com/github/zyaochen/zero-to-agent/blob/main/colab/08-hybrid-retrieval-grounding.ipynb)
+[目录](./README.md) · [上一章：AGT-07｜记忆｜工作记忆与长期记忆分层：写入筛选、时间衰减与防污染校验](./07-memory-hierarchy.md) · [下一章：AGT-09｜记忆｜状态持久化与断点续跑：事件日志、确定性回放与跨进程接管](./09-checkpoint-resume.md) · [在 Colab 打开](https://colab.research.google.com/github/zyaochen/zero-to-agent/blob/main/colab/08-hybrid-retrieval-grounding.ipynb)

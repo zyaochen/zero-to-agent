@@ -29,6 +29,23 @@ class TestMultiAgentSimulator(unittest.TestCase):
         self.assertLess(homo.total_input_k, single.total_input_k * 0.4)
         self.assertLess(homo.wall_time_s, single.wall_time_s * 0.5)
 
+    def test_single_agent_kv_prefix_cache_grows_monotonically_across_modules(self) -> None:
+        cached = sim.trace_single_agent_cached_tokens(modules=8, turns_per_module=3)
+        self.assertEqual(len(cached), 24)
+        self.assertEqual(cached[0], 0)
+        # Strictly increasing across every turn and module switch; never resets to base_sys (5,000).
+        for idx in range(1, len(cached)):
+            self.assertGreater(cached[idx], cached[idx - 1])
+        # Verify module boundaries (turn 3, 6, 9, ...) retain full prior accumulated context.
+        for boundary in range(3, len(cached), 3):
+            self.assertGreater(cached[boundary], 15_000)
+
+    def test_coord_tax_k1_has_no_merge_overhead(self) -> None:
+        k1 = sim.simulate_coordination_tax(1)
+        self.assertEqual(k1.effective_speedup, 1.0)
+        self.assertEqual(k1.parallel_wall_s, 160.0)
+        self.assertEqual(k1.coord_tax_usd, 0.0)
+
     def test_coord_tax_exhibits_speedup_peak_before_k16(self) -> None:
         rows = {r.fanout_k: r for r in sim.run_coord_tax_scenario()}
         self.assertGreater(rows[6].effective_speedup, rows[1].effective_speedup)

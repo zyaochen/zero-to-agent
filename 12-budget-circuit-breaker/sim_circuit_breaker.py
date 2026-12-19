@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import math
 import random
 import sys
 from dataclasses import dataclass
@@ -162,6 +163,8 @@ def run_loop_detector(detector: str, trace: list[StepTrace]) -> int:
             n = len(recent_actions)
             if n >= 4 and recent_actions[-4:-2] == recent_actions[-2:]:
                 return item.step
+            if n >= 6 and recent_actions[-6:-3] == recent_actions[-3:]:
+                return item.step
             if item.progress_delta > 0:
                 no_progress_streak = 0
             else:
@@ -277,15 +280,21 @@ def simulate_budget_caps(policy: str, tasks: int = 200, seed: int = 77) -> Budge
         spend = 0.0
         completed = False
         effective_limit = min(max_steps, loop_cap if kind == "runaway" else max_steps)
+        prev_tier = None
 
         for s in range(1, effective_limit + 1):
             tier = balanced if s >= degrade_step else frontier
-            cached = max(0, ctx - 1_400) if s > 1 else 0
+            # Switching models (frontier -> balanced) invalidates KV prefix cache: cold prefill on first turn.
+            if s == 1 or tier is not prev_tier:
+                cached = 0
+            else:
+                cached = max(0, ctx - 1_400)
             step_usd = tier.turn_cost_usd(ctx, cached, 420)
             if spend + step_usd > max_usd:
                 break
             spend += step_usd
             ctx += 1_400
+            prev_tier = tier
             if kind != "runaway" and s >= need_steps:
                 completed = True
                 break
@@ -351,26 +360,32 @@ def simulate_state_machine(strategy: str, trials: int = 200, seed: int = 123) ->
             continue
 
         # five_state_breaker:
-        # Steps 1..7 NORMAL (frontier); step 8 enters WARN_INJECT (reflection prompt + block repeating tool);
+        # Steps 1..7 NORMAL (frontier); step 8 enters WARN_INJECT (reflection prompt + block repeating tool).
+        # Switching from frontier -> balanced at step 9 cannot reuse frontier KV cache (cached=0 cold prefill);
+        # subsequent balanced turns reuse balanced's own prefix cache.
         # Recoverable runs break free in 2 balanced steps (step 9..10) and finish cleanly.
-        # Unrecoverable runs transition to DEGRADE_TIER at step 9, HALF_OPEN_VERIFY at step 10,
-        # and TRIPPED_HANDOFF at step 11 with structured state summary (0.008 extra USD).
+        # Unrecoverable runs take DEGRADE_TIER (step 9) + HALF_OPEN_VERIFY (step 10), then execute one
+        # explicit TRIPPED_HANDOFF structured summary turn on balanced (step 11, priced via turn_cost_usd).
         base_cost = _trace_cost_usd(8, "frontier")
         ctx = 6_000 + 8 * 1_500
         if is_recoverable:
             extra = 0.0
-            for _ in range(2):
-                extra += balanced.turn_cost_usd(ctx, ctx - 1_500, 420)
+            for idx in range(2):
+                cached = 0 if idx == 0 else max(0, ctx - 1_500)
+                extra += balanced.turn_cost_usd(ctx, cached, 420)
                 ctx += 1_500
             costs.append(base_cost + extra)
             recovered += 1
             clean_handoff += 1
         else:
             extra = 0.0
-            for _ in range(3):
-                extra += balanced.turn_cost_usd(ctx, ctx - 1_500, 320)
+            for idx in range(2):
+                cached = 0 if idx == 0 else max(0, ctx - 1_200)
+                extra += balanced.turn_cost_usd(ctx, cached, 320)
                 ctx += 1_200
-            costs.append(base_cost + extra)
+            # Explicit step 11 TRIPPED_HANDOFF structured state summary turn on balanced.
+            handoff_cost = balanced.turn_cost_usd(ctx, max(0, ctx - 1_200), 320)
+            costs.append(base_cost + extra + handoff_cost)
             clean_handoff += 1
 
     return StateMachineMetrics(
@@ -378,7 +393,7 @@ def simulate_state_machine(strategy: str, trials: int = 200, seed: int = 123) ->
         trials=trials,
         self_recovered_pct=round(recovered / trials * 100.0, 1),
         clean_handoff_pct=round(clean_handoff / trials * 100.0, 1),
-        mean_cost_usd=round(sum(costs) / trials, 4),
+        mean_cost_usd=round(math.fsum(costs) / trials, 4),
         max_cost_usd=round(max(costs), 4),
     )
 
@@ -394,10 +409,11 @@ def run_state_machine_scenario() -> list[StateMachineMetrics]:
 def simulate_tenant_burst(guard_layer: str, concurrent_agents: int = 50) -> TenantBurstMetrics:
     """Model a 10-minute upstream 500 storm hitting 50 concurrent agents of one noisy tenant.
 
-    Each agent calls frontier at $0.045/turn every 4 seconds when retrying errors.
-    Window: 600s.
+    Each retry turn runs on frontier with 18k input tokens (6k cached prefix, 12k uncached retry
+    context/error payload) and 480 output tokens every 4 seconds. Window: 600s.
     """
-    cost_per_call = 0.045
+    frontier = MODEL_TIERS["frontier"]
+    cost_per_call = frontier.turn_cost_usd(18_000, 6_000, 480)
     calls_per_sec = concurrent_agents / 4.0  # 12.5 calls/s across 50 agents
     window_s = 600.0
     total_possible_calls = int(calls_per_sec * window_s)  # 7,500 calls

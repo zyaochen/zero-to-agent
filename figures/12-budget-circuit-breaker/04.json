@@ -1,24 +1,24 @@
 {
   "type": "line",
   "title": "预算过紧误杀复杂任务，分层软硬上限落在收益拐点",
-  "subtitle": "对比四种预算配置在常规任务完成率、复杂任务完成率与单任务 P99 成本（美元×40缩放）上的权衡",
+  "subtitle": "对比四种预算配置在常规任务完成率、复杂任务完成率与失控尾部占总账单比例上的权衡",
   "source": "来源：12-budget-circuit-breaker/sim_circuit_breaker.py --scenario budget_caps",
   "x": {
     "title": "预算治理策略档位",
     "labels": ["一刀切$0.15", "仅20步上限", "分层软硬上限", "无上限80步"]
   },
   "y": {
-    "title": "任务完成率 (%) 与 P99 费用 (美分÷2.5)",
+    "title": "百分比 (%)",
     "min": 0,
     "max": 105
   },
   "series": [
     {"name": "复杂任务完成率 (%)", "values": [0.0, 46.7, 100.0, 100.0], "tone": "main", "labels": true},
     {"name": "常规任务完成率 (%)", "values": [51.2, 100.0, 100.0, 100.0], "tone": "good"},
-    {"name": "失控尾部占总账单 (%)", "values": [5.7, 9.4, 4.1, 41.2], "tone": "risk", "labels": true}
+    {"name": "失控尾部占总账单 (%)", "values": [5.7, 9.4, 4.0, 41.2], "tone": "risk", "labels": true}
   ],
   "notes": [
-    {"series": 0, "index": 2, "text": "分层上限：复杂 100% 完成且尾部仅 4.1%"},
+    {"series": 0, "index": 2, "text": "分层上限：复杂 100% 完成且尾部仅 4.0%"},
     {"series": 2, "index": 3, "text": "无上限：5% 失控吞掉 41.2% 账单"}
   ]
 }
