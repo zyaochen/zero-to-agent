@@ -1,14 +1,14 @@
 {
   "type": "bars",
-  "title": "分层子上下文隔离降本 94.5% 且把端到端墙钟提速 4.85 倍",
+  "title": "分层子上下文隔离降本 88.4% 且把端到端墙钟提速 4.46 倍",
   "subtitle": "8 模块代码探索任务（单模块 14k 词元读入）下四种架构的总费用与峰值上下文对比",
   "source": "来源：11-multi-agent-isolation/sim_multi_agent.py --scenario isolation",
   "unit": " $",
   "rows": [
-    {"label": "扁平单 Agent", "value": 2.2191, "tone": "risk", "note": "输入 1,891k，峰值 128.9k，墙钟 258.5 s"},
-    {"label": "同构多 Agent", "value": 0.6305, "tone": "contrast", "note": "降本 71.6%，峰值 18.3k，提速 3.78x"},
-    {"label": "分层均衡工作组", "value": 0.2615, "tone": "main", "note": "降本 88.2%，峰值 18.3k，提速 4.31x"},
-    {"label": "分层轻量工作组", "value": 0.1231, "tone": "good", "note": "降本 94.5%，峰值 18.3k，提速 4.85x"}
+    {"label": "扁平单 Agent", "value": 1.0656, "tone": "risk", "note": "输入 1,891k，峰值 128.9k，墙钟 237.7 s"},
+    {"label": "同构多 Agent", "value": 0.6305, "tone": "contrast", "note": "降本 40.8%，峰值 18.3k，提速 3.47x"},
+    {"label": "分层均衡工作组", "value": 0.2615, "tone": "main", "note": "降本 75.5%，峰值 18.3k，提速 3.97x"},
+    {"label": "分层轻量工作组", "value": 0.1231, "tone": "good", "note": "降本 88.4%，峰值 18.3k，提速 4.46x"}
   ],
-  "callout": {"label": "结论", "text": "即使不降级模型，光靠隔离消除上下文二次方膨胀就能省下 71.6% 费用。", "tone": "good"}
+  "callout": {"label": "结论", "text": "即使不降级模型，光靠隔离消除上下文二次方膨胀就能省下 40.8% 费用。", "tone": "good"}
 }

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Hybrid retrieval, reranking fusion, deduplication, and citation grounding simulator (AGT-08).
 
-Pure Python 3.9+ standard library. Implements a self-contained BM25 scorer,
+Pure Python 3.10+ standard library. Implements a self-contained BM25 scorer,
 dense concept-vector index, Reciprocal Rank Fusion (RRF), Maximal Marginal
 Relevance (MMR), overlapping parent-span merging, and claim-level citation
 grounding audit, aligned with ``common/agent_specs.py`` pricing.
@@ -350,9 +350,9 @@ def simulate_dedup(
     token_budget: int = 4_096,
     tier_name: str = "balanced",
 ) -> list[DedupRow]:
-    """Scenario 2: Compare 4 deduplication & packing strategies over 18 ranked candidate chunks."""
+    """Scenario 2: Compare 4 deduplication & packing strategies over 12 ranked candidate chunks."""
     tier: ModelTier = MODEL_TIERS[tier_name]
-    # Synthetic realistic top-18 reranked pool with exact mirrors, 25% overlapping windows,
+    # Synthetic realistic top-12 reranked pool with exact mirrors, 25% overlapping windows,
     # and distinct relevant facts (12 unique facts total across the pool).
     # Tuple: (id, doc_id, span_idx, tokens, rel_score, overlap_tokens, exact_hash, facts)
     candidates = [

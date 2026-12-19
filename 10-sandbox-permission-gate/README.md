@@ -1,5 +1,7 @@
 # 10-sandbox-permission-gate
 
+[![在 Colab 中打开](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/zyaochen/zero-to-agent/blob/main/colab/10-sandbox-permission-gate.ipynb)　CPU 模拟器与单元测试可直接在 Colab 中运行。
+
 AGT-10《确定性沙箱与权限分级：最小权限矩阵、审批门与高危命令拦截》配套 CPU 模拟器与单元测试。仅依赖 Python 3.10+ 标准库，共用 `common/agent_specs.py` 中的模型推理时延基线。
 
 ## 文件说明

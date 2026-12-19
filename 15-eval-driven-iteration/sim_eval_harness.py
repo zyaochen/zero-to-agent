@@ -90,14 +90,14 @@ def simulate_pass_at_k_vs_pow_k() -> list[PassKRow]:
     rows: list[PassKRow] = []
     for p in probs:
         for k in ks:
-            pass_at = (1.0 - (1.0 - p) ** k) * 100.0
-            pass_pow = (p ** k) * 100.0
+            pass_at = round((1.0 - (1.0 - p) ** k) * 100.0, 1)
+            pass_pow = round((p ** k) * 100.0, 1)
             rows.append(
                 PassKRow(
                     single_pass_p=p,
                     k=k,
-                    pass_at_k_pct=round(pass_at, 1),
-                    pass_pow_k_pct=round(pass_pow, 1),
+                    pass_at_k_pct=pass_at,
+                    pass_pow_k_pct=pass_pow,
                     gap_pct=round(pass_at - pass_pow, 1),
                     balanced_cost_usd=round(bal_1 * k, 4),
                     frontier_cost_usd=round(fro_1 * k, 4),
@@ -161,7 +161,7 @@ def simulate_grader_calibration(
     # 3. 3-Tier Hybrid:
     #    - det (50%): exact code/sandbox assertion (FP=0%, FN=0%, $0)
     #    - schema (25%): JSON schema + field assertion (FP=1%, FN=1%, $0)
-    #    - open (25%): dual swapped balanced judge + 10% human anchor audit (FP~4%, FN~3%)
+    #    - open (25%): dual swapped balanced judge + 10% human anchor audit (FP=8%, FN=4%)
     hyb_pred: list[int] = []
     open_cnt = 0
     for kind, truth in items:
@@ -225,7 +225,8 @@ def simulate_sample_size_power(
 ) -> list[PowerRow]:
     """Compute 95% CI width, paired vs unpaired power for +3pp / +5pp deltas, and CI cost."""
     balanced = MODEL_TIERS["balanced"]
-    # Per-item cost for running candidate + baseline on balanced tier (4 turns each, cached system prompt)
+    # Per-item CI cost for running the candidate on balanced tier (4 turns, cached system prompt);
+    # baseline scores on main are cached from the prior release and reused for paired comparison.
     per_item_cost = 4 * balanced.turn_cost_usd(14_000, 9_500, 420)
     # Paired evaluation on identical prompts has strong positive correlation rho=0.65 between baseline & candidate
     rho = 0.65

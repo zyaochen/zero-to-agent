@@ -1,5 +1,7 @@
 # 13-async-long-tasks
 
+[![在 Colab 中打开](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/zyaochen/zero-to-agent/blob/main/colab/13-async-long-tasks.ipynb)　CPU 模拟器与单元测试可直接在 Colab 中运行。
+
 AGT-13《长任务异步调度与后台监控：事件流通知、排队背压与超时治理》配套 CPU 模拟器与单元测试。仅依赖 Python 3.10+ 标准库，共用 `common/agent_specs.py` 中的模型档位与前缀缓存计费基线。
 
 ## 文件说明

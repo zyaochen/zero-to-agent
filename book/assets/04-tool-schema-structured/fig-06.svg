@@ -56,7 +56,7 @@
 <text x="921" y="310" font-size="14" fill="#2EA121" font-weight="bold" text-anchor="end">6.0%</text>
 <line x1="682" y1="324" x2="929" y2="324" stroke="#EFF0F1" stroke-width="1"/>
 <text x="682" y="348" font-size="14" fill="#646A73">整单成功</text>
-<text x="929" y="348" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">99.9%</text>
+<text x="929" y="348" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">100.0%</text>
 <line x1="682" y1="362" x2="929" y2="362" stroke="#EFF0F1" stroke-width="1"/>
 <text x="682" y="386" font-size="14" fill="#646A73">15步费用</text>
 <text x="929" y="386" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">$0.2896</text>

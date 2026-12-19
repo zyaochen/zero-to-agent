@@ -40,6 +40,6 @@
 <text x="993" y="169" font-size="12" fill="#D46B08">100%</text>
 <text x="993" y="220.8" font-size="13" fill="#D83931" font-weight="bold">Pass^5 (连续全对)</text>
 <text x="993" y="236.8" font-size="12" fill="#D83931">77.4%</text>
-<text x="372.1" y="391.6" font-size="13" fill="#D83931" font-weight="bold" text-anchor="end">剪刀差 82.9%</text>
+<text x="372.1" y="391.6" font-size="13" fill="#D83931" font-weight="bold" text-anchor="end">剪刀差 83.0%</text>
 <text x="40" y="544" font-size="12" fill="#646A73" data-role="source">来源：15-eval-driven-iteration/sim_eval_harness.py --scenario pass_k</text>
 </svg>

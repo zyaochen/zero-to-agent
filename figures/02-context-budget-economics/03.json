@@ -1,6 +1,6 @@
 {
   "type": "bars",
-  "title": "头部注入易变字段令缓存归零，二十轮费用暴涨四倍七",
+  "title": "头部注入易变字段令缓存归零，二十轮费用暴涨 4.76 倍",
   "subtitle": "Frontier 档位 20 轮（累计输入完全相同 1,136k tok），仅因四区排布不同导致缓存与费用悬殊",
   "source": "来源：sim_context_budget.py --scenario placement --tier frontier --turns 20",
   "unit": " 美元",

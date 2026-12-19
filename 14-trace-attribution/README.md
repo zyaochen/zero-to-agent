@@ -1,5 +1,7 @@
 # 14-trace-attribution
 
+[![在 Colab 中打开](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/zyaochen/zero-to-agent/blob/main/colab/14-trace-attribution.ipynb)　CPU 模拟器与单元测试可直接在 Colab 中运行。
+
 AGT-14《Trace 归因与逐层定位：模型、提示、工具与检索四层根因拆解》配套 CPU 模拟器与单元测试。仅依赖 Python 3.10+ 标准库，共用 `common/agent_specs.py` 中的模型档位与延迟计费基线。
 
 ## 文件说明

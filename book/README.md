@@ -4,7 +4,7 @@
 >
 > **阅读方式**：先读导读与五阶段路线图，再按岗位挑一条主线；每读完一章，跑通对应目录的纯标准库 CPU 模拟器与单元测试，并在 Colab 或本地复算正文中的对照表。
 >
-> **配套代码**：全书配套代码位于 [zero-to-agent](../README.md)，共享定价与上下文缓存基线集中在 [common/agent_specs.py](../common/agent_specs.py)。全部 16 套模拟器与 185 个单测只依赖 Python 3.10+ 标准库，无 GPU 也能完整复算。
+> **配套代码**：全书配套代码位于 [zero-to-agent](../README.md)，共享定价与上下文缓存基线集中在 [common/agent_specs.py](../common/agent_specs.py)。全部 16 套模拟器与 189 个单测只依赖 Python 3.10+ 标准库，无 GPU 也能完整复算。
 
 ## 导读：先给结论
 
@@ -42,7 +42,7 @@
 
 | 章节 | 核心问题 | 代码目录与 Colab |
 |---|---|---|
-| [AGT-01｜上下文｜Agent 运行时最小闭环：消息状态机、推理成本拆账与终止条件](./01-agent-loop-ledger.md) | 消息状态机如何定义终止条件，多轮循环的 Token 费用为何呈二次方增长 | [01-agent-loop-ledger](../01-agent-loop-ledger) · [Colab](https://colab.research.google.com/github/zyaochen/zero-to-agent/blob/main/colab/01-agent-loop-ledger.ipynb) |
+| [AGT-01｜上下文｜Agent 运行时最小循环：消息状态机、推理成本拆账与终止条件](./01-agent-loop-ledger.md) | 消息状态机如何定义终止条件，多轮循环的 Token 费用为何呈二次方增长 | [01-agent-loop-ledger](../01-agent-loop-ledger) · [Colab](https://colab.research.google.com/github/zyaochen/zero-to-agent/blob/main/colab/01-agent-loop-ledger.ipynb) |
 | [AGT-02｜上下文｜上下文窗口账本与 Token 经济：四区切分、前缀缓存命中与单任务费用](./02-context-budget-economics.md) | 四区上下文各自怎么定预算，前缀缓存命中率从 20% 提到 85% 省多少钱 | [02-context-budget-economics](../02-context-budget-economics) · [Colab](https://colab.research.google.com/github/zyaochen/zero-to-agent/blob/main/colab/02-context-budget-economics.ipynb) |
 | [AGT-03｜上下文｜历史压缩与摘要失真控制：滑窗、结构化压缩与 KV 缓存失效边界](./03-compaction-summarization.md) | 什么时候该触发压缩而不打碎前缀缓存，如何衡量摘要丢失关键事实的代价 | [03-compaction-summarization](../03-compaction-summarization) · [Colab](https://colab.research.google.com/github/zyaochen/zero-to-agent/blob/main/colab/03-compaction-summarization.ipynb) |
 

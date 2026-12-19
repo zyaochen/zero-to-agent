@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Working memory and long-term memory hierarchy simulator (AGT-07).
 
-Pure Python 3.9+ standard library. Uses shared model tier pricing from
+Pure Python 3.10+ standard library. Uses shared model tier pricing from
 ``common/agent_specs.py`` to align context injection cost and latency with
 the rest of zero-to-agent.
 

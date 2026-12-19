@@ -76,26 +76,63 @@ def _run_module_exploration(
     tool_s: float,
     start_context_tok: int,
     prefix_warm: bool,
+    cached_log: list[int] | None = None,
 ) -> tuple[int, int, float, float]:
-    """Simulate exploring one module. Return (sum_input_tok, end_context_tok, cost_usd, wall_s)."""
+    """Simulate exploring one module. Return (sum_input_tok, end_context_tok, cost_usd, wall_s).
+
+    When ``prefix_warm`` is True, the prefix already cached before this module is
+    ``start_context_tok`` (the entire accumulated append-only context for a single
+    agent, or ``worker_sys == start_context_tok`` for a warm sibling worker), capped
+    by ``tier.context_limit`` so cache reuse never exceeds the context window.
+    """
     ctx = start_context_tok
     sum_input = 0
     cost = 0.0
     wall = 0.0
     per_turn_read = module_read_tok // turns_per_module
     for step in range(turns_per_module):
+        prev_ctx = ctx
         ctx += per_turn_read
         sum_input += ctx
         if step == 0 and not prefix_warm:
             cached = 0
-        elif step == 0 and prefix_warm:
-            cached = min(base_prompt_tok, ctx)
         else:
-            cached = max(0, ctx - per_turn_read)
+            # Append-only conversation preserves the full prior context in KV prefix cache
+            # (or shared worker_sys for warm sibling workers where prev_ctx == base_prompt_tok).
+            cached = min(prev_ctx, tier.context_limit)
+        if cached_log is not None:
+            cached_log.append(cached)
         cost += tier.turn_cost_usd(ctx, cached, output_tok)
         wall += tier.turn_latency_ms(ctx, cached, output_tok) / 1000.0 + tool_s
         ctx += output_tok
     return sum_input, ctx, cost, wall
+
+
+def trace_single_agent_cached_tokens(
+    modules: int = 8,
+    module_read_tok: int = 14_000,
+    turns_per_module: int = 3,
+) -> list[int]:
+    """Return per-turn cached_tokens across all module turns for flat single-agent exploration."""
+    frontier = MODEL_TIERS["frontier"]
+    base_sys = 5_000
+    tool_s = 1.20
+    out_tok = 420
+    ctx = base_sys
+    cached_log: list[int] = []
+    for idx in range(modules):
+        _, ctx, _, _ = _run_module_exploration(
+            frontier,
+            base_sys,
+            module_read_tok,
+            turns_per_module,
+            out_tok,
+            tool_s,
+            ctx,
+            prefix_warm=(idx > 0),
+            cached_log=cached_log,
+        )
+    return cached_log
 
 
 def simulate_context_isolation(
@@ -247,7 +284,8 @@ def simulate_coordination_tax(
     # Pairwise conflict/merge reconciliation grows quadratically: O(K*(K-1)/2).
     conflict_pairs = fanout_k * (fanout_k - 1) / 2.0
     conflict_rework_frac = min(0.65, 0.0045 * conflict_pairs)
-    merge_wall_s = 1.8 * fanout_k + 22.0 * conflict_rework_frac
+    # K=1 performs no fan-out, so skip the dispatch/merge reconciliation step.
+    merge_wall_s = 0.0 if fanout_k == 1 else (1.8 * fanout_k + 22.0 * conflict_rework_frac)
 
     total_wall_s = serial_s + parallel_chunk_s * straggler_mult + merge_wall_s
 

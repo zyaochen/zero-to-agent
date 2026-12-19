@@ -1,23 +1,23 @@
 {
   "type": "line",
   "title": "扇出超过八路后，两两合并冲突与长尾反噬并行加速收益",
-  "subtitle": "串行占比 18%、基准成本 0.42 美元下，扇出度 K 从 1 增至 16 的有效加速比与返工比例",
+  "subtitle": "串行占比 18%、基准成本 0.42 美元下，扇出度 K 从 1 增至 16 的有效加速比与总成本倍率",
   "source": "来源：11-multi-agent-isolation/sim_multi_agent.py --scenario coord_tax",
   "x": {
     "title": "并行扇出工作节点数 K",
     "labels": ["K=1", "K=2", "K=4", "K=6", "K=8", "K=12", "K=16"]
   },
   "y": {
-    "title": "有效加速比 (倍) 与 返工率 (%÷20)",
+    "title": "倍率 (有效加速比 / 总成本÷0.42)",
     "min": 0,
     "max": 3.0
   },
   "series": [
-    {"name": "有效加速比 (倍)", "values": [0.99, 1.51, 2.06, 2.29, 2.34, 2.20, 1.96], "tone": "main", "labels": true},
-    {"name": "协调税倍率 (总费÷0.42)", "values": [1.00, 1.05, 1.16, 1.28, 1.43, 1.77, 2.18], "tone": "risk", "labels": true}
+    {"name": "有效加速比 (倍)", "values": [1.00, 1.51, 2.06, 2.29, 2.34, 2.20, 1.96], "tone": "main", "labels": true},
+    {"name": "总成本倍率 (总费÷0.42)", "values": [1.00, 1.05, 1.16, 1.28, 1.43, 1.77, 2.18], "tone": "risk", "labels": true}
   ],
   "notes": [
     {"series": 0, "index": 4, "text": "K=8 达加速峰值 2.34x"},
-    {"series": 1, "index": 6, "text": "K=16 总成本翻至 2.18x，返工 54%"}
+    {"series": 1, "index": 6, "text": "K=16 总成本升至 2.18x，返工 54.0%"}
   ]
 }
