@@ -1,0 +1,40 @@
+{
+  "type": "layers",
+  "title": "四层结构化 Trace 模型把每次推理与工具调用钉在时间轴上",
+  "subtitle": "自上而下是 Agent 会话到外部依赖的 Span 树嵌套关系，右侧为全链路脱敏与成本账本旁路",
+  "source": "来源：AGT-14 语义约定与 OTel Span 模型",
+  "layers": [
+    {
+      "name": "会话根层",
+      "note": "Trace Root",
+      "tone": "main",
+      "items": ["session_id", "用户意图哈希", "终局评测状态", "总美元账单"]
+    },
+    {
+      "name": "规划推理层",
+      "note": "LLM Span",
+      "items": [
+        {"label": "提示版本哈希", "tone": "contrast"},
+        "输入与缓存词元",
+        "输出与思维词元",
+        "模型档位与 TTFT"
+      ]
+    },
+    {
+      "name": "上下文装配",
+      "note": "Context Span",
+      "items": ["四区预算占比", {"label": "截断告警位", "tone": "risk", "emph": true}, "摘要压缩版本"]
+    },
+    {
+      "name": "工具与检索",
+      "note": "Leaf Span",
+      "tone": "base",
+      "items": ["工具名与入参哈希", "HTTP 状态与重试", "Recall@K 与新鲜度", "外部 I/O 耗时"]
+    }
+  ],
+  "side": {
+    "title": "隐私与采样",
+    "items": ["PII 脱敏", "尾部全采", "大载荷外链"],
+    "tone": "good"
+  }
+}

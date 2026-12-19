@@ -1,0 +1,15 @@
+{
+  "type": "table",
+  "title": "混合进展检测在第 6 至 8 步拦住三类死循环且零误杀",
+  "subtitle": "四类检测器在精确重复、乒乓震荡、语义漂移（上限 50 步）与 18 步正常深排障中的命中对比",
+  "source": "来源：12-budget-circuit-breaker/sim_circuit_breaker.py --scenario loop_detect",
+  "columns": ["指标", "无检测", "精确哈希", "窗口周期", "混合进展检测"],
+  "rows": [
+    ["精确重复发现步", {"text": "50 步", "tone": "risk"}, "6 步", "6 步", {"text": "6 步", "tone": "good"}],
+    ["乒乓震荡发现步", {"text": "50 步", "tone": "risk"}, "8 步", "7 步", {"text": "7 步", "tone": "good"}],
+    ["语义漂移发现步", {"text": "50 步", "tone": "risk"}, {"text": "50 步", "tone": "risk"}, {"text": "50 步", "tone": "risk"}, {"text": "8 步", "tone": "good"}],
+    ["正常深排障误杀", "否", "否", "否", {"text": "否 (0%)", "tone": "good"}],
+    ["平均浪费费用", {"text": "$1.1165", "tone": "risk"}, "$0.4071", "$0.4020", {"text": "$0.0524", "tone": "good"}]
+  ],
+  "highlight_col": 4
+}

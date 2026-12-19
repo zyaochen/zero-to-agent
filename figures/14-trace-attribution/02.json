@@ -1,0 +1,15 @@
+{
+  "type": "bars",
+  "title": "修完下三层成功率飙至 82.5%，盲换大模型仅升至 42.0%",
+  "subtitle": "200 条复合故障任务的逐层反事实重放成功率对比，右侧标注单次成功任务成本（美元）",
+  "source": "来源：14-trace-attribution/sim_trace_attr.py --scenario counterfactual",
+  "unit": "%",
+  "rows": [
+    {"label": "0. 初始基线 (Balanced)", "value": 35.5, "tone": "base", "note": "单成功成本 $0.1278"},
+    {"label": "X. 盲升模型 (Frontier)", "value": 42.0, "tone": "risk", "note": "仅涨 +6.5%，单成功飙至 $0.3168"},
+    {"label": "1. +修检索 Recall@K", "value": 51.0, "tone": "contrast", "note": "+15.5%，单成功降至 $0.0824"},
+    {"label": "2. +修工具模式与重试", "value": 68.5, "tone": "contrast", "note": "+17.5%，单成功降至 $0.0515"},
+    {"label": "3. +修提示与四区裁剪", "value": 82.5, "tone": "good", "note": "+14.0%，单成功最低 $0.0375"},
+    {"label": "4. +最后升级 Frontier", "value": 95.0, "tone": "main", "note": "+12.5%，单成功 $0.0955"}
+  ]
+}

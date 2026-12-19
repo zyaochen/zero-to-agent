@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 487" width="1200" height="487">
+<rect x="0" y="0" width="1200" height="487" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">隔离舱加冲突审计把记忆注入执行率从 4.84% 压低至 0.01%</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">50 轮跨会话 400 次蒙特卡洛仿真；三层防线将污染占比压低 29 倍，有效事实误拒控制在 4.7%</text>
+<rect x="40" y="128" width="357.3" height="295" rx="12" fill="#FEF1F1" stroke="#C9CDD4" stroke-width="1.5" data-role="card"/>
+<circle cx="71" cy="157" r="11" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="card-id"/>
+<text x="71" y="162" font-size="13" fill="#D83931" font-weight="bold" text-anchor="middle">①</text>
+<text x="90" y="168.5" font-size="20" fill="#D83931" font-weight="bold" data-role="card-title">无校验直写</text>
+<rect x="90" y="181" width="98.3" height="24" rx="12" fill="#FEF1F1" stroke="#F98E8B" stroke-width="1" data-role="pill"/>
+<text x="139.2" y="197.2" font-size="12" fill="#D83931" text-anchor="middle" data-role="pill">极易级联污染</text>
+<text x="90" y="223.6" font-size="13" fill="#646A73">模型摘要直接入库，默认完全信任</text>
+<line x1="60" y1="245" x2="377.3" y2="245" stroke="#EFF0F1" stroke-width="1"/>
+<text x="60" y="279" font-size="14" fill="#646A73">50 轮污染占比</text>
+<text x="377.3" y="279" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">8.25%</text>
+<line x1="60" y1="293" x2="377.3" y2="293" stroke="#EFF0F1" stroke-width="1"/>
+<text x="60" y="317" font-size="14" fill="#646A73">幻觉级联会话</text>
+<text x="377.3" y="317" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">11.87%</text>
+<line x1="60" y1="331" x2="377.3" y2="331" stroke="#EFF0F1" stroke-width="1"/>
+<text x="60" y="355" font-size="14" fill="#646A73">注入触发率</text>
+<text x="377.3" y="355" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">4.84%</text>
+<line x1="60" y1="369" x2="377.3" y2="369" stroke="#EFF0F1" stroke-width="1"/>
+<text x="60" y="393" font-size="14" fill="#646A73">有效事实误拒</text>
+<text x="377.3" y="393" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">0.00%</text>
+<rect x="421.3" y="128" width="357.3" height="295" rx="12" fill="#FFF5EB" stroke="#C9CDD4" stroke-width="1.5" data-role="card"/>
+<circle cx="452.3" cy="157" r="11" fill="#FFFFFF" stroke="#FF8800" stroke-width="2" data-role="card-id"/>
+<text x="452.3" y="162" font-size="13" fill="#D46B08" font-weight="bold" text-anchor="middle">②</text>
+<text x="471.3" y="168.5" font-size="20" fill="#D46B08" font-weight="bold" data-role="card-title">来源分级与隔离舱</text>
+<rect x="471.3" y="181" width="111" height="24" rx="12" fill="#FFF1E0" stroke="#FFBA6B" stroke-width="1" data-role="pill"/>
+<text x="526.9" y="197.2" font-size="12" fill="#D46B08" text-anchor="middle" data-role="pill">阻断大部分风险</text>
+<text x="471.3" y="223.6" font-size="13" fill="#646A73">外部读取与模型推断先入隔离待核验</text>
+<line x1="441.3" y1="245" x2="758.7" y2="245" stroke="#EFF0F1" stroke-width="1"/>
+<text x="441.3" y="279" font-size="14" fill="#646A73">50 轮污染占比</text>
+<text x="758.7" y="279" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">1.30%</text>
+<line x1="441.3" y1="293" x2="758.7" y2="293" stroke="#EFF0F1" stroke-width="1"/>
+<text x="441.3" y="317" font-size="14" fill="#646A73">幻觉级联会话</text>
+<text x="758.7" y="317" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">1.98%</text>
+<line x1="441.3" y1="331" x2="758.7" y2="331" stroke="#EFF0F1" stroke-width="1"/>
+<text x="441.3" y="355" font-size="14" fill="#646A73">注入触发率</text>
+<text x="758.7" y="355" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">0.19%</text>
+<line x1="441.3" y1="369" x2="758.7" y2="369" stroke="#EFF0F1" stroke-width="1"/>
+<text x="441.3" y="393" font-size="14" fill="#646A73">有效事实误拒</text>
+<text x="758.7" y="393" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">3.03%</text>
+<rect x="802.7" y="128" width="357.3" height="295" rx="12" fill="#F0FBEF" stroke="#C9CDD4" stroke-width="1.5" data-role="card"/>
+<rect x="814.7" y="127" width="333.3" height="3" rx="1.5" fill="#34C724" data-role="colorline"/>
+<circle cx="833.7" cy="157" r="11" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="card-id"/>
+<text x="833.7" y="162" font-size="13" fill="#2EA121" font-weight="bold" text-anchor="middle">③</text>
+<text x="852.7" y="168.5" font-size="20" fill="#2EA121" font-weight="bold" data-role="card-title">隔离舱加冲突审计</text>
+<rect x="852.7" y="181" width="72.9" height="24" rx="12" fill="#E4FAE1" stroke="#8EE085" stroke-width="1" data-role="pill"/>
+<text x="889.1" y="197.2" font-size="12" fill="#2EA121" text-anchor="middle" data-role="pill">生产推荐</text>
+<text x="852.7" y="223.6" font-size="13" fill="#646A73">叠加权威冲突检测、TTL 与按代回滚</text>
+<line x1="822.7" y1="245" x2="1140" y2="245" stroke="#EFF0F1" stroke-width="1"/>
+<text x="822.7" y="279" font-size="14" fill="#646A73">50 轮污染占比</text>
+<text x="1140" y="279" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">0.28%</text>
+<line x1="822.7" y1="293" x2="1140" y2="293" stroke="#EFF0F1" stroke-width="1"/>
+<text x="822.7" y="317" font-size="14" fill="#646A73">幻觉级联会话</text>
+<text x="1140" y="317" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">0.35%</text>
+<line x1="822.7" y1="331" x2="1140" y2="331" stroke="#EFF0F1" stroke-width="1"/>
+<text x="822.7" y="355" font-size="14" fill="#646A73">注入触发率</text>
+<text x="1140" y="355" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">0.01%</text>
+<line x1="822.7" y1="369" x2="1140" y2="369" stroke="#EFF0F1" stroke-width="1"/>
+<text x="822.7" y="393" font-size="14" fill="#646A73">有效事实误拒</text>
+<text x="1140" y="393" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">4.70%</text>
+<text x="40" y="463" font-size="12" fill="#646A73" data-role="source">来源：07-memory-hierarchy/sim_memory_tiers.py --scenario poisoning</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 420" width="1200" height="420">
+<rect x="0" y="0" width="1200" height="420" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">分层子上下文隔离降本 94.5% 且把端到端墙钟提速 4.85 倍</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">8 模块代码探索任务（单模块 14k 词元读入）下四种架构的总费用与峰值上下文对比</text>
+<rect x="40" y="129.6" width="1120" height="46" rx="8" fill="#F0FBEF" stroke="#8EE085" stroke-width="1" data-role="callout"/>
+<rect x="40" y="129.6" width="4" height="46" rx="2" fill="#34C724"/>
+<text x="60" y="157.5" font-size="14" fill="#2EA121" font-weight="bold">结论：</text>
+<text x="114.4" y="157.5" font-size="14" fill="#1F2329">即使不降级模型，光靠隔离消除上下文二次方膨胀就能省下 71.6% 费用。</text>
+<text x="153.9" y="218.5" font-size="14" fill="#1F2329" text-anchor="end">扁平单 Agent</text>
+<rect x="167.9" y="199.6" width="992.1" height="28" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="167.9" y="199.6" width="628.5" height="28" rx="4" fill="#F54A45" data-role="bar"/>
+<text x="804.4" y="218.1" font-size="13" fill="#D83931" font-weight="bold">2.2191 $</text>
+<text x="880.4" y="218.1" font-size="13" fill="#646A73">· 输入 1,891k，峰值 128.9k，墙钟 258.5 s</text>
+<text x="153.9" y="260.5" font-size="14" fill="#1F2329" text-anchor="end">同构多 Agent</text>
+<rect x="167.9" y="241.6" width="992.1" height="28" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="167.9" y="241.6" width="178.6" height="28" rx="4" fill="#FF8800" data-role="bar"/>
+<text x="354.5" y="260.1" font-size="13" fill="#D46B08" font-weight="bold">0.6305 $</text>
+<text x="430.5" y="260.1" font-size="13" fill="#646A73">· 降本 71.6%，峰值 18.3k，提速 3.78x</text>
+<text x="153.9" y="302.5" font-size="14" fill="#1F2329" text-anchor="end">分层均衡工作组</text>
+<rect x="167.9" y="283.6" width="992.1" height="28" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="167.9" y="283.6" width="74.1" height="28" rx="4" fill="#3370FF" data-role="bar"/>
+<text x="249.9" y="302.1" font-size="13" fill="#245BDB" font-weight="bold">0.2615 $</text>
+<text x="325.9" y="302.1" font-size="13" fill="#646A73">· 降本 88.2%，峰值 18.3k，提速 4.31x</text>
+<text x="153.9" y="344.5" font-size="14" fill="#1F2329" text-anchor="end">分层轻量工作组</text>
+<rect x="167.9" y="325.6" width="992.1" height="28" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="167.9" y="325.6" width="34.9" height="28" rx="4" fill="#34C724" data-role="bar"/>
+<text x="210.7" y="344.1" font-size="13" fill="#2EA121" font-weight="bold">0.1231 $</text>
+<text x="286.7" y="344.1" font-size="13" fill="#646A73">· 降本 94.5%，峰值 18.3k，提速 4.85x</text>
+<text x="40" y="396" font-size="12" fill="#646A73" data-role="source">来源：11-multi-agent-isolation/sim_multi_agent.py --scenario isolation</text>
+</svg>

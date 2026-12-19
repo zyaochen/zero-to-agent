@@ -1,0 +1,46 @@
+{
+  "type": "timeline",
+  "title": "单步重试、心跳租约与优雅回收在时间轴上分层拦截",
+  "subtitle": "对比正常长构建、静默死锁与单步卡顿三类任务在三层超时状态机中的时间线演进",
+  "source": "来源：AGT-13 三层超时状态机设计",
+  "axis": {
+    "min": 0,
+    "max": 120,
+    "ticks": [0, 20, 40, 60, 80, 100, 120],
+    "unit": "s"
+  },
+  "lanes": [
+    {
+      "label": "正常长构建",
+      "spans": [
+        {"start": 0, "end": 40, "text": "编译(心跳正常)", "tone": "good"},
+        {"start": 40, "end": 100, "text": "集成测试(续租)", "tone": "good"},
+        {"start": 100, "end": 115, "text": "回调完成", "tone": "main"}
+      ]
+    },
+    {
+      "label": "静默死锁",
+      "spans": [
+        {"start": 0, "end": 30, "text": "正常运行", "tone": "base"},
+        {"start": 30, "end": 45, "text": "失联15秒", "tone": "risk", "emph": true},
+        {"start": 45, "end": 55, "text": "优雅回收", "tone": "contrast"}
+      ]
+    },
+    {
+      "label": "单步卡顿",
+      "spans": [
+        {"start": 0, "end": 45, "text": "单步45秒超时", "tone": "contrast"},
+        {"start": 45, "end": 62, "text": "局部重试成功", "tone": "good"},
+        {"start": 62, "end": 95, "text": "继续后续步骤", "tone": "main"}
+      ]
+    }
+  ],
+  "markers": [
+    {"at": 45, "label": "心跳/单步触发点", "tone": "risk"}
+  ],
+  "legend": [
+    {"label": "正常推进", "tone": "good"},
+    {"label": "超时或回收", "tone": "contrast"},
+    {"label": "失联触发", "tone": "risk"}
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "type": "line",
+  "title": "单次七成把握时 Pass@5 虚高至 99.8%，稳定率仅 16.8%",
+  "subtitle": "固定 k=5 次独立采样，对比不同单次成功率 p 下的 Pass@5（能力上限）与 Pass^5（生产一致性）",
+  "source": "来源：15-eval-driven-iteration/sim_eval_harness.py --scenario pass_k",
+  "x": {
+    "labels": ["p=0.50", "p=0.70", "p=0.85", "p=0.95"],
+    "title": "单次任务成功率 p"
+  },
+  "y": {
+    "title": "百分比",
+    "unit": "%",
+    "min": 0
+  },
+  "series": [
+    {
+      "name": "Pass@5 (至少对1次)",
+      "values": [96.9, 99.8, 100.0, 100.0],
+      "tone": "contrast",
+      "labels": true
+    },
+    {
+      "name": "Pass^5 (连续全对)",
+      "values": [3.1, 16.8, 44.4, 77.4],
+      "tone": "risk",
+      "area": true,
+      "labels": true
+    }
+  ],
+  "notes": [
+    {"series": 1, "index": 1, "text": "剪刀差 82.9%"}
+  ]
+}

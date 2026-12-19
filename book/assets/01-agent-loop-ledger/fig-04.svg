@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 444" width="1200" height="444">
+<rect x="0" y="0" width="1200" height="444" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">十五轮时延结构里模型解码占主力，常规工具仅占一成</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">每轮输出 420 tok、工具执行 650 ms（末轮无工具共 9.10 s）；模型档位决定端到端墙钟时间</text>
+<rect x="40" y="129" width="14" height="14" rx="3" fill="#E1EAFF" stroke="#82A7FC" stroke-width="1.5"/>
+<text x="62" y="141" font-size="13" fill="#646A73">模型 Prefill 与 Decode 累计耗时</text>
+<rect x="294.5" y="129" width="14" height="14" rx="3" fill="#FFF1E0" stroke="#FFBA6B" stroke-width="1.5"/>
+<text x="316.5" y="141" font-size="13" fill="#646A73">外部工具调用累计耗时（9.10s）</text>
+<text x="149.6" y="192" font-size="14" fill="#1F2329" text-anchor="end">Frontier 旗舰</text>
+<rect x="164.6" y="170" width="818.3" height="34" rx="6" fill="#FEF1F1" stroke="#F54A45" stroke-width="2" data-role="span"/>
+<text x="573.8" y="191.5" font-size="13" fill="#D83931" text-anchor="middle">模型推理 105.0s (92.0%)</text>
+<rect x="984.9" y="170" width="69.1" height="34" rx="6" fill="#FFF1E0" stroke="#FFBA6B" stroke-width="1.5" data-role="span"/>
+<text x="1019.5" y="191.5" font-size="13" fill="#D46B08" text-anchor="middle">工具</text>
+<text x="149.6" y="236" font-size="14" fill="#1F2329" text-anchor="end">Balanced 主力</text>
+<rect x="164.6" y="214" width="553" height="34" rx="6" fill="#E1EAFF" stroke="#82A7FC" stroke-width="1.5" data-role="span"/>
+<text x="441.1" y="235.5" font-size="13" fill="#245BDB" text-anchor="middle">模型推理 71.0s (88.6%)</text>
+<rect x="719.6" y="214" width="69.1" height="34" rx="6" fill="#FFF1E0" stroke="#FFBA6B" stroke-width="1.5" data-role="span"/>
+<text x="754.2" y="235.5" font-size="13" fill="#D46B08" text-anchor="middle">工具</text>
+<text x="149.6" y="280" font-size="14" fill="#1F2329" text-anchor="end">自建 35B MoE</text>
+<rect x="164.6" y="258" width="429.9" height="34" rx="6" fill="#E1EAFF" stroke="#82A7FC" stroke-width="1.5" data-role="span"/>
+<text x="379.6" y="279.5" font-size="13" fill="#245BDB" text-anchor="middle">模型推理 55.3s (85.9%)</text>
+<rect x="596.6" y="258" width="69.1" height="34" rx="6" fill="#FFF1E0" stroke="#FFBA6B" stroke-width="1.5" data-role="span"/>
+<text x="631.1" y="279.5" font-size="13" fill="#D46B08" text-anchor="middle">工具</text>
+<text x="149.6" y="324" font-size="14" fill="#1F2329" text-anchor="end">Fast 路由</text>
+<rect x="164.6" y="302" width="346.6" height="34" rx="6" fill="#E4FAE1" stroke="#8EE085" stroke-width="1.5" data-role="span"/>
+<text x="337.9" y="323.5" font-size="13" fill="#2EA121" text-anchor="middle">模型推理 44.6s (83.1%)</text>
+<rect x="513.2" y="302" width="69.1" height="34" rx="6" fill="#FFF1E0" stroke="#FFBA6B" stroke-width="1.5" data-role="span"/>
+<text x="547.7" y="323.5" font-size="13" fill="#D46B08" text-anchor="middle">工具</text>
+<polyline points="163.6,354 1119.3,354" fill="none" stroke="#8F959E" stroke-width="1.5"/>
+<polygon points="1119.3,348 1129.3,354 1119.3,360" fill="#8F959E"/>
+<line x1="163.6" y1="350" x2="163.6" y2="354" stroke="#8F959E" stroke-width="1.5"/>
+<text x="163.6" y="374" font-size="12" fill="#646A73" text-anchor="middle">0</text>
+<line x1="319.9" y1="350" x2="319.9" y2="354" stroke="#8F959E" stroke-width="1.5"/>
+<text x="319.9" y="374" font-size="12" fill="#646A73" text-anchor="middle">20</text>
+<line x1="476.2" y1="350" x2="476.2" y2="354" stroke="#8F959E" stroke-width="1.5"/>
+<text x="476.2" y="374" font-size="12" fill="#646A73" text-anchor="middle">40</text>
+<line x1="632.5" y1="350" x2="632.5" y2="354" stroke="#8F959E" stroke-width="1.5"/>
+<text x="632.5" y="374" font-size="12" fill="#646A73" text-anchor="middle">60</text>
+<line x1="788.7" y1="350" x2="788.7" y2="354" stroke="#8F959E" stroke-width="1.5"/>
+<text x="788.7" y="374" font-size="12" fill="#646A73" text-anchor="middle">80</text>
+<line x1="945" y1="350" x2="945" y2="354" stroke="#8F959E" stroke-width="1.5"/>
+<text x="945" y="374" font-size="12" fill="#646A73" text-anchor="middle">100</text>
+<line x1="1101.3" y1="350" x2="1101.3" y2="354" stroke="#8F959E" stroke-width="1.5"/>
+<text x="1101.3" y="374" font-size="12" fill="#646A73" text-anchor="middle">120</text>
+<text x="1137.3" y="358.5" font-size="12" fill="#646A73">s</text>
+<text x="40" y="420" font-size="12" fill="#646A73" data-role="source">来源：sim_loop.py --scenario tiers --turns 15</text>
+</svg>

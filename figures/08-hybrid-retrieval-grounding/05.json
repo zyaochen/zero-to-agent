@@ -1,0 +1,47 @@
+{
+  "type": "flow",
+  "title": "不可变片段锚点加逐句核验仅增 34 毫秒，将错位归因压到 1.8%",
+  "subtitle": "从打包入模到对外输出前的四道溯源检查；未通过核验的主张被降级或剥离",
+  "source": "来源：08-hybrid-retrieval-grounding/sim_retrieval.py --scenario grounding",
+  "numbered": true,
+  "steps": [
+    {
+      "title": "赋予不可变锚点",
+      "lines": [
+        "绑定文档 ID 与偏移哈希"
+      ],
+      "metric": "1 ms",
+      "tone": "base"
+    },
+    {
+      "title": "受约束行内引用",
+      "lines": [
+        "输出强制附带 [cN] 标记"
+      ],
+      "metric": "生成内",
+      "tone": "main"
+    },
+    {
+      "title": "逐句蕴含核验",
+      "lines": [
+        "核对主张与对应片段支撑"
+      ],
+      "metric": "34 ms",
+      "tone": "good",
+      "emph": true
+    },
+    {
+      "title": "无支撑主张降级",
+      "lines": [
+        "拦截无据断言并标注缺口"
+      ],
+      "metric": "精确 96.2%",
+      "tone": "good"
+    }
+  ],
+  "labels": [
+    "防漂移",
+    "带标生成",
+    "门控输出"
+  ]
+}

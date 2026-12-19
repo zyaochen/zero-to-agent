@@ -1,0 +1,20 @@
+{
+  "title": "从 0 开始 Agent 运行时与 Context Engineering",
+  "repo": "zero-to-agent",
+  "github_user": "zyaochen",
+  "author": "陈子瑶",
+  "description": "从最小消息状态机到生产级长运行 Agent：上下文四区预算、摘要压缩、MCP 按需加载、幂等恢复、记忆分层、沙箱审批门、多 Agent 隔离与 Eval 治理。",
+  "prefix": "AGT",
+  "index_stage": "索引",
+  "index_assets": "00-index",
+  "stages": [
+    "上下文",
+    "工具",
+    "记忆",
+    "运行",
+    "治理"
+  ],
+  "min_cjk": 6500,
+  "banned_phrases": [],
+  "require_colab": true
+}

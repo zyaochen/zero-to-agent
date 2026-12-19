@@ -1,0 +1,13 @@
+{
+  "type": "bars",
+  "title": "分层语义路由加前缀亲和把月账单压降 62.2%",
+  "subtitle": "月均 100 万次混合 Agent 任务在四种网关路由策略下的月度模型账单（美元），右侧注缓存命中率与质量分",
+  "source": "来源：16-production-gateway-slo/sim_prod_slo.py --scenario routing",
+  "unit": "$",
+  "rows": [
+    {"label": "全量直连 Frontier", "value": 110100, "tone": "risk", "note": "命中 55.0%，质量 92.8%"},
+    {"label": "轮询无缓存亲和", "value": 95393, "tone": "contrast", "note": "命中暴跌至 22.0%，质量 91.4%"},
+    {"label": "三档路由加前缀亲和", "value": 41628, "tone": "good", "note": "命中 80.0%，省 62.2%，质量 92.1%"},
+    {"label": "自建 MoE 加高阶升级", "value": 34402, "tone": "main", "note": "命中 78.0%，省 68.8%，质量 89.6%"}
+  ]
+}

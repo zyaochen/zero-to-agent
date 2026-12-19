@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 467" width="1200" height="467">
+<rect x="0" y="0" width="1200" height="467" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">三层超时治理实现零误杀且 15 秒揪出静默死锁</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">200 个混合后台任务（含长构建、静默死锁与单步卡顿）在三种超时设计下的实测对比</text>
+<rect x="40" y="128" width="357.3" height="275" rx="12" fill="#FFF5EB" stroke="#C9CDD4" stroke-width="1.5" data-role="card"/>
+<circle cx="71" cy="157" r="11" fill="#FFFFFF" stroke="#FF8800" stroke-width="2" data-role="card-id"/>
+<text x="71" y="162" font-size="13" fill="#D46B08" font-weight="bold" text-anchor="middle">①</text>
+<text x="90" y="168.5" font-size="20" fill="#D46B08" font-weight="bold" data-role="card-title">✗ 粗粒度 600 秒全局超时</text>
+<rect x="90" y="181" width="98.3" height="24" rx="12" fill="#FFF1E0" stroke="#FFBA6B" stroke-width="1" data-role="pill"/>
+<text x="139.2" y="197.2" font-size="12" fill="#D46B08" text-anchor="middle" data-role="pill">死锁发现过慢</text>
+<line x1="60" y1="225" x2="377.3" y2="225" stroke="#EFF0F1" stroke-width="1"/>
+<text x="60" y="259" font-size="14" fill="#646A73">长任务误杀率</text>
+<text x="377.3" y="259" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">0.0%</text>
+<line x1="60" y1="273" x2="377.3" y2="273" stroke="#EFF0F1" stroke-width="1"/>
+<text x="60" y="297" font-size="14" fill="#646A73">死锁平均发现</text>
+<rect x="286.8" y="282" width="90.5" height="24" rx="8" fill="#FEF1F1" stroke="#F98E8B" stroke-width="1" data-role="value-chip"/>
+<text x="369.3" y="297" font-size="14" fill="#D83931" font-weight="bold" text-anchor="end">553.7 秒</text>
+<line x1="60" y1="311" x2="377.3" y2="311" stroke="#EFF0F1" stroke-width="1"/>
+<text x="60" y="335" font-size="14" fill="#646A73">无效算力浪费</text>
+<rect x="302" y="320" width="75.3" height="24" rx="8" fill="#FEF1F1" stroke="#F98E8B" stroke-width="1" data-role="value-chip"/>
+<text x="369.3" y="335" font-size="14" fill="#D83931" font-weight="bold" text-anchor="end">42.9%</text>
+<line x1="60" y1="349" x2="377.3" y2="349" stroke="#EFF0F1" stroke-width="1"/>
+<text x="60" y="373" font-size="14" fill="#646A73">僵尸进程残留</text>
+<rect x="302" y="358" width="75.3" height="24" rx="8" fill="#FEF1F1" stroke="#F98E8B" stroke-width="1" data-role="value-chip"/>
+<text x="369.3" y="373" font-size="14" fill="#D83931" font-weight="bold" text-anchor="end">12.0%</text>
+<rect x="421.3" y="128" width="357.3" height="275" rx="12" fill="#FEF1F1" stroke="#C9CDD4" stroke-width="1.5" data-role="card"/>
+<circle cx="452.3" cy="157" r="11" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="card-id"/>
+<text x="452.3" y="162" font-size="13" fill="#D83931" font-weight="bold" text-anchor="middle">②</text>
+<text x="471.3" y="168.5" font-size="20" fill="#D83931" font-weight="bold" data-role="card-title">✗ 激进 60 秒硬切超时</text>
+<rect x="471.3" y="181" width="98.3" height="24" rx="12" fill="#FEF1F1" stroke="#F98E8B" stroke-width="1" data-role="pill"/>
+<text x="520.5" y="197.2" font-size="12" fill="#D83931" text-anchor="middle" data-role="pill">误杀正常长跑</text>
+<line x1="441.3" y1="225" x2="758.7" y2="225" stroke="#EFF0F1" stroke-width="1"/>
+<text x="441.3" y="259" font-size="14" fill="#646A73">长任务误杀率</text>
+<rect x="683.4" y="244" width="75.3" height="24" rx="8" fill="#FEF1F1" stroke="#F98E8B" stroke-width="1" data-role="value-chip"/>
+<text x="750.7" y="259" font-size="14" fill="#D83931" font-weight="bold" text-anchor="end">68.8%</text>
+<line x1="441.3" y1="273" x2="758.7" y2="273" stroke="#EFF0F1" stroke-width="1"/>
+<text x="441.3" y="297" font-size="14" fill="#646A73">死锁平均发现</text>
+<text x="758.7" y="297" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">16.9 秒</text>
+<line x1="441.3" y1="311" x2="758.7" y2="311" stroke="#EFF0F1" stroke-width="1"/>
+<text x="441.3" y="335" font-size="14" fill="#646A73">无效算力浪费</text>
+<rect x="683.4" y="320" width="75.3" height="24" rx="8" fill="#FEF1F1" stroke="#F98E8B" stroke-width="1" data-role="value-chip"/>
+<text x="750.7" y="335" font-size="14" fill="#D83931" font-weight="bold" text-anchor="end">80.0%</text>
+<line x1="441.3" y1="349" x2="758.7" y2="349" stroke="#EFF0F1" stroke-width="1"/>
+<text x="441.3" y="373" font-size="14" fill="#646A73">僵尸进程残留</text>
+<rect x="683.4" y="358" width="75.3" height="24" rx="8" fill="#FEF1F1" stroke="#F98E8B" stroke-width="1" data-role="value-chip"/>
+<text x="750.7" y="373" font-size="14" fill="#D83931" font-weight="bold" text-anchor="end">72.5%</text>
+<rect x="802.7" y="128" width="357.3" height="275" rx="12" fill="#F0FBEF" stroke="#C9CDD4" stroke-width="1.5" data-role="card"/>
+<rect x="814.7" y="127" width="333.3" height="3" rx="1.5" fill="#34C724" data-role="colorline"/>
+<circle cx="833.7" cy="157" r="11" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="card-id"/>
+<text x="833.7" y="162" font-size="13" fill="#2EA121" font-weight="bold" text-anchor="middle">③</text>
+<text x="852.7" y="168.5" font-size="20" fill="#2EA121" font-weight="bold" data-role="card-title">✓ 三层超时加优雅取消</text>
+<rect x="852.7" y="181" width="98.3" height="24" rx="12" fill="#E4FAE1" stroke="#8EE085" stroke-width="1" data-role="pill"/>
+<text x="901.8" y="197.2" font-size="12" fill="#2EA121" text-anchor="middle" data-role="pill">推荐生产方案</text>
+<line x1="822.7" y1="225" x2="1140" y2="225" stroke="#EFF0F1" stroke-width="1"/>
+<text x="822.7" y="259" font-size="14" fill="#646A73">长任务误杀率</text>
+<rect x="1075.4" y="244" width="64.6" height="24" rx="8" fill="#F0FBEF" stroke="#8EE085" stroke-width="1" data-role="value-chip"/>
+<text x="1132" y="259" font-size="14" fill="#2EA121" font-weight="bold" text-anchor="end">0.0%</text>
+<line x1="822.7" y1="273" x2="1140" y2="273" stroke="#EFF0F1" stroke-width="1"/>
+<text x="822.7" y="297" font-size="14" fill="#646A73">死锁平均发现</text>
+<rect x="1060.2" y="282" width="79.8" height="24" rx="8" fill="#F0FBEF" stroke="#8EE085" stroke-width="1" data-role="value-chip"/>
+<text x="1132" y="297" font-size="14" fill="#2EA121" font-weight="bold" text-anchor="end">15.0 秒</text>
+<line x1="822.7" y1="311" x2="1140" y2="311" stroke="#EFF0F1" stroke-width="1"/>
+<text x="822.7" y="335" font-size="14" fill="#646A73">无效算力浪费</text>
+<rect x="1075.4" y="320" width="64.6" height="24" rx="8" fill="#F0FBEF" stroke="#8EE085" stroke-width="1" data-role="value-chip"/>
+<text x="1132" y="335" font-size="14" fill="#2EA121" font-weight="bold" text-anchor="end">9.3%</text>
+<line x1="822.7" y1="349" x2="1140" y2="349" stroke="#EFF0F1" stroke-width="1"/>
+<text x="822.7" y="373" font-size="14" fill="#646A73">僵尸进程残留</text>
+<rect x="1075.4" y="358" width="64.6" height="24" rx="8" fill="#F0FBEF" stroke="#8EE085" stroke-width="1" data-role="value-chip"/>
+<text x="1132" y="373" font-size="14" fill="#2EA121" font-weight="bold" text-anchor="end">0.0%</text>
+<text x="40" y="443" font-size="12" fill="#646A73" data-role="source">来源：13-async-long-tasks/sim_async_tasks.py --scenario timeout</text>
+</svg>

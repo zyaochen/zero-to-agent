@@ -1,0 +1,38 @@
+{
+  "type": "timeline",
+  "title": "单调纪元围栏把接管恢复锁在 18 秒内且杜绝脑裂",
+  "subtitle": "租约 TTL 15 秒、扫描 3 秒下，原进程停顿 35 秒苏醒后的迟到写入被存储层 CAS 拒绝",
+  "source": "来源：09-checkpoint-resume/sim_checkpoint.py --scenario handover",
+  "axis": {"min": 0, "max": 40, "ticks": [0, 10, 15, 20, 30, 40], "unit": "s"},
+  "lanes": [
+    {
+      "label": "原进程（Epoch 7）",
+      "spans": [
+        {"start": 0, "end": 35, "text": "GC 停顿或网络分区 35s", "tone": "risk"},
+        {"start": 35, "end": 39, "text": "迟到提交被拒", "tone": "risk", "emph": true}
+      ]
+    },
+    {
+      "label": "租约与探测",
+      "spans": [
+        {"start": 0, "end": 15, "text": "租约存活 15s", "tone": "base"},
+        {"start": 15, "end": 18, "text": "探测过期 3s", "tone": "contrast"}
+      ]
+    },
+    {
+      "label": "备机（Epoch 8）",
+      "spans": [
+        {"start": 18.08, "end": 39, "text": "升级纪元 8 并安全接管续跑", "tone": "good", "emph": true}
+      ]
+    }
+  ],
+  "markers": [
+    {"at": 18.08, "label": "MTTR 18.08s", "tone": "good"},
+    {"at": 35, "label": "旧进程苏醒", "tone": "risk"}
+  ],
+  "legend": [
+    {"label": "故障与被拒旧写", "tone": "risk"},
+    {"label": "租约探测窗口", "tone": "contrast"},
+    {"label": "合法新纪元执行", "tone": "good"}
+  ]
+}

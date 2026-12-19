@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 524" width="1200" height="524">
+<rect x="0" y="0" width="1200" height="524" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">臃肿静态区吞掉六成半窗口，历史跑道缩至十三轮</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">对比五类 Agent 画像的静态占用（Z1+Z2）与动态工作历史跑道（Z3），单位千词元（k）</text>
+<rect x="249.6" y="130" width="12" height="12" rx="3" fill="#F54A45"/>
+<text x="267.6" y="141" font-size="13" fill="#646A73">Z1+Z2 静态占用</text>
+<rect x="398" y="130" width="12" height="12" rx="3" fill="#34C724"/>
+<text x="416" y="141" font-size="13" fill="#646A73">Z3 历史可用跑道</text>
+<text x="235.6" y="186.9" font-size="14" fill="#1F2329" text-anchor="end">代码助手（200k / 65轮）</text>
+<rect x="249.6" y="160" width="910.4" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="249.6" y="160" width="171.2" height="20" rx="4" fill="#F54A45" data-role="bar"/>
+<text x="428.8" y="174.5" font-size="13" fill="#646A73">32.5 k</text>
+<rect x="249.6" y="184" width="910.4" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="249.6" y="184" width="831.3" height="20" rx="4" fill="#34C724" data-role="bar"/>
+<text x="1088.9" y="198.5" font-size="13" fill="#646A73">157.8 k</text>
+<text x="235.6" y="250.9" font-size="14" fill="#1F2329" text-anchor="end">值班排障（200k / 46轮）</text>
+<rect x="249.6" y="224" width="910.4" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="249.6" y="224" width="231.8" height="20" rx="4" fill="#F54A45" data-role="bar"/>
+<text x="489.4" y="238.5" font-size="13" fill="#646A73">44 k</text>
+<rect x="249.6" y="248" width="910.4" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="249.6" y="248" width="779.6" height="20" rx="4" fill="#34C724" data-role="bar"/>
+<text x="1037.3" y="262.5" font-size="13" fill="#646A73">148 k</text>
+<text x="235.6" y="314.9" font-size="14" fill="#1F2329" text-anchor="end">深度调研（200k / 43轮）</text>
+<rect x="249.6" y="288" width="910.4" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="249.6" y="288" width="337.1" height="20" rx="4" fill="#F54A45" data-role="bar"/>
+<text x="594.8" y="302.5" font-size="13" fill="#646A73">64 k</text>
+<rect x="249.6" y="312" width="910.4" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="249.6" y="312" width="646.9" height="20" rx="4" fill="#34C724" data-role="bar"/>
+<text x="904.5" y="326.5" font-size="13" fill="#646A73">122.8 k</text>
+<text x="235.6" y="378.9" font-size="14" fill="#1F2329" text-anchor="end">客服路由（128k / 68轮）</text>
+<rect x="249.6" y="352" width="910.4" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="249.6" y="352" width="142.2" height="20" rx="4" fill="#F54A45" data-role="bar"/>
+<text x="399.9" y="366.5" font-size="13" fill="#646A73">27 k</text>
+<rect x="249.6" y="376" width="910.4" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="249.6" y="376" width="505.2" height="20" rx="4" fill="#34C724" data-role="bar"/>
+<text x="762.8" y="390.5" font-size="13" fill="#646A73">95.9 k</text>
+<text x="235.6" y="442.9" font-size="14" fill="#1F2329" text-anchor="end">臃肿工具集（128k / 13轮）</text>
+<rect x="249.6" y="416" width="910.4" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="249.6" y="416" width="442.5" height="20" rx="4" fill="#F54A45" data-role="bar"/>
+<text x="700.1" y="430.5" font-size="13" fill="#646A73">84 k</text>
+<rect x="249.6" y="440" width="910.4" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="249.6" y="440" width="178.1" height="20" rx="4" fill="#34C724" data-role="bar"/>
+<text x="435.7" y="454.5" font-size="13" fill="#646A73">33.8 k</text>
+<text x="40" y="500" font-size="12" fill="#646A73" data-role="source">来源：sim_context_budget.py --scenario zones</text>
+</svg>

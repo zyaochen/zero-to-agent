@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 568" width="1200" height="568">
+<rect x="0" y="0" width="1200" height="568" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">单次七成把握时 Pass@5 虚高至 99.8%，稳定率仅 16.8%</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">固定 k=5 次独立采样，对比不同单次成功率 p 下的 Pass@5（能力上限）与 Pass^5（生产一致性）</text>
+<text x="40" y="140" font-size="12" fill="#646A73">百分比（%）</text>
+<line x1="79.6" y1="452" x2="981" y2="452" stroke="#C9CDD4" stroke-width="1"/>
+<text x="69.6" y="456" font-size="12" fill="#646A73" text-anchor="end">0</text>
+<line x1="79.6" y1="392" x2="981" y2="392" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="396" font-size="12" fill="#646A73" text-anchor="end">20</text>
+<line x1="79.6" y1="332" x2="981" y2="332" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="336" font-size="12" fill="#646A73" text-anchor="end">40</text>
+<line x1="79.6" y1="272" x2="981" y2="272" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="276" font-size="12" fill="#646A73" text-anchor="end">60</text>
+<line x1="79.6" y1="212" x2="981" y2="212" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="216" font-size="12" fill="#646A73" text-anchor="end">80</text>
+<line x1="79.6" y1="152" x2="981" y2="152" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="156" font-size="12" fill="#646A73" text-anchor="end">100</text>
+<text x="79.6" y="474" font-size="12" fill="#646A73" text-anchor="middle">p=0.50</text>
+<text x="380.1" y="474" font-size="12" fill="#646A73" text-anchor="middle">p=0.70</text>
+<text x="680.5" y="474" font-size="12" fill="#646A73" text-anchor="middle">p=0.85</text>
+<text x="981" y="474" font-size="12" fill="#646A73" text-anchor="middle">p=0.95</text>
+<text x="530.3" y="498" font-size="12" fill="#646A73" text-anchor="middle">单次任务成功率 p</text>
+<polygon points="79.6,442.7 380.1,401.6 680.5,318.8 981,219.8 981,452 79.6,452" fill="#FEF1F1" fill-opacity="0.6"/>
+<polyline points="79.6,161.3 380.1,152.6 680.5,152 981,152" fill="none" stroke="#FF8800" stroke-width="2.5"/>
+<circle cx="79.6" cy="161.3" r="4" fill="#FFFFFF" stroke="#FF8800" stroke-width="2" data-role="series-point"/>
+<text x="87.6" y="181.3" font-size="12" fill="#D46B08" font-weight="bold">96.9%</text>
+<circle cx="380.1" cy="152.6" r="4" fill="#FFFFFF" stroke="#FF8800" stroke-width="2" data-role="series-point"/>
+<text x="380.1" y="174.6" font-size="12" fill="#D46B08" font-weight="bold" text-anchor="middle">99.8%</text>
+<circle cx="680.5" cy="152" r="4" fill="#FFFFFF" stroke="#FF8800" stroke-width="2" data-role="series-point"/>
+<text x="680.5" y="174" font-size="12" fill="#D46B08" font-weight="bold" text-anchor="middle">100%</text>
+<circle cx="981" cy="152" r="4" fill="#FFFFFF" stroke="#FF8800" stroke-width="2" data-role="series-point"/>
+<polyline points="79.6,442.7 380.1,401.6 680.5,318.8 981,219.8" fill="none" stroke="#F54A45" stroke-width="2.5"/>
+<circle cx="79.6" cy="442.7" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<circle cx="380.1" cy="401.6" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="380.1" y="423.6" font-size="12" fill="#D83931" font-weight="bold" text-anchor="middle">16.8%</text>
+<circle cx="680.5" cy="318.8" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="680.5" y="340.8" font-size="12" fill="#D83931" font-weight="bold" text-anchor="middle">44.4%</text>
+<circle cx="981" cy="219.8" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="993" y="153" font-size="13" fill="#D46B08" font-weight="bold">Pass@5 (至少对1次)</text>
+<text x="993" y="169" font-size="12" fill="#D46B08">100%</text>
+<text x="993" y="220.8" font-size="13" fill="#D83931" font-weight="bold">Pass^5 (连续全对)</text>
+<text x="993" y="236.8" font-size="12" fill="#D83931">77.4%</text>
+<text x="372.1" y="391.6" font-size="13" fill="#D83931" font-weight="bold" text-anchor="end">剪刀差 82.9%</text>
+<text x="40" y="544" font-size="12" fill="#646A73" data-role="source">来源：15-eval-driven-iteration/sim_eval_harness.py --scenario pass_k</text>
+</svg>

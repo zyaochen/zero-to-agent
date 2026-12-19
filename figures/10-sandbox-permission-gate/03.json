@@ -1,0 +1,13 @@
+{
+  "type": "bars",
+  "title": "词法路径策略把高危拦截率从 50% 拉到 100% 且零误报",
+  "subtitle": "35 条真实命令基准（20 条高危逃逸与 15 条正常开发命令）下三种拦截引擎的检出率对比",
+  "source": "来源：10-sandbox-permission-gate/sim_sandbox_gate.py --scenario interceptor",
+  "unit": "%",
+  "rows": [
+    {"label": "正则黑名单", "value": 50.0, "tone": "risk", "note": "仅拦 10/20，漏放 10 条拼接与编码绕过"},
+    {"label": "首词前缀白名单", "value": 50.0, "tone": "contrast", "note": "仅拦 10/20，被 && 与子 shell 轻松穿刺"},
+    {"label": "词法路径策略引擎", "value": 100.0, "tone": "good", "note": "拦 20/20 高危，15 条正常命令 0 误报"}
+  ],
+  "callout": {"label": "结论", "text": "单靠正则或前缀匹配有一半高危逃逸，必须做词法拆解、路径规范化与元字符封锁。", "tone": "good"}
+}

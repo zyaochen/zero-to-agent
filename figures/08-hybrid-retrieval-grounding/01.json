@@ -1,0 +1,89 @@
+{
+  "type": "graph",
+  "title": "混合检索四阶段漏斗把 58.5 毫秒换来 94.8% 溯源准确率",
+  "subtitle": "双路召回补齐精确符号与语义改写短板，经 RRF 融合、交叉重排、同源合并与锚点核验后入模",
+  "source": "来源：本文整理（对齐 08-hybrid-retrieval-grounding/sim_retrieval.py 流水线）",
+  "stages": [
+    {
+      "name": "双路召回",
+      "nodes": [
+        {
+          "id": "bm",
+          "title": "BM25 词法索引",
+          "sub": "精确符号 MRR 1.000",
+          "tone": "main"
+        },
+        {
+          "id": "dn",
+          "title": "稠密向量索引",
+          "sub": "语义改写 MRR 1.000",
+          "tone": "main"
+        }
+      ]
+    },
+    {
+      "name": "排序融合",
+      "nodes": [
+        {
+          "id": "rrf",
+          "title": "RRF 排名融合",
+          "sub": "k=60，过滤 BM25 零分",
+          "tone": "contrast"
+        },
+        {
+          "id": "rr",
+          "title": "交叉编码重排",
+          "sub": "M=30 池精排 Top-K",
+          "tone": "good",
+          "emph": true
+        }
+      ]
+    },
+    {
+      "name": "预算打包",
+      "nodes": [
+        {
+          "id": "mmr",
+          "title": "同源窗合并 + MMR",
+          "sub": "冗余 0%，1,680 Token",
+          "tone": "good"
+        }
+      ]
+    },
+    {
+      "name": "溯源注入",
+      "nodes": [
+        {
+          "id": "anc",
+          "title": "不可变锚点核验",
+          "sub": "引用精确率 96.2%",
+          "tone": "main"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "bm",
+      "to": "rrf"
+    },
+    {
+      "from": "dn",
+      "to": "rrf"
+    },
+    {
+      "from": "rrf",
+      "to": "rr",
+      "tone": "main"
+    },
+    {
+      "from": "rr",
+      "to": "mmr",
+      "tone": "good"
+    },
+    {
+      "from": "mmr",
+      "to": "anc"
+    }
+  ]
+}

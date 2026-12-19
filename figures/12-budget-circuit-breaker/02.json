@@ -1,0 +1,14 @@
+{
+  "type": "bars",
+  "title": "无熔断时 5% 死循环吞掉 41.2% 账单，分层上限压至 4.1%",
+  "subtitle": "200 条混合任务（80% 常规、15% 复杂、5% 失控死循环）下四种预算策略的失控成本占比",
+  "source": "来源：12-budget-circuit-breaker/sim_circuit_breaker.py --scenario budget_caps",
+  "unit": "%",
+  "rows": [
+    {"label": "无硬上限（80步）", "value": 41.2, "tone": "risk", "note": "P99 单任务 $2.2900，均价 $0.2780"},
+    {"label": "仅设 20 步上限", "value": 9.4, "tone": "contrast", "note": "复杂任务完成率跌至 46.7%"},
+    {"label": "一刀切 $0.15 上限", "value": 5.7, "tone": "contrast", "note": "复杂任务 0% 完成，常规也误杀一半"},
+    {"label": "分层软硬上限加检测", "value": 4.1, "tone": "good", "note": "常规与复杂 100% 完成，P99 锁 $0.3261"}
+  ],
+  "callout": {"label": "结论", "text": "长尾死循环是最隐蔽的成本黑洞；双层软硬上限加进展检测降均价 41.5% 且零误杀。", "tone": "good"}
+}

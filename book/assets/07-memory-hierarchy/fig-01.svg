@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 516" width="1200" height="516">
+<rect x="0" y="0" width="1200" height="516" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">四层记忆架构把高频上下文留 L1，长尾事实下沉至 L2 到 L4</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">Balanced 档 25 轮会话账本；L1 零额外 I/O 但每会话花费 $0.1062，L3 承载主要存储体量</text>
+<rect x="40" y="128" width="926.8" height="72" rx="12" fill="#FEF1F1" stroke="#F98E8B" stroke-width="1.5" data-role="layer"/>
+<text x="60" y="160.8" font-size="18" fill="#D83931" font-weight="bold">L1 工作记忆</text>
+<text x="60" y="182.2" font-size="12" fill="#646A73">0 ms I/O</text>
+<rect x="232.1" y="144" width="231.6" height="40" rx="8" fill="#FEF1F1" stroke="#F54A45" stroke-width="2" data-role="layer-chip"/>
+<text x="347.9" y="169" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">16,000 Token 活跃窗</text>
+<rect x="475.7" y="144" width="231.6" height="40" rx="8" fill="#FFFFFF" stroke="#F98E8B" stroke-width="1" data-role="layer-chip"/>
+<text x="591.4" y="169" font-size="14" fill="#1F2329" text-anchor="middle">KV 缓存内计算</text>
+<rect x="719.2" y="144" width="231.6" height="40" rx="8" fill="#FFFFFF" stroke="#F98E8B" stroke-width="1" data-role="layer-chip"/>
+<text x="835" y="169" font-size="14" fill="#1F2329" text-anchor="middle">25 轮花费 $0.1062</text>
+<rect x="40" y="212" width="926.8" height="72" rx="12" fill="#FFF5EB" stroke="#FFBA6B" stroke-width="1.5" data-role="layer"/>
+<text x="60" y="244.8" font-size="18" fill="#D46B08" font-weight="bold">L2 情景会话库</text>
+<text x="60" y="266.2" font-size="12" fill="#646A73">P50 3.2 ms</text>
+<rect x="232.1" y="228" width="231.6" height="40" rx="8" fill="#FFFFFF" stroke="#FFBA6B" stroke-width="1" data-role="layer-chip"/>
+<text x="347.9" y="253" font-size="14" fill="#1F2329" text-anchor="middle">1,800 Token 注入</text>
+<rect x="475.7" y="228" width="231.6" height="40" rx="8" fill="#FFFFFF" stroke="#FFBA6B" stroke-width="1" data-role="layer-chip"/>
+<text x="591.4" y="253" font-size="14" fill="#1F2329" text-anchor="middle">Redis 或 SQLite</text>
+<rect x="719.2" y="228" width="231.6" height="40" rx="8" fill="#FFFFFF" stroke="#FFBA6B" stroke-width="1" data-role="layer-chip"/>
+<text x="835" y="253" font-size="14" fill="#1F2329" text-anchor="middle">万用户 4.0 GB</text>
+<rect x="40" y="296" width="926.8" height="72" rx="12" fill="#F0F4FF" stroke="#82A7FC" stroke-width="1.5" data-role="layer"/>
+<text x="60" y="328.8" font-size="18" fill="#245BDB" font-weight="bold">L3 语义长期库</text>
+<text x="60" y="350.2" font-size="12" fill="#646A73">P50 18.5 ms</text>
+<rect x="232.1" y="312" width="231.6" height="40" rx="8" fill="#FFFFFF" stroke="#82A7FC" stroke-width="1" data-role="layer-chip"/>
+<text x="347.9" y="337" font-size="14" fill="#1F2329" text-anchor="middle">1,200 Token 注入</text>
+<rect x="475.7" y="312" width="231.6" height="40" rx="8" fill="#FFFFFF" stroke="#82A7FC" stroke-width="1" data-role="layer-chip"/>
+<text x="591.4" y="337" font-size="14" fill="#1F2329" text-anchor="middle">向量加键值实体库</text>
+<rect x="719.2" y="312" width="231.6" height="40" rx="8" fill="#FFFFFF" stroke="#82A7FC" stroke-width="1" data-role="layer-chip"/>
+<text x="835" y="337" font-size="14" fill="#1F2329" text-anchor="middle">万用户 26.7 GB</text>
+<rect x="40" y="380" width="926.8" height="72" rx="12" fill="#F0FBEF" stroke="#8EE085" stroke-width="1.5" data-role="layer"/>
+<text x="60" y="412.8" font-size="18" fill="#2EA121" font-weight="bold">L4 程序技能库</text>
+<text x="60" y="434.2" font-size="12" fill="#646A73">P50 12.0 ms</text>
+<rect x="232.1" y="396" width="231.6" height="40" rx="8" fill="#FFFFFF" stroke="#8EE085" stroke-width="1" data-role="layer-chip"/>
+<text x="347.9" y="421" font-size="14" fill="#1F2329" text-anchor="middle">900 Token 注入</text>
+<rect x="475.7" y="396" width="231.6" height="40" rx="8" fill="#FFFFFF" stroke="#8EE085" stroke-width="1" data-role="layer-chip"/>
+<text x="591.4" y="421" font-size="14" fill="#1F2329" text-anchor="middle">版本化操作手册</text>
+<rect x="719.2" y="396" width="231.6" height="40" rx="8" fill="#FFFFFF" stroke="#8EE085" stroke-width="1" data-role="layer-chip"/>
+<text x="835" y="421" font-size="14" fill="#1F2329" text-anchor="middle">25 轮花费 $0.0050</text>
+<rect x="978.8" y="128" width="181.2" height="324" rx="12" fill="#F0F4FF" stroke="#82A7FC" stroke-width="1.5" data-role="side"/>
+<text x="1069.4" y="162" font-size="18" fill="#245BDB" font-weight="bold" text-anchor="middle">成本梯度</text>
+<rect x="994.8" y="184" width="149.2" height="44" rx="8" fill="#FFFFFF" stroke="#82A7FC" stroke-width="1"/>
+<text x="1069.4" y="211" font-size="14" fill="#1F2329" text-anchor="middle">L1 成本占比 71.5%</text>
+<rect x="994.8" y="238" width="149.2" height="44" rx="8" fill="#FFFFFF" stroke="#82A7FC" stroke-width="1"/>
+<text x="1069.4" y="265" font-size="14" fill="#1F2329" text-anchor="middle">L3 存量占比 70.2%</text>
+<rect x="994.8" y="292" width="149.2" height="44" rx="8" fill="#FFFFFF" stroke="#82A7FC" stroke-width="1"/>
+<text x="1069.4" y="319" font-size="14" fill="#1F2329" text-anchor="middle">按频次冷热分层</text>
+<text x="40" y="492" font-size="12" fill="#646A73" data-role="source">来源：07-memory-hierarchy/sim_memory_tiers.py --scenario tiers</text>
+</svg>

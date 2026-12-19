@@ -1,0 +1,16 @@
+{
+  "type": "flow",
+  "title": "自底向上五步 Trace 分诊流把定位耗时压进 15 分钟内",
+  "subtitle": "先用 Span 断言排空检索、工具与上下文截断三类确定性缺陷，最后一步才审计模型推理",
+  "source": "来源：AGT-14 线上 Trace 归因标准作业流",
+  "numbered": true,
+  "per_row": 5,
+  "steps": [
+    {"title": "拉取 Span 树", "lines": ["锁定 trace_id", "核对总耗时成本"], "tone": "main"},
+    {"title": "查检索证据", "lines": ["核 Recall@K", "查文档时间戳"], "tone": "contrast"},
+    {"title": "查工具返回值", "lines": ["看状态码与模式", "查静默空载荷"], "tone": "contrast"},
+    {"title": "查提示与截断", "lines": ["比对四区配额", "核冲突规则"], "tone": "risk", "emph": true},
+    {"title": "反事实重放", "lines": ["单层替换验证", "沉淀回归用例"], "tone": "good", "emph": true}
+  ],
+  "labels": ["检索通过", "工具通过", "上下文完整", "确认为模型"]
+}

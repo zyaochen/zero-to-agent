@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 714" width="1200" height="714">
+<rect x="0" y="0" width="1200" height="714" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">预写意图加幂等令牌把 99 次非幂等破坏压到零</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">崩溃发生在远端写入成功、本地回写前时，备机凭确定性幂等键直接命中网关缓存结果</text>
+<line x1="180" y1="186" x2="180" y2="650" stroke="#C9CDD4" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="80" y="128" width="200" height="58" rx="8" fill="#FFFFFF" stroke="#DEE0E3" stroke-width="1.5" data-role="actor"/>
+<text x="180" y="153" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">原工作进程</text>
+<text x="180" y="172" font-size="12" fill="#646A73" text-anchor="middle">Epoch 7</text>
+<line x1="460" y1="186" x2="460" y2="650" stroke="#C9CDD4" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="360" y="128" width="200" height="58" rx="8" fill="#F0FBEF" stroke="#8EE085" stroke-width="1.5" data-role="actor"/>
+<text x="460" y="153" font-size="14" fill="#2EA121" font-weight="bold" text-anchor="middle">意图日志</text>
+<text x="460" y="172" font-size="12" fill="#646A73" text-anchor="middle">持久化 WAL</text>
+<line x1="740" y1="186" x2="740" y2="650" stroke="#C9CDD4" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="640" y="128" width="200" height="58" rx="8" fill="#F0F4FF" stroke="#82A7FC" stroke-width="1.5" data-role="actor"/>
+<text x="740" y="153" font-size="14" fill="#245BDB" font-weight="bold" text-anchor="middle">幂等网关</text>
+<text x="740" y="172" font-size="12" fill="#646A73" text-anchor="middle">去重表</text>
+<line x1="1020" y1="186" x2="1020" y2="650" stroke="#C9CDD4" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="920" y="128" width="200" height="58" rx="8" fill="#FFF5EB" stroke="#FFBA6B" stroke-width="1.5" data-role="actor"/>
+<text x="1020" y="153" font-size="14" fill="#D46B08" font-weight="bold" text-anchor="middle">接管进程</text>
+<text x="1020" y="172" font-size="12" fill="#646A73" text-anchor="middle">Epoch 8</text>
+<rect x="40" y="204" width="85.6" height="24" rx="12" fill="#F5F6F7" stroke="#DEE0E3" stroke-width="1" data-role="pill"/>
+<text x="82.8" y="220.2" font-size="12" fill="#646A73" text-anchor="middle" data-role="pill">故障前执行</text>
+<line x1="133.6" y1="216" x2="1160" y2="216" stroke="#EFF0F1" stroke-width="1"/>
+<text x="190" y="254.6" font-size="13" fill="#1F2329">预写意图与幂等键 K</text>
+<polyline points="180,263 448,263" fill="none" stroke="#8F959E" stroke-width="2"/>
+<polygon points="448,257 458,263 448,269" fill="#8F959E"/>
+<text x="190" y="295.6" font-size="13" fill="#1F2329">执行扣款（Key=K）</text>
+<polyline points="180,304 728,304" fill="none" stroke="#8F959E" stroke-width="2"/>
+<polygon points="728,298 738,304 728,310" fill="#8F959E"/>
+<text x="750" y="336.6" font-size="13" fill="#1F2329">首次执行并缓存回执</text>
+<polyline points="740,345 766,345 766,363 754,363" fill="none" stroke="#8F959E" stroke-width="2"/>
+<polygon points="754,357 744,363 754,369" fill="#8F959E"/>
+<text x="190" y="403.6" font-size="13" fill="#1F2329">回执落盘前崩溃</text>
+<polyline points="180,412 206,412 206,430 194,430" fill="none" stroke="#8F959E" stroke-width="2"/>
+<polygon points="194,424 184,430 194,436" fill="#8F959E"/>
+<rect x="40" y="454" width="111" height="24" rx="12" fill="#F5F6F7" stroke="#DEE0E3" stroke-width="1" data-role="pill"/>
+<text x="95.5" y="470.2" font-size="12" fill="#646A73" text-anchor="middle" data-role="pill">跨进程安全续跑</text>
+<line x1="159" y1="466" x2="1160" y2="466" stroke="#EFF0F1" stroke-width="1"/>
+<text x="1010" y="504.6" font-size="13" fill="#1F2329" text-anchor="end">读取未决意图 Key=K</text>
+<polyline points="1020,513 472,513" fill="none" stroke="#8F959E" stroke-width="2"/>
+<polygon points="472,507 462,513 472,519" fill="#8F959E"/>
+<text x="1010" y="545.5" font-size="13" fill="#1F2329" text-anchor="end">重发请求（Key=K）</text>
+<polyline points="1020,554 752,554" fill="none" stroke="#8F959E" stroke-width="2"/>
+<polygon points="752,548 742,554 752,560" fill="#8F959E"/>
+<text x="750" y="586.5" font-size="13" fill="#1F2329">命中缓存，零重复执行</text>
+<polyline points="740,595 1008,595" fill="none" stroke="#8F959E" stroke-width="2" stroke-dasharray="6 4"/>
+<polygon points="1008,589 1018,595 1008,601" fill="#8F959E"/>
+<text x="1010" y="627.5" font-size="13" fill="#1F2329" text-anchor="end">提交完成事件（Epoch 8）</text>
+<polyline points="1020,636 472,636" fill="none" stroke="#8F959E" stroke-width="2"/>
+<polygon points="472,630 462,636 472,642" fill="#8F959E"/>
+<text x="40" y="690" font-size="12" fill="#646A73" data-role="source">来源：09-checkpoint-resume/sim_checkpoint.py --scenario idempotency</text>
+</svg>

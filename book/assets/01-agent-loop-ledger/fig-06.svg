@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 446" width="1200" height="446">
+<rect x="0" y="0" width="1200" height="446" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">缓存失效周期越短账单越陡，每轮失效令费用放大四倍四</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">Frontier 档位 20 轮任务（累计输入 553.8k tok）；工具耗时超缓存 TTL 或改写系统头会反复触发冷预填充</text>
+<rect x="40" y="128" width="1120" height="254" rx="12" fill="#FFFFFF" stroke="#DEE0E3" stroke-width="1" data-role="table"/>
+<rect x="41" y="129" width="1118" height="43" rx="11" fill="#F5F6F7"/>
+<rect x="41" y="160" width="1118" height="12" fill="#F5F6F7"/>
+<line x1="40" y1="172" x2="1160" y2="172" stroke="#DEE0E3" stroke-width="1"/>
+<line x1="41" y1="214" x2="1159" y2="214" stroke="#EFF0F1" stroke-width="1"/>
+<line x1="41" y1="256" x2="1159" y2="256" stroke="#EFF0F1" stroke-width="1"/>
+<line x1="41" y1="298" x2="1159" y2="298" stroke="#EFF0F1" stroke-width="1"/>
+<line x1="41" y1="340" x2="1159" y2="340" stroke="#EFF0F1" stroke-width="1"/>
+<text x="58" y="155" font-size="14" fill="#1F2329" font-weight="bold">缓存失效频率</text>
+<text x="363.7" y="155" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">前缀命中率</text>
+<text x="554.3" y="155" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">冷预填充词元</text>
+<text x="671.8" y="155" font-size="14" fill="#1F2329" font-weight="bold">总费用</text>
+<text x="904.8" y="155" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">相对热跑</text>
+<text x="1073.7" y="155" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">模型耗时</text>
+<text x="58" y="197.9" font-size="14" fill="#1F2329">永不失效（热跑）</text>
+<text x="363.7" y="197.9" font-size="14" fill="#2EA121" font-weight="bold" text-anchor="middle">92.6%</text>
+<text x="554.3" y="197.9" font-size="14" fill="#1F2329" text-anchor="middle">40,800</text>
+<text x="671.8" y="197.9" font-size="14" fill="#2EA121" font-weight="bold">$0.4023</text>
+<text x="904.8" y="197.9" font-size="14" fill="#1F2329" text-anchor="middle">1.00x</text>
+<text x="1073.7" y="197.9" font-size="14" fill="#1F2329" text-anchor="middle">140.66 s</text>
+<text x="58" y="239.9" font-size="14" fill="#1F2329">每 10 轮失效</text>
+<text x="363.7" y="239.9" font-size="14" fill="#1F2329" text-anchor="middle">87.8%</text>
+<text x="554.3" y="239.9" font-size="14" fill="#1F2329" text-anchor="middle">67,800</text>
+<text x="671.8" y="239.9" font-size="14" fill="#1F2329">$0.4752</text>
+<text x="904.8" y="239.9" font-size="14" fill="#1F2329" text-anchor="middle">1.18x</text>
+<text x="1073.7" y="239.9" font-size="14" fill="#1F2329" text-anchor="middle">141.97 s</text>
+<text x="58" y="281.9" font-size="14" fill="#1F2329">每 5 轮失效</text>
+<text x="363.7" y="281.9" font-size="14" fill="#1F2329" text-anchor="middle">78.0%</text>
+<text x="554.3" y="281.9" font-size="14" fill="#1F2329" text-anchor="middle">121,800</text>
+<text x="671.8" y="281.9" font-size="14" fill="#1F2329">$0.6210</text>
+<text x="904.8" y="281.9" font-size="14" fill="#1F2329" text-anchor="middle">1.54x</text>
+<text x="1073.7" y="281.9" font-size="14" fill="#1F2329" text-anchor="middle">144.60 s</text>
+<text x="58" y="323.9" font-size="14" fill="#1F2329">每 2 轮失效</text>
+<text x="363.7" y="323.9" font-size="14" fill="#D46B08" font-weight="bold" text-anchor="middle">48.8%</text>
+<text x="554.3" y="323.9" font-size="14" fill="#1F2329" text-anchor="middle">283,800</text>
+<text x="671.8" y="323.9" font-size="14" fill="#D46B08" font-weight="bold">$1.0584</text>
+<text x="904.8" y="323.9" font-size="14" fill="#1F2329" text-anchor="middle">2.63x</text>
+<text x="1073.7" y="323.9" font-size="14" fill="#1F2329" text-anchor="middle">152.47 s</text>
+<text x="58" y="365.9" font-size="14" fill="#1F2329">每轮失效（全冷）</text>
+<text x="363.7" y="365.9" font-size="14" fill="#D83931" font-weight="bold" text-anchor="middle">0.0%</text>
+<text x="554.3" y="365.9" font-size="14" fill="#1F2329" text-anchor="middle">553,800</text>
+<text x="671.8" y="365.9" font-size="14" fill="#D83931" font-weight="bold">$1.7874</text>
+<text x="904.8" y="365.9" font-size="14" fill="#D83931" font-weight="bold" text-anchor="middle">4.44x</text>
+<text x="1073.7" y="365.9" font-size="14" fill="#1F2329" text-anchor="middle">165.60 s</text>
+<text x="40" y="422" font-size="12" fill="#646A73" data-role="source">来源：sim_loop.py --scenario cache_ttl --tier frontier --turns 20</text>
+</svg>

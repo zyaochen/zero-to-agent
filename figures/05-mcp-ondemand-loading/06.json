@@ -1,0 +1,65 @@
+{
+  "type": "layers",
+  "title": "进程隔离加 3 秒熔断把多 Server 可用性推升至 99.72%",
+  "subtitle": "6 个 MCP Server 中 1 个卡死时，四层舱壁将爆炸半径从 100% 锁死到 16.7%，越权范围缩至 1",
+  "source": "来源：05-mcp-ondemand-loading/sim_mcp_loader.py --scenario isolation",
+  "layers": [
+    {
+      "name": "会话调度层",
+      "note": "Agent 宿主",
+      "tone": "main",
+      "items": [
+        "目录索引路由",
+        "追加式 Schema 注入",
+        "租户会话上下文"
+      ]
+    },
+    {
+      "name": "治理舱壁层",
+      "note": "按 Server 独立",
+      "tone": "good",
+      "items": [
+        {
+          "label": "3s 硬超时",
+          "emph": true,
+          "tone": "good"
+        },
+        {
+          "label": "3 错熔断器",
+          "sub": "快失败降级"
+        },
+        "并发信号量"
+      ]
+    },
+    {
+      "name": "凭证边界层",
+      "note": "最小权限",
+      "tone": "contrast",
+      "items": [
+        "短效作用域令牌",
+        "仅单 Server 可达",
+        "禁止共享环境变量"
+      ]
+    },
+    {
+      "name": "执行隔离层",
+      "note": "6 独立进程",
+      "tone": "base",
+      "items": [
+        "Code 进程",
+        "Git 进程",
+        "DB 只读进程",
+        "Analytics 隔离舱"
+      ]
+    }
+  ],
+  "side": {
+    "title": "故障收敛",
+    "items": [
+      "P99 停顿 3s",
+      "爆炸半径 16.7%",
+      "可用性 99.72%"
+    ],
+    "tone": "good"
+  }
+}

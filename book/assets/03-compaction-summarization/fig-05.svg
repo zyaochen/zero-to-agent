@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 568" width="1200" height="568">
+<rect x="0" y="0" width="1200" height="568" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">批量压缩仅在折点重算一次，滑窗满载后每轮冷算三万九千</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">Frontier 60 轮抽样追踪未命中预填充词元（千词元）；结构化压缩仅在第 28 与 50 轮出现短尖峰</text>
+<text x="40" y="140" font-size="12" fill="#646A73">单轮冷预填充词元（k）</text>
+<line x1="72.4" y1="452" x2="901.9" y2="452" stroke="#C9CDD4" stroke-width="1"/>
+<text x="62.4" y="456" font-size="12" fill="#646A73" text-anchor="end">0</text>
+<line x1="72.4" y1="392" x2="901.9" y2="392" stroke="#EFF0F1" stroke-width="1"/>
+<text x="62.4" y="396" font-size="12" fill="#646A73" text-anchor="end">10</text>
+<line x1="72.4" y1="332" x2="901.9" y2="332" stroke="#EFF0F1" stroke-width="1"/>
+<text x="62.4" y="336" font-size="12" fill="#646A73" text-anchor="end">20</text>
+<line x1="72.4" y1="272" x2="901.9" y2="272" stroke="#EFF0F1" stroke-width="1"/>
+<text x="62.4" y="276" font-size="12" fill="#646A73" text-anchor="end">30</text>
+<line x1="72.4" y1="212" x2="901.9" y2="212" stroke="#EFF0F1" stroke-width="1"/>
+<text x="62.4" y="216" font-size="12" fill="#646A73" text-anchor="end">40</text>
+<line x1="72.4" y1="152" x2="901.9" y2="152" stroke="#EFF0F1" stroke-width="1"/>
+<text x="62.4" y="156" font-size="12" fill="#646A73" text-anchor="end">50</text>
+<text x="72.4" y="474" font-size="12" fill="#646A73" text-anchor="middle">1轮</text>
+<text x="164.6" y="474" font-size="12" fill="#646A73" text-anchor="middle">10轮</text>
+<text x="256.7" y="474" font-size="12" fill="#646A73" text-anchor="middle">15轮</text>
+<text x="348.9" y="474" font-size="12" fill="#646A73" text-anchor="middle">18轮</text>
+<text x="441.1" y="474" font-size="12" fill="#646A73" text-anchor="middle">25轮</text>
+<text x="533.2" y="474" font-size="12" fill="#646A73" text-anchor="middle">28轮</text>
+<text x="625.4" y="474" font-size="12" fill="#646A73" text-anchor="middle">30轮</text>
+<text x="717.6" y="474" font-size="12" fill="#646A73" text-anchor="middle">45轮</text>
+<text x="809.7" y="474" font-size="12" fill="#646A73" text-anchor="middle">50轮</text>
+<text x="901.9" y="474" font-size="12" fill="#646A73" text-anchor="middle">60轮</text>
+<text x="487.1" y="498" font-size="12" fill="#646A73" text-anchor="middle">会话推进轮次</text>
+<polyline points="72.4,411.2 164.6,437.6 256.7,437.6 348.9,216.8 441.1,216.8 533.2,216.8 625.4,216.8 717.6,216.8 809.7,216.8 901.9,216.8" fill="none" stroke="#F54A45" stroke-width="2.5"/>
+<circle cx="72.4" cy="411.2" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<circle cx="164.6" cy="437.6" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<circle cx="256.7" cy="437.6" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<circle cx="348.9" cy="216.8" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<circle cx="441.1" cy="216.8" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<circle cx="533.2" cy="216.8" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<circle cx="625.4" cy="216.8" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<circle cx="717.6" cy="216.8" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<circle cx="809.7" cy="216.8" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<circle cx="901.9" cy="216.8" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<polyline points="72.4,411.2 164.6,437.6 256.7,437.6 348.9,437.6 441.1,437.6 533.2,368 625.4,437.6 717.6,437.6 809.7,359.6 901.9,437.6" fill="none" stroke="#34C724" stroke-width="2.5"/>
+<circle cx="72.4" cy="411.2" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<text x="80.4" y="401.2" font-size="12" fill="#2EA121" font-weight="bold">6.8</text>
+<circle cx="164.6" cy="437.6" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<text x="164.6" y="425.6" font-size="12" fill="#2EA121" font-weight="bold" text-anchor="middle">2.4</text>
+<circle cx="256.7" cy="437.6" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<text x="248.7" y="427.6" font-size="12" fill="#2EA121" font-weight="bold" text-anchor="end">2.4</text>
+<circle cx="348.9" cy="437.6" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<text x="348.9" y="425.6" font-size="12" fill="#2EA121" font-weight="bold" text-anchor="middle">2.4</text>
+<circle cx="441.1" cy="437.6" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<text x="433.1" y="427.6" font-size="12" fill="#2EA121" font-weight="bold" text-anchor="end">2.4</text>
+<circle cx="533.2" cy="368" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<text x="533.2" y="356" font-size="12" fill="#2EA121" font-weight="bold" text-anchor="middle">14</text>
+<circle cx="625.4" cy="437.6" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<text x="633.4" y="427.6" font-size="12" fill="#2EA121" font-weight="bold">2.4</text>
+<circle cx="717.6" cy="437.6" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<text x="709.6" y="427.6" font-size="12" fill="#2EA121" font-weight="bold" text-anchor="end">2.4</text>
+<circle cx="809.7" cy="359.6" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<text x="809.7" y="347.6" font-size="12" fill="#2EA121" font-weight="bold" text-anchor="middle">15.4</text>
+<circle cx="901.9" cy="437.6" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<text x="913.9" y="221.3" font-size="13" fill="#D83931" font-weight="bold">滑动窗口（每轮丢头破防）</text>
+<text x="913.9" y="438.6" font-size="13" fill="#2EA121" font-weight="bold">批量结构化压缩（50% 水位）</text>
+<text x="913.9" y="454.6" font-size="12" fill="#2EA121">2.4</text>
+<text x="348.9" y="204.8" font-size="13" fill="#D83931" font-weight="bold" text-anchor="middle">18 轮起每轮冷算 39.2k</text>
+<text x="40" y="544" font-size="12" fill="#646A73" data-role="source">来源：sim_compaction.py --scenario sawtooth --tier frontier --turns 60</text>
+</svg>

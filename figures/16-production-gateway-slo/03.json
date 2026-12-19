@@ -1,0 +1,40 @@
+{
+  "type": "graph",
+  "title": "主区故障时三级熔断降级链守住 99.99% 可用性",
+  "subtitle": "连续 5 次主区报错即打开熔断器，请求按同档备区、工作马与自建 MoE 顺序毫秒级平滑降级",
+  "source": "来源：16-production-gateway-slo/sim_prod_slo.py --scenario failover",
+  "stages": [
+    {
+      "name": "流量入口",
+      "nodes": [
+        {"id": "gw", "title": "熔断网关", "sub": "连续 5 错即摘除", "tone": "main", "emph": true}
+      ]
+    },
+    {
+      "name": "一级主备",
+      "nodes": [
+        {"id": "pri", "title": "Frontier 主区", "sub": "故障期 60% 报错", "tone": "risk"},
+        {"id": "bak", "title": "Frontier 备区", "sub": "熔断直切 4.8s", "tone": "good"}
+      ]
+    },
+    {
+      "name": "二级降级",
+      "nodes": [
+        {"id": "bal", "title": "Balanced 池", "sub": "备区 429 降级 0.71%", "tone": "contrast"}
+      ]
+    },
+    {
+      "name": "三级应急",
+      "nodes": [
+        {"id": "moe", "title": "自建 MoE 池", "sub": "全云抖动本地 3.4s", "tone": "base"}
+      ]
+    }
+  ],
+  "edges": [
+    {"from": "gw", "to": "pri", "label": "主路"},
+    {"from": "gw", "to": "bak", "tone": "good", "weight": "heavy"},
+    {"from": "pri", "to": "bal", "label": "回退"},
+    {"from": "bak", "to": "bal"},
+    {"from": "bal", "to": "moe", "label": "应急"}
+  ]
+}

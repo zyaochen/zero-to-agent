@@ -1,0 +1,33 @@
+{
+  "type": "bars",
+  "title": "全抖动叠 20% 重试预算把流量峰值从 5.0 倍压至 1.2 倍",
+  "subtitle": "基准 40 RPS、容量上限 55 RPS、下游中断 5 秒后的峰值放大倍数对比；前三种策略恢复耗时达 25 秒",
+  "source": "来源：06-idempotency-error-recovery/sim_idempotency.py --scenario backoff",
+  "unit": "x",
+  "rows": [
+    {
+      "label": "全抖动 + 20% 重试预算",
+      "value": 1.2,
+      "tone": "good",
+      "note": "峰值 48 RPS / 有效吞吐 100%"
+    },
+    {
+      "label": "指数退避无抖动",
+      "value": 3.55,
+      "tone": "contrast",
+      "note": "峰值 142 RPS / 恢复 25 s"
+    },
+    {
+      "label": "固定间隔 2 秒重试",
+      "value": 4.17,
+      "tone": "risk",
+      "note": "峰值 167 RPS / 恢复 25 s"
+    },
+    {
+      "label": "无退避立即重试",
+      "value": 5.0,
+      "tone": "risk",
+      "note": "峰值 200 RPS / 无效重试 2,178"
+    }
+  ]
+}

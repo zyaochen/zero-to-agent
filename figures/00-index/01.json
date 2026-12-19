@@ -1,0 +1,66 @@
+{
+  "type": "flow",
+  "title": "十六章分五阶段，把最小循环演进为生产级 Agent 运行时",
+  "subtitle": "每阶段围绕同一套 Token 与时延账本推进，全部实验可在默认 CPU 上复算",
+  "source": "来源：zero-to-agent 全书路线规划",
+  "numbered": true,
+  "steps": [
+    {
+      "title": "上下文（01–03）",
+      "lines": [
+        "最小状态机循环",
+        "四区 Token 账本",
+        "压缩与缓存边界"
+      ],
+      "metric": "3 章",
+      "tone": "main"
+    },
+    {
+      "title": "工具（04–06）",
+      "lines": [
+        "Schema 与语法约束",
+        "MCP 按需加载",
+        "幂等与错误恢复"
+      ],
+      "metric": "3 章",
+      "tone": "base"
+    },
+    {
+      "title": "记忆（07–09）",
+      "lines": [
+        "长短记忆分层",
+        "混合检索与溯源",
+        "日志与断点续跑"
+      ],
+      "metric": "3 章",
+      "tone": "base"
+    },
+    {
+      "title": "运行（10–13）",
+      "lines": [
+        "沙箱权限审批门",
+        "多 Agent 隔离",
+        "熔断与异步调度"
+      ],
+      "metric": "4 章",
+      "tone": "contrast",
+      "emph": true
+    },
+    {
+      "title": "治理（14–16）",
+      "lines": [
+        "四层 Trace 归因",
+        "Eval 驱动迭代",
+        "网关与 SLO 上线"
+      ],
+      "metric": "3 章",
+      "tone": "good"
+    }
+  ],
+  "labels": [
+    "控预算",
+    "稳执行",
+    "留状态",
+    "防失控"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "type": "line",
+  "title": "缓存写溢价在两至三轮回本，二十轮摊薄八成四前缀费",
+  "subtitle": "Frontier 档位 32.5k 共享前缀（Z1+Z2），单次冷写 9.75 美分；对比 1.0x/1.25x/2.0x 写倍率",
+  "source": "来源：sim_context_budget.py --scenario breakeven --tier frontier",
+  "x": {
+    "labels": ["1轮", "2轮", "3轮", "5轮", "10轮", "20轮"],
+    "title": "同一前缀在 TTL 内的复用次数 K"
+  },
+  "y": {
+    "title": "单轮摊薄前缀费用（美分）",
+    "min": 0,
+    "max": 21
+  },
+  "series": [
+    {
+      "name": "1小时长写（2.00x 写）",
+      "values": [19.50, 10.24, 7.15, 4.68, 2.83, 1.90],
+      "tone": "risk",
+      "labels": true
+    },
+    {
+      "name": "5分钟短写（1.25x 写）",
+      "values": [12.19, 6.58, 4.71, 3.22, 2.10, 1.54],
+      "tone": "contrast",
+      "labels": true
+    },
+    {
+      "name": "零写溢价（1.00x 写）",
+      "values": [9.75, 5.36, 3.90, 2.73, 1.85, 1.41],
+      "tone": "good",
+      "labels": true
+    }
+  ],
+  "notes": [
+    { "series": 1, "index": 1, "text": "2 轮即低于 9.75 美分冷价" },
+    { "series": 0, "index": 2, "text": "3 轮反超冷价" }
+  ]
+}

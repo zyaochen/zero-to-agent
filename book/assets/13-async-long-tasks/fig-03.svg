@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 568" width="1200" height="568">
+<rect x="0" y="0" width="1200" height="568" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">过载时双轨背压把短任务 P99 等待压至 13.1 秒</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">8 节点池（70% 短任务与 30% 重任务混跑）下三种队列策略的短任务 P99 排队等待时长</text>
+<text x="40" y="140" font-size="12" fill="#646A73">短任务 P99 等待（s）</text>
+<line x1="79.6" y1="452" x2="994.2" y2="452" stroke="#C9CDD4" stroke-width="1"/>
+<text x="69.6" y="456" font-size="12" fill="#646A73" text-anchor="end">0</text>
+<line x1="79.6" y1="352" x2="994.2" y2="352" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="356" font-size="12" fill="#646A73" text-anchor="end">50</text>
+<line x1="79.6" y1="252" x2="994.2" y2="252" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="256" font-size="12" fill="#646A73" text-anchor="end">100</text>
+<line x1="79.6" y1="152" x2="994.2" y2="152" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="156" font-size="12" fill="#646A73" text-anchor="end">150</text>
+<text x="79.6" y="474" font-size="12" fill="#646A73" text-anchor="middle">8 任务/分</text>
+<text x="536.9" y="474" font-size="12" fill="#646A73" text-anchor="middle">12 任务/分</text>
+<text x="994.2" y="474" font-size="12" fill="#646A73" text-anchor="middle">16 任务/分</text>
+<text x="536.9" y="498" font-size="12" fill="#646A73" text-anchor="middle">系统到达率（理论饱和容量 13.6 任务/分）</text>
+<polygon points="79.6,387.2 536.9,380.6 994.2,153.6 994.2,452 79.6,452" fill="#FEF1F1" fill-opacity="0.6"/>
+<polyline points="79.6,387.2 536.9,380.6 994.2,153.6" fill="none" stroke="#F54A45" stroke-width="2.5"/>
+<circle cx="79.6" cy="387.2" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="87.6" y="377.2" font-size="12" fill="#D83931" font-weight="bold">32.4s</text>
+<circle cx="536.9" cy="380.6" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="536.9" y="402.6" font-size="12" fill="#D83931" font-weight="bold" text-anchor="middle">35.7s</text>
+<circle cx="994.2" cy="153.6" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<polyline points="79.6,387.2 536.9,380.6 994.2,228.8" fill="none" stroke="#FF8800" stroke-width="2.5"/>
+<circle cx="79.6" cy="387.2" r="4" fill="#FFFFFF" stroke="#FF8800" stroke-width="2" data-role="series-point"/>
+<text x="87.6" y="407.2" font-size="12" fill="#D46B08" font-weight="bold">32.4s</text>
+<circle cx="536.9" cy="380.6" r="4" fill="#FFFFFF" stroke="#FF8800" stroke-width="2" data-role="series-point"/>
+<text x="528.9" y="370.6" font-size="12" fill="#D46B08" font-weight="bold" text-anchor="end">35.7s</text>
+<circle cx="994.2" cy="228.8" r="4" fill="#FFFFFF" stroke="#FF8800" stroke-width="2" data-role="series-point"/>
+<polyline points="79.6,449.2 536.9,432 994.2,425.8" fill="none" stroke="#34C724" stroke-width="2.5"/>
+<circle cx="79.6" cy="449.2" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<text x="87.6" y="439.2" font-size="12" fill="#2EA121" font-weight="bold">1.4s</text>
+<circle cx="536.9" cy="432" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<text x="536.9" y="420" font-size="12" fill="#2EA121" font-weight="bold" text-anchor="middle">10s</text>
+<circle cx="994.2" cy="425.8" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<text x="1006.2" y="154.6" font-size="13" fill="#D83931" font-weight="bold">无界 FIFO 队列</text>
+<text x="1006.2" y="170.6" font-size="12" fill="#D83931">149.2s</text>
+<text x="1006.2" y="229.8" font-size="13" fill="#D46B08" font-weight="bold">有界尾部丢弃 Q=24</text>
+<text x="1006.2" y="245.8" font-size="12" fill="#D46B08">111.6s</text>
+<text x="1006.2" y="426.8" font-size="13" fill="#2EA121" font-weight="bold">双轨优先背压 Q=24</text>
+<text x="1006.2" y="442.8" font-size="12" fill="#2EA121">13.1s</text>
+<text x="40" y="544" font-size="12" fill="#646A73" data-role="source">来源：13-async-long-tasks/sim_async_tasks.py --scenario backpressure</text>
+</svg>

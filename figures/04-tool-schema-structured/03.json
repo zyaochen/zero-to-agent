@@ -1,0 +1,64 @@
+{
+  "type": "table",
+  "title": "下推位掩码仅损不足百分之一吞吐，朴素正则拖垮六成解码",
+  "subtitle": "Balanced 档位（基线 95 tok/s，单词元 10.53 ms）；对比三层嵌套 JSON 与递归语法树两档复杂度",
+  "source": "来源：sim_tool_schema.py --scenario grammar_overhead --tier balanced",
+  "columns": [
+    "解码约束引擎",
+    "语法复杂度",
+    "冷编译耗时",
+    "有效 TPOT",
+    "吞吐降幅",
+    "语法通过率"
+  ],
+  "rows": [
+    [
+      "无约束提示词",
+      "三层嵌套 JSON",
+      "0.0 ms",
+      "10.53 ms",
+      "0.0%",
+      { "text": "95.5%", "tone": "risk" }
+    ],
+    [
+      "朴素全词表正则",
+      "三层嵌套 JSON",
+      "19.2 ms",
+      { "text": "28.07 ms", "tone": "risk" },
+      { "text": "62.5%", "tone": "risk" },
+      "100.0%"
+    ],
+    [
+      "预编译 FSM",
+      "三层嵌套 JSON",
+      "624.0 ms",
+      "10.99 ms",
+      "4.2%",
+      "100.0%"
+    ],
+    [
+      "下推位掩码",
+      "三层嵌套 JSON",
+      { "text": "67.2 ms", "tone": "good" },
+      { "text": "10.59 ms", "tone": "good" },
+      { "text": "0.6%", "tone": "good" },
+      { "text": "100.0%", "tone": "good" }
+    ],
+    [
+      "预编译 FSM",
+      "递归语法树",
+      { "text": "1430.0 ms", "tone": "contrast" },
+      "11.16 ms",
+      "5.7%",
+      "100.0%"
+    ],
+    [
+      "下推位掩码",
+      "递归语法树",
+      { "text": "154.0 ms", "tone": "good" },
+      { "text": "10.61 ms", "tone": "good" },
+      { "text": "0.8%", "tone": "good" },
+      { "text": "100.0%", "tone": "good" }
+    ]
+  ]
+}

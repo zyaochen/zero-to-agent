@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 493" width="1200" height="493">
+<rect x="0" y="0" width="1200" height="493" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">仅靠提示词引用仍有 11.2% 无支撑主张，后置核验压到 2.1%</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">三种证据溯源管线在引用精确率、无支撑主张、错位归因与核验延迟上的对比</text>
+<rect x="40" y="128" width="357.3" height="301" rx="12" fill="#FEF1F1" stroke="#C9CDD4" stroke-width="1.5" data-role="card"/>
+<rect x="304.5" y="148" width="72.9" height="24" rx="12" fill="#FEF1F1" stroke="#F98E8B" stroke-width="1" data-role="pill"/>
+<text x="340.9" y="164.2" font-size="12" fill="#D83931" text-anchor="middle" data-role="pill">无法审计</text>
+<circle cx="71" cy="157" r="11" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="card-id"/>
+<text x="71" y="162" font-size="13" fill="#D83931" font-weight="bold" text-anchor="middle">①</text>
+<text x="90" y="168.5" font-size="20" fill="#D83931" font-weight="bold" data-role="card-title">无编号原始拼接</text>
+<text x="90" y="191.6" font-size="13" fill="#646A73">直接拼接文本块，不做任何引用要求</text>
+<line x1="60" y1="213" x2="377.3" y2="213" stroke="#EFF0F1" stroke-width="1"/>
+<text x="60" y="247" font-size="14" fill="#646A73">引用精确率</text>
+<text x="377.3" y="247" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">0.0%</text>
+<line x1="60" y1="261" x2="377.3" y2="261" stroke="#EFF0F1" stroke-width="1"/>
+<text x="60" y="285" font-size="14" fill="#646A73">无支撑主张率</text>
+<text x="377.3" y="285" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">18.5%</text>
+<line x1="60" y1="299" x2="377.3" y2="299" stroke="#EFF0F1" stroke-width="1"/>
+<text x="60" y="323" font-size="14" fill="#646A73">错位归因率</text>
+<text x="377.3" y="323" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">24.0%</text>
+<line x1="60" y1="337" x2="377.3" y2="337" stroke="#EFF0F1" stroke-width="1"/>
+<text x="60" y="361" font-size="14" fill="#646A73">可验证回答率</text>
+<text x="377.3" y="361" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">64.0%</text>
+<line x1="60" y1="375" x2="377.3" y2="375" stroke="#EFF0F1" stroke-width="1"/>
+<text x="60" y="399" font-size="14" fill="#646A73">核验耗时</text>
+<text x="377.3" y="399" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">0.0 ms</text>
+<rect x="421.3" y="128" width="357.3" height="301" rx="12" fill="#FFF5EB" stroke="#C9CDD4" stroke-width="1.5" data-role="card"/>
+<rect x="660.3" y="148" width="98.3" height="24" rx="12" fill="#FFF1E0" stroke="#FFBA6B" stroke-width="1" data-role="pill"/>
+<text x="709.5" y="164.2" font-size="12" fill="#D46B08" text-anchor="middle" data-role="pill">存在伪造引用</text>
+<circle cx="452.3" cy="157" r="11" fill="#FFFFFF" stroke="#FF8800" stroke-width="2" data-role="card-id"/>
+<text x="452.3" y="162" font-size="13" fill="#D46B08" font-weight="bold" text-anchor="middle">②</text>
+<text x="471.3" y="168.5" font-size="20" fill="#D46B08" font-weight="bold" data-role="card-title">提示词行内引用</text>
+<text x="471.3" y="191.6" font-size="13" fill="#646A73">提示输出 [cN] 标记但不做后置核验</text>
+<line x1="441.3" y1="213" x2="758.7" y2="213" stroke="#EFF0F1" stroke-width="1"/>
+<text x="441.3" y="247" font-size="14" fill="#646A73">引用精确率</text>
+<text x="758.7" y="247" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">78.4%</text>
+<line x1="441.3" y1="261" x2="758.7" y2="261" stroke="#EFF0F1" stroke-width="1"/>
+<text x="441.3" y="285" font-size="14" fill="#646A73">无支撑主张率</text>
+<text x="758.7" y="285" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">11.2%</text>
+<line x1="441.3" y1="299" x2="758.7" y2="299" stroke="#EFF0F1" stroke-width="1"/>
+<text x="441.3" y="323" font-size="14" fill="#646A73">错位归因率</text>
+<text x="758.7" y="323" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">14.6%</text>
+<line x1="441.3" y1="337" x2="758.7" y2="337" stroke="#EFF0F1" stroke-width="1"/>
+<text x="441.3" y="361" font-size="14" fill="#646A73">可验证回答率</text>
+<text x="758.7" y="361" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">76.5%</text>
+<line x1="441.3" y1="375" x2="758.7" y2="375" stroke="#EFF0F1" stroke-width="1"/>
+<text x="441.3" y="399" font-size="14" fill="#646A73">核验耗时</text>
+<text x="758.7" y="399" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">2.0 ms</text>
+<rect x="802.7" y="128" width="357.3" height="301" rx="12" fill="#F0FBEF" stroke="#C9CDD4" stroke-width="1.5" data-role="card"/>
+<rect x="814.7" y="127" width="333.3" height="3" rx="1.5" fill="#34C724" data-role="colorline"/>
+<rect x="1067.1" y="148" width="72.9" height="24" rx="12" fill="#E4FAE1" stroke="#8EE085" stroke-width="1" data-role="pill"/>
+<text x="1103.6" y="164.2" font-size="12" fill="#2EA121" text-anchor="middle" data-role="pill">生产推荐</text>
+<circle cx="833.7" cy="157" r="11" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="card-id"/>
+<text x="833.7" y="162" font-size="13" fill="#2EA121" font-weight="bold" text-anchor="middle">③</text>
+<text x="852.7" y="168.5" font-size="20" fill="#2EA121" font-weight="bold" data-role="card-title">锚点加逐句核验</text>
+<text x="852.7" y="191.6" font-size="13" fill="#646A73">不可变偏移锚点叠轻量蕴含核验器</text>
+<line x1="822.7" y1="213" x2="1140" y2="213" stroke="#EFF0F1" stroke-width="1"/>
+<text x="822.7" y="247" font-size="14" fill="#646A73">引用精确率</text>
+<text x="1140" y="247" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">96.2%</text>
+<line x1="822.7" y1="261" x2="1140" y2="261" stroke="#EFF0F1" stroke-width="1"/>
+<text x="822.7" y="285" font-size="14" fill="#646A73">无支撑主张率</text>
+<text x="1140" y="285" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">2.1%</text>
+<line x1="822.7" y1="299" x2="1140" y2="299" stroke="#EFF0F1" stroke-width="1"/>
+<text x="822.7" y="323" font-size="14" fill="#646A73">错位归因率</text>
+<text x="1140" y="323" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">1.8%</text>
+<line x1="822.7" y1="337" x2="1140" y2="337" stroke="#EFF0F1" stroke-width="1"/>
+<text x="822.7" y="361" font-size="14" fill="#646A73">可验证回答率</text>
+<text x="1140" y="361" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">94.8%</text>
+<line x1="822.7" y1="375" x2="1140" y2="375" stroke="#EFF0F1" stroke-width="1"/>
+<text x="822.7" y="399" font-size="14" fill="#646A73">核验耗时</text>
+<text x="1140" y="399" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">34.0 ms</text>
+<text x="40" y="469" font-size="12" fill="#646A73" data-role="source">来源：08-hybrid-retrieval-grounding/sim_retrieval.py --scenario grounding</text>
+</svg>

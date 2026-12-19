@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 422" width="1200" height="422">
+<rect x="0" y="0" width="1200" height="422" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">单调纪元围栏把接管恢复锁在 18 秒内且杜绝脑裂</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">租约 TTL 15 秒、扫描 3 秒下，原进程停顿 35 秒苏醒后的迟到写入被存储层 CAS 拒绝</text>
+<rect x="40" y="129" width="14" height="14" rx="3" fill="#FEF1F1" stroke="#F98E8B" stroke-width="1.5"/>
+<text x="62" y="141" font-size="13" fill="#646A73">故障与被拒旧写</text>
+<rect x="190.5" y="129" width="14" height="14" rx="3" fill="#FFF1E0" stroke="#FFBA6B" stroke-width="1.5"/>
+<text x="212.5" y="141" font-size="13" fill="#646A73">租约探测窗口</text>
+<rect x="327.1" y="129" width="14" height="14" rx="3" fill="#E4FAE1" stroke="#8EE085" stroke-width="1.5"/>
+<text x="349.1" y="141" font-size="13" fill="#646A73">合法新纪元执行</text>
+<line x1="605" y1="186" x2="605" y2="322" stroke="#34C724" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="605" y="180" font-size="12" fill="#2EA121" font-weight="bold" text-anchor="middle">MTTR 18.08s</text>
+<line x1="988.1" y1="186" x2="988.1" y2="322" stroke="#F54A45" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="988.1" y="180" font-size="12" fill="#D83931" font-weight="bold" text-anchor="middle">旧进程苏醒</text>
+<text x="181.7" y="214" font-size="14" fill="#1F2329" text-anchor="end">原进程（Epoch 7）</text>
+<rect x="196.7" y="192" width="790.4" height="34" rx="6" fill="#FEF1F1" stroke="#F98E8B" stroke-width="1.5" data-role="span"/>
+<text x="591.9" y="213.5" font-size="13" fill="#D83931" text-anchor="middle">GC 停顿或网络分区 35s</text>
+<rect x="989.1" y="192" width="88.6" height="34" rx="6" fill="#FEF1F1" stroke="#F54A45" stroke-width="2" data-role="span"/>
+<text x="1033.4" y="213.5" font-size="12" fill="#D83931" text-anchor="middle">迟到提交被拒</text>
+<text x="181.7" y="258" font-size="14" fill="#1F2329" text-anchor="end">租约与探测</text>
+<rect x="196.7" y="236" width="337.6" height="34" rx="6" fill="#F5F6F7" stroke="#DEE0E3" stroke-width="1.5" data-role="span"/>
+<text x="365.5" y="257.5" font-size="13" fill="#646A73" text-anchor="middle">租约存活 15s</text>
+<rect x="536.3" y="236" width="65.9" height="34" rx="6" fill="#FFF1E0" stroke="#FFBA6B" stroke-width="1.5" data-role="span"/>
+<text x="181.7" y="302" font-size="14" fill="#1F2329" text-anchor="end">备机（Epoch 8）</text>
+<rect x="606" y="280" width="471.6" height="34" rx="6" fill="#E4FAE1" stroke="#34C724" stroke-width="2" data-role="span"/>
+<text x="841.8" y="301.5" font-size="13" fill="#2EA121" text-anchor="middle">升级纪元 8 并安全接管续跑</text>
+<polyline points="195.7,332 1119.3,332" fill="none" stroke="#8F959E" stroke-width="1.5"/>
+<polygon points="1119.3,326 1129.3,332 1119.3,338" fill="#8F959E"/>
+<line x1="195.7" y1="328" x2="195.7" y2="332" stroke="#8F959E" stroke-width="1.5"/>
+<text x="195.7" y="352" font-size="12" fill="#646A73" text-anchor="middle">0</text>
+<line x1="422.1" y1="328" x2="422.1" y2="332" stroke="#8F959E" stroke-width="1.5"/>
+<text x="422.1" y="352" font-size="12" fill="#646A73" text-anchor="middle">10</text>
+<line x1="535.3" y1="328" x2="535.3" y2="332" stroke="#8F959E" stroke-width="1.5"/>
+<text x="535.3" y="352" font-size="12" fill="#646A73" text-anchor="middle">15</text>
+<line x1="648.5" y1="328" x2="648.5" y2="332" stroke="#8F959E" stroke-width="1.5"/>
+<text x="648.5" y="352" font-size="12" fill="#646A73" text-anchor="middle">20</text>
+<line x1="874.9" y1="328" x2="874.9" y2="332" stroke="#8F959E" stroke-width="1.5"/>
+<text x="874.9" y="352" font-size="12" fill="#646A73" text-anchor="middle">30</text>
+<line x1="1101.3" y1="328" x2="1101.3" y2="332" stroke="#8F959E" stroke-width="1.5"/>
+<text x="1101.3" y="352" font-size="12" fill="#646A73" text-anchor="middle">40</text>
+<text x="1137.3" y="336.5" font-size="12" fill="#646A73">s</text>
+<text x="40" y="398" font-size="12" fill="#646A73" data-role="source">来源：09-checkpoint-resume/sim_checkpoint.py --scenario handover</text>
+</svg>

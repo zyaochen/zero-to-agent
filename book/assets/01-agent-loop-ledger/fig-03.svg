@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 460" width="1200" height="460">
+<rect x="0" y="0" width="1200" height="460" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">十五轮任务跨档位拆账，热缓存把全档位成本压低四分之三</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">固定 15 轮（初始 6.6k，每轮增 2.22k）；Frontier 热跑 $0.280，自建 MoE 低至 $0.019</text>
+<rect x="159.6" y="130" width="12" height="12" rx="3" fill="#F54A45"/>
+<text x="177.6" y="141" font-size="13" fill="#646A73">冷预填充费用</text>
+<rect x="290.3" y="130" width="12" height="12" rx="3" fill="#3370FF"/>
+<text x="308.3" y="141" font-size="13" fill="#646A73">热缓存费用</text>
+<text x="145.6" y="186.9" font-size="14" fill="#1F2329" text-anchor="end">Frontier 旗舰</text>
+<rect x="159.6" y="160" width="1000.4" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="159.6" y="160" width="889.4" height="20" rx="4" fill="#F54A45" data-role="bar"/>
+<text x="1057" y="174.5" font-size="13" fill="#646A73">1.0908 美元</text>
+<rect x="159.6" y="184" width="1000.4" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="159.6" y="184" width="228.3" height="20" rx="4" fill="#3370FF" data-role="bar"/>
+<text x="395.9" y="198.5" font-size="13" fill="#646A73">0.28 美元</text>
+<text x="145.6" y="250.9" font-size="14" fill="#1F2329" text-anchor="end">Balanced 主力</text>
+<rect x="159.6" y="224" width="1000.4" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="159.6" y="224" width="296.5" height="20" rx="4" fill="#F54A45" data-role="bar"/>
+<text x="464.1" y="238.5" font-size="13" fill="#646A73">0.3636 美元</text>
+<rect x="159.6" y="248" width="1000.4" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="159.6" y="248" width="76.1" height="20" rx="4" fill="#3370FF" data-role="bar"/>
+<text x="243.7" y="262.5" font-size="13" fill="#646A73">0.0933 美元</text>
+<text x="145.6" y="314.9" font-size="14" fill="#1F2329" text-anchor="end">Fast 路由</text>
+<rect x="159.6" y="288" width="1000.4" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="159.6" y="288" width="74.1" height="20" rx="4" fill="#F54A45" data-role="bar"/>
+<text x="241.7" y="302.5" font-size="13" fill="#646A73">0.0909 美元</text>
+<rect x="159.6" y="312" width="1000.4" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="159.6" y="312" width="19" height="20" rx="4" fill="#3370FF" data-role="bar"/>
+<text x="186.6" y="326.5" font-size="13" fill="#646A73">0.0233 美元</text>
+<text x="145.6" y="378.9" font-size="14" fill="#1F2329" text-anchor="end">自建 35B MoE</text>
+<rect x="159.6" y="352" width="1000.4" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="159.6" y="352" width="52.4" height="20" rx="4" fill="#F54A45" data-role="bar"/>
+<text x="220" y="366.5" font-size="13" fill="#646A73">0.0643 美元</text>
+<rect x="159.6" y="376" width="1000.4" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="159.6" y="376" width="15.7" height="20" rx="4" fill="#3370FF" data-role="bar"/>
+<text x="183.4" y="390.5" font-size="13" fill="#646A73">0.0193 美元</text>
+<text x="40" y="436" font-size="12" fill="#646A73" data-role="source">来源：sim_loop.py --scenario tiers --turns 15</text>
+</svg>

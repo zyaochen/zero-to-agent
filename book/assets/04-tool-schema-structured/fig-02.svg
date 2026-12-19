@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 588" width="1200" height="588">
+<rect x="0" y="0" width="1200" height="588" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">全量工具定义收隐性税，六十冗余工具二十轮冷耗近两美元</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">Frontier 档位 20 轮仅 Schema 本身账单；120 标准工具占 28.8k 词元，60 冗余工具占 31.2k</text>
+<rect x="299.6" y="130" width="12" height="12" rx="3" fill="#F54A45"/>
+<text x="317.6" y="141" font-size="13" fill="#646A73">20 轮冷预填充 Schema 费</text>
+<rect x="508.4" y="130" width="12" height="12" rx="3" fill="#3370FF"/>
+<text x="526.4" y="141" font-size="13" fill="#646A73">20 轮热缓存 Schema 费</text>
+<text x="285.6" y="186.9" font-size="14" fill="#1F2329" text-anchor="end">5 标准工具（1.2k · 准 99.2%）</text>
+<rect x="299.6" y="160" width="860.4" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="299.6" y="160" width="28.8" height="20" rx="4" fill="#F54A45" data-role="bar"/>
+<text x="336.4" y="174.5" font-size="13" fill="#646A73">0.072 美元</text>
+<rect x="299.6" y="184" width="860.4" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="299.6" y="184" width="4.2" height="20" rx="4" fill="#3370FF" data-role="bar"/>
+<text x="311.8" y="198.5" font-size="13" fill="#646A73">0.0104 美元</text>
+<text x="285.6" y="250.9" font-size="14" fill="#1F2329" text-anchor="end">15 标准工具（3.6k · 准 95.5%）</text>
+<rect x="299.6" y="224" width="860.4" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="299.6" y="224" width="86.5" height="20" rx="4" fill="#F54A45" data-role="bar"/>
+<text x="394.1" y="238.5" font-size="13" fill="#646A73">0.216 美元</text>
+<rect x="299.6" y="248" width="860.4" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="299.6" y="248" width="12.5" height="20" rx="4" fill="#3370FF" data-role="bar"/>
+<text x="320.2" y="262.5" font-size="13" fill="#646A73">0.0313 美元</text>
+<text x="285.6" y="314.9" font-size="14" fill="#1F2329" text-anchor="end">30 标准工具（7.2k · 准 90.2%）</text>
+<rect x="299.6" y="288" width="860.4" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="299.6" y="288" width="172.9" height="20" rx="4" fill="#F54A45" data-role="bar"/>
+<text x="480.6" y="302.5" font-size="13" fill="#646A73">0.432 美元</text>
+<rect x="299.6" y="312" width="860.4" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="299.6" y="312" width="25.1" height="20" rx="4" fill="#3370FF" data-role="bar"/>
+<text x="332.7" y="326.5" font-size="13" fill="#646A73">0.0626 美元</text>
+<text x="285.6" y="378.9" font-size="14" fill="#1F2329" text-anchor="end">60 标准工具（14.4k · 准 80.5%）</text>
+<rect x="299.6" y="352" width="860.4" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="299.6" y="352" width="345.9" height="20" rx="4" fill="#F54A45" data-role="bar"/>
+<text x="653.5" y="366.5" font-size="13" fill="#646A73">0.864 美元</text>
+<rect x="299.6" y="376" width="860.4" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="299.6" y="376" width="50.2" height="20" rx="4" fill="#3370FF" data-role="bar"/>
+<text x="357.8" y="390.5" font-size="13" fill="#646A73">0.1253 美元</text>
+<text x="285.6" y="442.9" font-size="14" fill="#1F2329" text-anchor="end">120 标准工具（28.8k · 准 64.1%）</text>
+<rect x="299.6" y="416" width="860.4" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="299.6" y="416" width="691.8" height="20" rx="4" fill="#F54A45" data-role="bar"/>
+<text x="999.4" y="430.5" font-size="13" fill="#646A73">1.728 美元</text>
+<rect x="299.6" y="440" width="860.4" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="299.6" y="440" width="100.3" height="20" rx="4" fill="#3370FF" data-role="bar"/>
+<text x="407.9" y="454.5" font-size="13" fill="#646A73">0.2506 美元</text>
+<text x="285.6" y="506.9" font-size="14" fill="#1F2329" text-anchor="end">60 冗余工具（31.2k · 准 76.2%）</text>
+<rect x="299.6" y="480" width="860.4" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="299.6" y="480" width="749.4" height="20" rx="4" fill="#F54A45" data-role="bar"/>
+<text x="1057" y="494.5" font-size="13" fill="#646A73">1.872 美元</text>
+<rect x="299.6" y="504" width="860.4" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="299.6" y="504" width="108.6" height="20" rx="4" fill="#3370FF" data-role="bar"/>
+<text x="416.3" y="518.5" font-size="13" fill="#646A73">0.2714 美元</text>
+<text x="40" y="564" font-size="12" fill="#646A73" data-role="source">来源：sim_tool_schema.py --scenario schema_tax --tier frontier</text>
+</svg>

@@ -1,0 +1,37 @@
+{
+  "type": "compare",
+  "title": "两版候选在 5% 灰度分化，尾延迟越界版被自动回滚",
+  "subtitle": "对比 cand-A 与 cand-B 在 5% 线上真实流量下的核心业务与成本红线表现（基线 P99 9.2s）",
+  "source": "来源：15-eval-driven-iteration/sim_eval_harness.py --scenario canary",
+  "cards": [
+    {
+      "id": "①",
+      "title": "cand-A (冗长思维链)",
+      "tone": "risk",
+      "icon": "✗",
+      "verdict": "5% 灰度自动回滚",
+      "rows": [
+        {"k": "任务成功率", "v": "79.4% (达标)"},
+        {"k": "P99 端到端延迟", "v": "13.8 秒 (>11s)", "tone": "risk"},
+        {"k": "单任务成本", "v": "$0.0548 (>0.046)", "tone": "risk"},
+        {"k": "工具失败率", "v": "3.4% (>2.5%)", "tone": "risk"},
+        {"k": "最终裁决", "v": "ROLLBACK", "tone": "risk"}
+      ]
+    },
+    {
+      "id": "②",
+      "title": "cand-B (精简工具集)",
+      "tone": "good",
+      "icon": "✓",
+      "primary": true,
+      "verdict": "逐级晋升全量上线",
+      "rows": [
+        {"k": "任务成功率", "v": "82.1% (+4.1%)", "tone": "good"},
+        {"k": "P99 端到端延迟", "v": "8.3 秒 (达标)", "tone": "good"},
+        {"k": "单任务成本", "v": "$0.0338 (-18%)", "tone": "good"},
+        {"k": "工具失败率", "v": "1.0% (达标)", "tone": "good"},
+        {"k": "最终裁决", "v": "SHIPPED 100%", "tone": "good"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "type": "layers",
+  "title": "生产 Agent 靠五层解耦，上下文与权限控制面决定上限",
+  "subtitle": "括号内数字为对应章节；右侧治理层持续回收线上轨迹反哺调优",
+  "source": "来源：zero-to-agent 运行时分层架构",
+  "layers": [
+    {
+      "name": "上下文引擎",
+      "note": "01–03",
+      "tone": "main",
+      "items": [
+        {
+          "label": "主循环状态机",
+          "sub": "AGT-01"
+        },
+        {
+          "label": "四区预算账本",
+          "sub": "AGT-02",
+          "emph": true,
+          "tone": "main"
+        },
+        {
+          "label": "历史摘要压缩",
+          "sub": "AGT-03"
+        }
+      ]
+    },
+    {
+      "name": "工具与协议",
+      "note": "04–06",
+      "items": [
+        {
+          "label": "结构化输出",
+          "sub": "AGT-04"
+        },
+        {
+          "label": "MCP 按需发现",
+          "sub": "AGT-05"
+        },
+        {
+          "label": "幂等与回滚",
+          "sub": "AGT-06"
+        }
+      ]
+    },
+    {
+      "name": "记忆与状态",
+      "note": "07–09",
+      "tone": "base",
+      "items": [
+        {
+          "label": "分层记忆库",
+          "sub": "AGT-07"
+        },
+        {
+          "label": "混合检索溯源",
+          "sub": "AGT-08"
+        },
+        {
+          "label": "断点续跑日志",
+          "sub": "AGT-09"
+        }
+      ]
+    },
+    {
+      "name": "安全与调度",
+      "note": "10–13",
+      "tone": "contrast",
+      "items": [
+        {
+          "label": "沙箱与审批门",
+          "sub": "AGT-10"
+        },
+        {
+          "label": "多 Agent 隔离",
+          "sub": "AGT-11"
+        },
+        {
+          "label": "熔断与异步池",
+          "sub": "AGT-12·13"
+        }
+      ]
+    }
+  ],
+  "side": {
+    "title": "观测与治理",
+    "items": [
+      "Trace 归因 (14)",
+      "Eval 评测 (15)",
+      "生产 SLO (16)"
+    ],
+    "tone": "good"
+  }
+}

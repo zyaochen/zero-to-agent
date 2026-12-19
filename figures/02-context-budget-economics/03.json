@@ -1,0 +1,29 @@
+{
+  "type": "bars",
+  "title": "头部注入易变字段令缓存归零，二十轮费用暴涨四倍七",
+  "subtitle": "Frontier 档位 20 轮（累计输入完全相同 1,136k tok），仅因四区排布不同导致缓存与费用悬殊",
+  "source": "来源：sim_context_budget.py --scenario placement --tier frontier --turns 20",
+  "unit": " 美元",
+  "rows": [
+    {
+      "label": "尾部隔离（91.2% 命中）",
+      "value": 0.7446,
+      "tone": "good"
+    },
+    {
+      "label": "历史中段改写（74.4% 命中）",
+      "value": 1.2602,
+      "tone": "main"
+    },
+    {
+      "label": "RAG 置前重排（14.2% 命中）",
+      "value": 3.1069,
+      "tone": "contrast"
+    },
+    {
+      "label": "头部写时间戳（0.0% 命中）",
+      "value": 3.5430,
+      "tone": "risk"
+    }
+  ]
+}

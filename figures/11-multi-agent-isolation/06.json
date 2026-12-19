@@ -1,0 +1,39 @@
+{
+  "type": "tree",
+  "title": "多 Agent 拆解先算任务独立度与上下文膨胀，不盲目扇出",
+  "subtitle": "根据耦合度、探索噪声体积与并发路数选择单主控、流水线或受控扇出结构",
+  "source": "来源：AGT-11 多 Agent 选型决策树",
+  "root": {
+    "label": "是否拆多 Agent",
+    "sub": "评估膨胀与耦合",
+    "tone": "main",
+    "children": [
+      {
+        "label": "单任务 < 30k 且强耦合",
+        "sub": "坚持单 Agent",
+        "tone": "base",
+        "children": [
+          {"label": "避免交接衰减", "sub": "零协调税与零冲突"}
+        ]
+      },
+      {
+        "label": "阶段清晰但前后强依赖",
+        "sub": "四段顺序流水线",
+        "tone": "contrast",
+        "children": [
+          {"label": "工件指针接力", "sub": "压降峰值至 22k"}
+        ]
+      },
+      {
+        "label": "高探索噪声且子任务独立",
+        "sub": "主控扇出隔离",
+        "tone": "good",
+        "emph": true,
+        "children": [
+          {"label": "控制扇出 4 至 8 路", "sub": "避开 K>8 冲突反噬"},
+          {"label": "轻量工作节点执行", "sub": "降本 88% 至 94%"}
+        ]
+      }
+    ]
+  }
+}

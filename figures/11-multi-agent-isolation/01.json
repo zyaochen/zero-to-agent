@@ -1,0 +1,43 @@
+{
+  "type": "graph",
+  "title": "子上下文隔离把工具噪声锁在工作节点，只回传精炼证据",
+  "subtitle": "主控节点以 6k 规划上下文扇出并行工作节点，各工作节点消化 14k 模块噪声后通过工件指针回交 600 词元摘要",
+  "source": "来源：AGT-11 多 Agent 上下文隔离架构整理",
+  "stages": [
+    {
+      "name": "主控规划层",
+      "nodes": [
+        {"id": "orch", "title": "主控编排节点", "sub": "Frontier 档位 18.3k 峰值", "tone": "main", "emph": true}
+      ]
+    },
+    {
+      "name": "隔离工作层",
+      "nodes": [
+        {"id": "w1", "title": "工作节点 A", "sub": "独立 18k 探索模块 1-3", "tone": "good"},
+        {"id": "w2", "title": "工作节点 B", "sub": "独立 18k 探索模块 4-6", "tone": "good"},
+        {"id": "w3", "title": "工作节点 C", "sub": "独立 18k 探索模块 7-8", "tone": "good"}
+      ]
+    },
+    {
+      "name": "共享工件层",
+      "nodes": [
+        {"id": "art", "title": "外部工件仓库", "sub": "原始日志与补丁哈希索引", "tone": "contrast", "emph": true}
+      ]
+    },
+    {
+      "name": "汇总校验层",
+      "nodes": [
+        {"id": "merge", "title": "主控汇总与验收", "sub": "只读 600 词元结构证据", "tone": "main"}
+      ]
+    }
+  ],
+  "edges": [
+    {"from": "orch", "to": "w1"},
+    {"from": "orch", "to": "w2", "weight": "heavy"},
+    {"from": "orch", "to": "w3"},
+    {"from": "w1", "to": "art"},
+    {"from": "w2", "to": "art"},
+    {"from": "w3", "to": "art"},
+    {"from": "art", "to": "merge", "label": "指针", "tone": "good", "weight": "heavy"}
+  ]
+}

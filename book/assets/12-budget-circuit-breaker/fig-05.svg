@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 422" width="1200" height="422">
+<rect x="0" y="0" width="1200" height="422" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">多租户滑动窗在 18 秒定向止血，避免 292 美元重试风暴</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">50 并发 Agent 遭遇上游 500 故障 10 分钟内，三种防护层的熔断耗时、资金损失与健康租户影响</text>
+<rect x="40" y="129" width="14" height="14" rx="3" fill="#E4FAE1" stroke="#8EE085" stroke-width="1.5"/>
+<text x="62" y="141" font-size="13" fill="#646A73">定向安全隔离</text>
+<rect x="176.7" y="129" width="14" height="14" rx="3" fill="#FEF1F1" stroke="#F98E8B" stroke-width="1.5"/>
+<text x="198.7" y="141" font-size="13" fill="#646A73">全局误伤或失血</text>
+<line x1="214.2" y1="186" x2="214.2" y2="322" stroke="#34C724" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="214.2" y="180" font-size="12" fill="#2EA121" font-weight="bold" text-anchor="middle">租户定向止血 18s</text>
+<text x="172.7" y="214" font-size="14" fill="#1F2329" text-anchor="end">仅单任务预算</text>
+<rect x="187.7" y="192" width="912.6" height="34" rx="6" fill="#FEF1F1" stroke="#F54A45" stroke-width="2" data-role="span"/>
+<text x="644" y="213.5" font-size="13" fill="#D83931" text-anchor="middle">持续重试 10 轮烧掉 $292.50，伤及 38% 共享配额</text>
+<text x="172.7" y="258" font-size="14" fill="#1F2329" text-anchor="end">全局紧急开关</text>
+<rect x="187.7" y="236" width="66.6" height="34" rx="6" fill="#FFF1E0" stroke="#FFBA6B" stroke-width="1.5" data-role="span"/>
+<text x="221" y="257.5" font-size="13" fill="#D46B08" text-anchor="middle">$25.29</text>
+<rect x="256.3" y="236" width="844" height="34" rx="6" fill="#FEF1F1" stroke="#F98E8B" stroke-width="1.5" data-role="span"/>
+<text x="678.3" y="257.5" font-size="13" fill="#D83931" text-anchor="middle">全局停服：健康租户 100% 受阻</text>
+<text x="172.7" y="302" font-size="14" fill="#1F2329" text-anchor="end">租户令牌桶加熔断</text>
+<rect x="187.7" y="280" width="25.4" height="34" rx="6" fill="#E4FAE1" stroke="#34C724" stroke-width="2" data-role="span"/>
+<rect x="215.2" y="280" width="885.1" height="34" rx="6" fill="#E4FAE1" stroke="#8EE085" stroke-width="1.5" data-role="span"/>
+<text x="657.7" y="301.5" font-size="13" fill="#2EA121" text-anchor="middle">18s 定向隔离故障租户，健康租户 0% 影响</text>
+<polyline points="186.7,332 1119.3,332" fill="none" stroke="#8F959E" stroke-width="1.5"/>
+<polygon points="1119.3,326 1129.3,332 1119.3,338" fill="#8F959E"/>
+<line x1="186.7" y1="328" x2="186.7" y2="332" stroke="#8F959E" stroke-width="1.5"/>
+<text x="186.7" y="352" font-size="12" fill="#646A73" text-anchor="middle">0</text>
+<line x1="278.2" y1="328" x2="278.2" y2="332" stroke="#8F959E" stroke-width="1.5"/>
+<text x="278.2" y="352" font-size="12" fill="#646A73" text-anchor="middle">60</text>
+<line x1="461.1" y1="328" x2="461.1" y2="332" stroke="#8F959E" stroke-width="1.5"/>
+<text x="461.1" y="352" font-size="12" fill="#646A73" text-anchor="middle">180</text>
+<line x1="644" y1="328" x2="644" y2="332" stroke="#8F959E" stroke-width="1.5"/>
+<text x="644" y="352" font-size="12" fill="#646A73" text-anchor="middle">300</text>
+<line x1="872.6" y1="328" x2="872.6" y2="332" stroke="#8F959E" stroke-width="1.5"/>
+<text x="872.6" y="352" font-size="12" fill="#646A73" text-anchor="middle">450</text>
+<line x1="1101.3" y1="328" x2="1101.3" y2="332" stroke="#8F959E" stroke-width="1.5"/>
+<text x="1101.3" y="352" font-size="12" fill="#646A73" text-anchor="middle">600</text>
+<text x="1137.3" y="336.5" font-size="12" fill="#646A73">s</text>
+<text x="40" y="398" font-size="12" fill="#646A73" data-role="source">来源：12-budget-circuit-breaker/sim_circuit_breaker.py --scenario tenant_burst</text>
+</svg>

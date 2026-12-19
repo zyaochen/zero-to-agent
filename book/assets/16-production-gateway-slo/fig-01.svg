@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 516" width="1200" height="516">
+<rect x="0" y="0" width="1200" height="516" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">生产 Agent 网关五层收口路由、缓存、配额与熔断</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">所有 Agent 实例不再直连上游模型密钥，统一经由生产网关完成安全鉴权、亲和调度与账单计量</text>
+<rect x="40" y="128" width="958" height="72" rx="12" fill="#FFFFFF" stroke="#DEE0E3" stroke-width="1.5" data-role="layer"/>
+<text x="60" y="160.8" font-size="18" fill="#646A73" font-weight="bold">租户接入层</text>
+<text x="60" y="182.2" font-size="12" fill="#646A73">入口隔离</text>
+<rect x="196" y="144" width="254" height="40" rx="8" fill="#FFFFFF" stroke="#C9CDD4" stroke-width="1" data-role="layer-chip"/>
+<text x="323" y="169" font-size="14" fill="#1F2329" text-anchor="middle">API 鉴权</text>
+<rect x="462" y="144" width="254" height="40" rx="8" fill="#FFFFFF" stroke="#C9CDD4" stroke-width="1" data-role="layer-chip"/>
+<text x="589" y="169" font-size="14" fill="#1F2329" text-anchor="middle">PII 脱敏检查</text>
+<rect x="728" y="144" width="254" height="40" rx="8" fill="#E1EAFF" stroke="#3370FF" stroke-width="2" data-role="layer-chip"/>
+<text x="855" y="169" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">三轴配额限流</text>
+<rect x="40" y="212" width="958" height="72" rx="12" fill="#FFFFFF" stroke="#DEE0E3" stroke-width="1.5" data-role="layer"/>
+<text x="60" y="244.8" font-size="18" fill="#646A73" font-weight="bold">语义路由层</text>
+<text x="60" y="266.2" font-size="12" fill="#646A73">成本优化</text>
+<rect x="196" y="228" width="254" height="40" rx="8" fill="#FFFFFF" stroke="#C9CDD4" stroke-width="1" data-role="layer-chip"/>
+<text x="323" y="253" font-size="14" fill="#1F2329" text-anchor="middle">意图复杂度分级</text>
+<rect x="462" y="228" width="254" height="40" rx="8" fill="#E4FAE1" stroke="#34C724" stroke-width="2" data-role="layer-chip"/>
+<text x="589" y="253" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">前缀缓存亲和</text>
+<rect x="728" y="228" width="254" height="40" rx="8" fill="#FFFFFF" stroke="#C9CDD4" stroke-width="1" data-role="layer-chip"/>
+<text x="855" y="253" font-size="14" fill="#1F2329" text-anchor="middle">A/B 灰度分流</text>
+<rect x="40" y="296" width="958" height="72" rx="12" fill="#FFFFFF" stroke="#DEE0E3" stroke-width="1.5" data-role="layer"/>
+<text x="60" y="328.8" font-size="18" fill="#646A73" font-weight="bold">容灾降级层</text>
+<text x="60" y="350.2" font-size="12" fill="#646A73">SLO 守卫</text>
+<rect x="196" y="312" width="254" height="40" rx="8" fill="#FFFFFF" stroke="#C9CDD4" stroke-width="1" data-role="layer-chip"/>
+<text x="323" y="337" font-size="14" fill="#1F2329" text-anchor="middle">健康探测</text>
+<rect x="462" y="312" width="254" height="40" rx="8" fill="#FFFFFF" stroke="#F98E8B" stroke-width="1" data-role="layer-chip"/>
+<text x="589" y="337" font-size="14" fill="#1F2329" text-anchor="middle">三级熔断降级</text>
+<rect x="728" y="312" width="254" height="40" rx="8" fill="#FFFFFF" stroke="#C9CDD4" stroke-width="1" data-role="layer-chip"/>
+<text x="855" y="337" font-size="14" fill="#1F2329" text-anchor="middle">超时与对冲请求</text>
+<rect x="40" y="380" width="958" height="72" rx="12" fill="#FFFFFF" stroke="#DEE0E3" stroke-width="1.5" data-role="layer"/>
+<text x="60" y="412.8" font-size="18" fill="#646A73" font-weight="bold">模型连接池</text>
+<text x="60" y="434.2" font-size="12" fill="#646A73">多供应商</text>
+<rect x="196" y="396" width="187.5" height="40" rx="8" fill="#FFFFFF" stroke="#C9CDD4" stroke-width="1" data-role="layer-chip"/>
+<text x="289.8" y="421" font-size="14" fill="#1F2329" text-anchor="middle">Frontier 主备区</text>
+<rect x="395.5" y="396" width="187.5" height="40" rx="8" fill="#FFFFFF" stroke="#C9CDD4" stroke-width="1" data-role="layer-chip"/>
+<text x="489.2" y="421" font-size="14" fill="#1F2329" text-anchor="middle">Balanced 工作池</text>
+<rect x="595" y="396" width="187.5" height="40" rx="8" fill="#FFFFFF" stroke="#C9CDD4" stroke-width="1" data-role="layer-chip"/>
+<text x="688.8" y="421" font-size="14" fill="#1F2329" text-anchor="middle">Fast 路由池</text>
+<rect x="794.5" y="396" width="187.5" height="40" rx="8" fill="#FFFFFF" stroke="#C9CDD4" stroke-width="1" data-role="layer-chip"/>
+<text x="888.2" y="421" font-size="14" fill="#1F2329" text-anchor="middle">自建 MoE 节点</text>
+<rect x="1010" y="128" width="150" height="324" rx="12" fill="#FFF5EB" stroke="#FFBA6B" stroke-width="1.5" data-role="side"/>
+<text x="1085" y="162" font-size="18" fill="#D46B08" font-weight="bold" text-anchor="middle">治理旁路</text>
+<rect x="1026" y="184" width="118" height="44" rx="8" fill="#FFFFFF" stroke="#FFBA6B" stroke-width="1"/>
+<text x="1085" y="211" font-size="14" fill="#1F2329" text-anchor="middle">OTel Trace</text>
+<rect x="1026" y="238" width="118" height="44" rx="8" fill="#FFFFFF" stroke="#FFBA6B" stroke-width="1"/>
+<text x="1085" y="265" font-size="14" fill="#1F2329" text-anchor="middle">成本账本</text>
+<rect x="1026" y="292" width="118" height="44" rx="8" fill="#FFFFFF" stroke="#FFBA6B" stroke-width="1"/>
+<text x="1085" y="319" font-size="14" fill="#1F2329" text-anchor="middle">SLO 燃烧率</text>
+<text x="40" y="492" font-size="12" fill="#646A73" data-role="source">来源：AGT-16 生产网关参考架构</text>
+</svg>

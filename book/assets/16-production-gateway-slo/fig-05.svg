@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 1032" width="1200" height="1032">
+<rect x="0" y="0" width="1200" height="1032" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">12 条上线清单分四大域封堵网关、上下文、安全与治理风险</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">G01 至 G12 全部绑定可脚本化验收阈值，其中 7 项 P0 阻断项实行一票否决制</text>
+<rect x="134.1" y="518.5" width="200" height="59" rx="8" fill="#E1EAFF" stroke="#3370FF" stroke-width="2" data-role="node"/>
+<text x="234.1" y="543.4" font-size="14" fill="#245BDB" font-weight="bold" text-anchor="middle">12 条生产上线清单</text>
+<text x="234.1" y="563.2" font-size="12" fill="#646A73" text-anchor="middle">7 项 P0 + 5 项 P1</text>
+<polyline points="334.1,548 414.1,548" fill="none" stroke="#C9CDD4" stroke-width="1.5"/>
+<polyline points="414.1,228.5 414.1,867.5" fill="none" stroke="#C9CDD4" stroke-width="1.5"/>
+<polyline points="414.1,228.5 494.1,228.5" fill="none" stroke="#C9CDD4" stroke-width="1.5"/>
+<rect x="494.1" y="208.5" width="200" height="40" rx="8" fill="#F0FBEF" stroke="#8EE085" stroke-width="1" data-role="node"/>
+<text x="594.1" y="233.4" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">网关与容灾域</text>
+<polyline points="694.1,228.5 774.1,228.5" fill="none" stroke="#C9CDD4" stroke-width="1.5"/>
+<polyline points="774.1,157.5 774.1,299.5" fill="none" stroke="#C9CDD4" stroke-width="1.5"/>
+<polyline points="774.1,157.5 854.1,157.5" fill="none" stroke="#C9CDD4" stroke-width="1.5"/>
+<rect x="854.1" y="128" width="211.7" height="59" rx="8" fill="#FFFFFF" stroke="#8EE085" stroke-width="1" data-role="node"/>
+<text x="960" y="152.9" font-size="14" fill="#1F2329" text-anchor="middle">G01 三级熔断 (P0)</text>
+<text x="960" y="172.7" font-size="12" fill="#646A73" text-anchor="middle">可用性 ＞= 99.90%</text>
+<polyline points="774.1,228.5 854.1,228.5" fill="none" stroke="#C9CDD4" stroke-width="1.5"/>
+<rect x="854.1" y="199" width="211.7" height="59" rx="8" fill="#FFFFFF" stroke="#8EE085" stroke-width="1" data-role="node"/>
+<text x="960" y="223.9" font-size="14" fill="#1F2329" text-anchor="middle">G02 三轴配额 (P0)</text>
+<text x="960" y="243.7" font-size="12" fill="#646A73" text-anchor="middle">P0 零波及</text>
+<polyline points="774.1,299.5 854.1,299.5" fill="none" stroke="#C9CDD4" stroke-width="1.5"/>
+<rect x="854.1" y="270" width="211.7" height="59" rx="8" fill="#FFFFFF" stroke="#8EE085" stroke-width="1" data-role="node"/>
+<text x="960" y="294.9" font-size="14" fill="#1F2329" text-anchor="middle">G03 缓存亲和 (P1)</text>
+<text x="960" y="314.7" font-size="12" fill="#646A73" text-anchor="middle">命中率 ＞= 72%</text>
+<polyline points="414.1,441.5 494.1,441.5" fill="none" stroke="#C9CDD4" stroke-width="1.5"/>
+<rect x="494.1" y="421.5" width="200" height="40" rx="8" fill="#FFF5EB" stroke="#FFBA6B" stroke-width="1" data-role="node"/>
+<text x="594.1" y="446.4" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">上下文与工具域</text>
+<polyline points="694.1,441.5 774.1,441.5" fill="none" stroke="#C9CDD4" stroke-width="1.5"/>
+<polyline points="774.1,370.5 774.1,512.5" fill="none" stroke="#C9CDD4" stroke-width="1.5"/>
+<polyline points="774.1,370.5 854.1,370.5" fill="none" stroke="#C9CDD4" stroke-width="1.5"/>
+<rect x="854.1" y="341" width="211.7" height="59" rx="8" fill="#FFFFFF" stroke="#FFBA6B" stroke-width="1" data-role="node"/>
+<text x="960" y="365.9" font-size="14" fill="#1F2329" text-anchor="middle">G04 四区预算 (P0)</text>
+<text x="960" y="385.7" font-size="12" fill="#646A73" text-anchor="middle">窗口溢出 = 0%</text>
+<polyline points="774.1,441.5 854.1,441.5" fill="none" stroke="#C9CDD4" stroke-width="1.5"/>
+<rect x="854.1" y="412" width="211.7" height="59" rx="8" fill="#FFFFFF" stroke="#FFBA6B" stroke-width="1" data-role="node"/>
+<text x="960" y="436.9" font-size="14" fill="#1F2329" text-anchor="middle">G05 压缩召回 (P1)</text>
+<text x="960" y="456.7" font-size="12" fill="#646A73" text-anchor="middle">事实召回 ＞= 95%</text>
+<polyline points="774.1,512.5 854.1,512.5" fill="none" stroke="#C9CDD4" stroke-width="1.5"/>
+<rect x="854.1" y="483" width="211.7" height="59" rx="8" fill="#FFFFFF" stroke="#FFBA6B" stroke-width="1" data-role="node"/>
+<text x="960" y="507.9" font-size="14" fill="#1F2329" text-anchor="middle">G06 MCP 懒加载 (P1)</text>
+<text x="960" y="527.7" font-size="12" fill="#646A73" text-anchor="middle">模式占比 ＜= 12%</text>
+<polyline points="414.1,654.5 494.1,654.5" fill="none" stroke="#C9CDD4" stroke-width="1.5"/>
+<rect x="494.1" y="634.5" width="200" height="40" rx="8" fill="#FEF1F1" stroke="#F98E8B" stroke-width="1" data-role="node"/>
+<text x="594.1" y="659.4" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">运行与安全域</text>
+<polyline points="694.1,654.5 774.1,654.5" fill="none" stroke="#C9CDD4" stroke-width="1.5"/>
+<polyline points="774.1,583.5 774.1,725.5" fill="none" stroke="#C9CDD4" stroke-width="1.5"/>
+<polyline points="774.1,583.5 854.1,583.5" fill="none" stroke="#C9CDD4" stroke-width="1.5"/>
+<rect x="854.1" y="554" width="211.7" height="59" rx="8" fill="#FFFFFF" stroke="#F98E8B" stroke-width="1" data-role="node"/>
+<text x="960" y="578.9" font-size="14" fill="#1F2329" text-anchor="middle">G07 沙箱审批 (P0)</text>
+<text x="960" y="598.7" font-size="12" fill="#646A73" text-anchor="middle">越权执行 = 0</text>
+<polyline points="774.1,654.5 854.1,654.5" fill="none" stroke="#C9CDD4" stroke-width="1.5"/>
+<rect x="854.1" y="625" width="211.7" height="59" rx="8" fill="#FFFFFF" stroke="#F98E8B" stroke-width="1" data-role="node"/>
+<text x="960" y="649.9" font-size="14" fill="#1F2329" text-anchor="middle">G08 幂等续跑 (P0)</text>
+<text x="960" y="669.7" font-size="12" fill="#646A73" text-anchor="middle">重复副作用 = 0</text>
+<polyline points="774.1,725.5 854.1,725.5" fill="none" stroke="#C9CDD4" stroke-width="1.5"/>
+<rect x="854.1" y="696" width="211.7" height="59" rx="8" fill="#FFFFFF" stroke="#F98E8B" stroke-width="1" data-role="node"/>
+<text x="960" y="720.9" font-size="14" fill="#1F2329" text-anchor="middle">G09 三层超时 (P1)</text>
+<text x="960" y="740.7" font-size="12" fill="#646A73" text-anchor="middle">僵尸泄漏 ＜= 0.1%</text>
+<polyline points="414.1,867.5 494.1,867.5" fill="none" stroke="#C9CDD4" stroke-width="1.5"/>
+<rect x="494.1" y="847.5" width="200" height="40" rx="8" fill="#F0F4FF" stroke="#82A7FC" stroke-width="1" data-role="node"/>
+<text x="594.1" y="872.4" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">观测与评测域</text>
+<polyline points="694.1,867.5 774.1,867.5" fill="none" stroke="#C9CDD4" stroke-width="1.5"/>
+<polyline points="774.1,796.5 774.1,938.5" fill="none" stroke="#C9CDD4" stroke-width="1.5"/>
+<polyline points="774.1,796.5 854.1,796.5" fill="none" stroke="#C9CDD4" stroke-width="1.5"/>
+<rect x="854.1" y="767" width="211.7" height="59" rx="8" fill="#FFFFFF" stroke="#82A7FC" stroke-width="1" data-role="node"/>
+<text x="960" y="791.9" font-size="14" fill="#1F2329" text-anchor="middle">G10 四层 Trace (P0)</text>
+<text x="960" y="811.7" font-size="12" fill="#646A73" text-anchor="middle">P0 捕获 = 100%</text>
+<polyline points="774.1,867.5 854.1,867.5" fill="none" stroke="#C9CDD4" stroke-width="1.5"/>
+<rect x="854.1" y="838" width="211.7" height="59" rx="8" fill="#FFFFFF" stroke="#82A7FC" stroke-width="1" data-role="node"/>
+<text x="960" y="862.9" font-size="14" fill="#1F2329" text-anchor="middle">G11 离线门禁 (P0)</text>
+<text x="960" y="882.7" font-size="12" fill="#646A73" text-anchor="middle">Pass^3 ＞= 70%</text>
+<polyline points="774.1,938.5 854.1,938.5" fill="none" stroke="#C9CDD4" stroke-width="1.5"/>
+<rect x="854.1" y="909" width="211.7" height="59" rx="8" fill="#FFFFFF" stroke="#82A7FC" stroke-width="1" data-role="node"/>
+<text x="960" y="933.9" font-size="14" fill="#1F2329" text-anchor="middle">G12 灰度回滚 (P1)</text>
+<text x="960" y="953.7" font-size="12" fill="#646A73" text-anchor="middle">RTO ＜= 5 分钟</text>
+<text x="40" y="1008" font-size="12" fill="#646A73" data-role="source">来源：16-production-gateway-slo/sim_prod_slo.py --scenario checklist</text>
+</svg>

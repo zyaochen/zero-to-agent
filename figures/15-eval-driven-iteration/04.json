@@ -1,0 +1,14 @@
+{
+  "type": "cycle",
+  "title": "线上失败 Trace 沉淀为回归集，驱动离线到灰度持续演进",
+  "subtitle": "五个评测工程环节首尾相接，确保每一次线上事故都转化为下一版不可复发的自动化单测",
+  "source": "来源：AGT-15 离线与线上协同评测飞轮",
+  "center": "失败 Trace 零白费",
+  "steps": [
+    {"title": "线上尾部采样", "sub": "捕获 100% 异常轨迹", "tone": "base"},
+    {"title": "去敏沉淀金集", "sub": "按四层根因打标入库", "tone": "good", "emph": true},
+    {"title": "配对离线压测", "sub": "PR 跑 300 题 Pass^3", "tone": "main"},
+    {"title": "影子与小流量", "sub": "0% 影子到 5% 灰度", "tone": "contrast"},
+    {"title": "红线自动裁决", "sub": "越界回滚或放量全推", "tone": "base"}
+  ]
+}

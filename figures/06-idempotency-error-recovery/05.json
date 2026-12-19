@@ -1,0 +1,27 @@
+{
+  "type": "bars",
+  "title": "持久化 Saga 加死信对账把多步写链脏残留从 13.1% 压到零",
+  "subtitle": "5,000 次 5 步写工作流仿真（补偿步骤单次失败率 14%）；仅 0.02% 需进入死信队列人工对账",
+  "source": "来源：06-idempotency-error-recovery/sim_idempotency.py --scenario saga",
+  "unit": "%",
+  "rows": [
+    {
+      "label": "无回滚机制（部分提交遗留）",
+      "value": 13.06,
+      "tone": "risk",
+      "note": "干净回滚仅 1.38%"
+    },
+    {
+      "label": "单次逆序补偿（无重试队列）",
+      "value": 3.68,
+      "tone": "contrast",
+      "note": "干净回滚 10.08%"
+    },
+    {
+      "label": "持久化 Saga + 死信对账",
+      "value": 0.0,
+      "tone": "good",
+      "note": "干净回滚 13.80% / 死信 0.02%"
+    }
+  ]
+}

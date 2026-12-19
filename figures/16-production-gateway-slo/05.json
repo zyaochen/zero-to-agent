@@ -1,0 +1,49 @@
+{
+  "type": "tree",
+  "title": "12 条上线清单分四大域封堵网关、上下文、安全与治理风险",
+  "subtitle": "G01 至 G12 全部绑定可脚本化验收阈值，其中 7 项 P0 阻断项实行一票否决制",
+  "source": "来源：16-production-gateway-slo/sim_prod_slo.py --scenario checklist",
+  "root": {
+    "label": "12 条生产上线清单",
+    "sub": "7 项 P0 + 5 项 P1",
+    "tone": "main",
+    "children": [
+      {
+        "label": "网关与容灾域",
+        "tone": "good",
+        "children": [
+          {"label": "G01 三级熔断 (P0)", "sub": "可用性 >= 99.90%"},
+          {"label": "G02 三轴配额 (P0)", "sub": "P0 零波及"},
+          {"label": "G03 缓存亲和 (P1)", "sub": "命中率 >= 72%"}
+        ]
+      },
+      {
+        "label": "上下文与工具域",
+        "tone": "contrast",
+        "children": [
+          {"label": "G04 四区预算 (P0)", "sub": "窗口溢出 = 0%"},
+          {"label": "G05 压缩召回 (P1)", "sub": "事实召回 >= 95%"},
+          {"label": "G06 MCP 懒加载 (P1)", "sub": "模式占比 <= 12%"}
+        ]
+      },
+      {
+        "label": "运行与安全域",
+        "tone": "risk",
+        "children": [
+          {"label": "G07 沙箱审批 (P0)", "sub": "越权执行 = 0"},
+          {"label": "G08 幂等续跑 (P0)", "sub": "重复副作用 = 0"},
+          {"label": "G09 三层超时 (P1)", "sub": "僵尸泄漏 <= 0.1%"}
+        ]
+      },
+      {
+        "label": "观测与评测域",
+        "tone": "main",
+        "children": [
+          {"label": "G10 四层 Trace (P0)", "sub": "P0 捕获 = 100%"},
+          {"label": "G11 离线门禁 (P0)", "sub": "Pass^3 >= 70%"},
+          {"label": "G12 灰度回滚 (P1)", "sub": "RTO <= 5 分钟"}
+        ]
+      }
+    ]
+  }
+}

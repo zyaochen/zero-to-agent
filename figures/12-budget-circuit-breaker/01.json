@@ -1,0 +1,14 @@
+{
+  "type": "cycle",
+  "title": "五态熔断状态机先反思降级，失控时硬切断并保留现场",
+  "subtitle": "正常运行遇停滞先进反思注入挽回 68.5% 伪死循环，确认不可恢复后硬切断交接现场",
+  "source": "来源：12-budget-circuit-breaker/sim_circuit_breaker.py --scenario state_machine",
+  "center": "伪死循环挽回率 68.5%",
+  "steps": [
+    {"title": "正常运行", "sub": "Frontier 正常推进并计费", "tone": "main"},
+    {"title": "软告警反思", "sub": "注入元提示并禁重复工具", "tone": "contrast", "emph": true},
+    {"title": "模型降档执行", "sub": "切 Balanced 控制探路成本", "tone": "base"},
+    {"title": "半开进展验证", "sub": "查新证据或失败数下降", "tone": "good"},
+    {"title": "硬熔断交接", "sub": "达上限即止损并输出摘要", "tone": "risk", "emph": true}
+  ]
+}

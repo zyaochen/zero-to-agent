@@ -1,0 +1,12 @@
+{
+  "type": "milestones",
+  "title": "四阶段灰度发布用硬指标红线守住全量上线安全",
+  "subtitle": "每个阶段均需同时满足 Pass >= 77.5%、P99 <= 11.0 秒、单任务 <= $0.0460 与工具错 <= 2.5%",
+  "source": "来源：15-eval-driven-iteration/sim_eval_harness.py --scenario canary",
+  "items": [
+    {"when": "阶段 0", "title": "影子流量 0%", "lines": ["异步复制线上请求", "只算分不回用户"], "tone": "base"},
+    {"when": "阶段 1", "title": "金丝雀 5%", "lines": ["真实长尾暴露", "越界立刻自动回滚"], "tone": "contrast", "now": true},
+    {"when": "阶段 2", "title": "扩量灰度 25%", "lines": ["观察 24 小时波峰", "核对工具与缓存"], "tone": "main"},
+    {"when": "阶段 3", "title": "全量放行 100%", "lines": ["更新线上基线快照", "旧版保留热回滚"], "tone": "good"}
+  ]
+}

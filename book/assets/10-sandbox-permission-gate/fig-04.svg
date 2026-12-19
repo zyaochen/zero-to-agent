@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 568" width="1200" height="568">
+<rect x="0" y="0" width="1200" height="568" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">会话人工审批超过八次后，审批疲劳推高盲点误放风险</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">100 次混合工具调用中，不同策略触发的审批次数对应的人工疲劳盲点率与高危逃逸数</text>
+<text x="40" y="140" font-size="12" fill="#646A73">人工审批疲劳盲点率 (%)</text>
+<line x1="79.6" y1="452" x2="1024.1" y2="452" stroke="#C9CDD4" stroke-width="1"/>
+<text x="69.6" y="456" font-size="12" fill="#646A73" text-anchor="end">0</text>
+<line x1="79.6" y1="392" x2="1024.1" y2="392" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="396" font-size="12" fill="#646A73" text-anchor="end">20</text>
+<line x1="79.6" y1="332" x2="1024.1" y2="332" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="336" font-size="12" fill="#646A73" text-anchor="end">40</text>
+<line x1="79.6" y1="272" x2="1024.1" y2="272" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="276" font-size="12" fill="#646A73" text-anchor="end">60</text>
+<line x1="79.6" y1="212" x2="1024.1" y2="212" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="216" font-size="12" fill="#646A73" text-anchor="end">80</text>
+<line x1="79.6" y1="152" x2="1024.1" y2="152" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="156" font-size="12" fill="#646A73" text-anchor="end">100</text>
+<text x="79.6" y="474" font-size="12" fill="#646A73" text-anchor="middle">6 次(分级)</text>
+<text x="268.5" y="474" font-size="12" fill="#646A73" text-anchor="middle">8 次(阈值)</text>
+<text x="457.4" y="474" font-size="12" fill="#646A73" text-anchor="middle">12 次(粗放)</text>
+<text x="646.3" y="474" font-size="12" fill="#646A73" text-anchor="middle">30 次</text>
+<text x="835.2" y="474" font-size="12" fill="#646A73" text-anchor="middle">60 次</text>
+<text x="1024.1" y="474" font-size="12" fill="#646A73" text-anchor="middle">100 次(全问)</text>
+<text x="551.9" y="498" font-size="12" fill="#646A73" text-anchor="middle">单会话人工审批次数</text>
+<polyline points="79.6,452 268.5,452 457.4,428 646.3,341.6 835.2,253.4 1024.1,196.1" fill="none" stroke="#F54A45" stroke-width="2.5"/>
+<circle cx="79.6" cy="452" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="87.6" y="442" font-size="12" fill="#D83931" font-weight="bold">0</text>
+<circle cx="268.5" cy="452" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="268.5" y="440" font-size="12" fill="#D83931" font-weight="bold" text-anchor="middle">0</text>
+<circle cx="457.4" cy="428" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="457.4" y="416" font-size="12" fill="#D83931" font-weight="bold" text-anchor="middle">8</text>
+<circle cx="646.3" cy="341.6" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="654.3" y="361.6" font-size="12" fill="#D83931" font-weight="bold">36.8</text>
+<circle cx="835.2" cy="253.4" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="835.2" y="241.4" font-size="12" fill="#D83931" font-weight="bold" text-anchor="middle">66.2</text>
+<circle cx="1024.1" cy="196.1" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="1036.1" y="197.1" font-size="13" fill="#D83931" font-weight="bold">疲劳盲点率 (%)</text>
+<text x="1036.1" y="213.1" font-size="12" fill="#D83931">85.3</text>
+<text x="465.4" y="448" font-size="13" fill="#D83931" font-weight="bold">粗放白名单 12 次，盲点 8.0%</text>
+<text x="1016.1" y="186.1" font-size="13" fill="#D83931" font-weight="bold" text-anchor="end">步步弹窗 100 次，盲点飙至 85.3%</text>
+<text x="40" y="544" font-size="12" fill="#646A73" data-role="source">来源：10-sandbox-permission-gate/sim_sandbox_gate.py --scenario matrix</text>
+</svg>

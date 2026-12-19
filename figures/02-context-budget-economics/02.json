@@ -1,0 +1,39 @@
+{
+  "type": "bars",
+  "title": "臃肿静态区吞掉六成半窗口，历史跑道缩至十三轮",
+  "subtitle": "对比五类 Agent 画像的静态占用（Z1+Z2）与动态工作历史跑道（Z3），单位千词元（k）",
+  "source": "来源：sim_context_budget.py --scenario zones",
+  "unit": " k",
+  "series": [
+    {
+      "name": "Z1+Z2 静态占用",
+      "tone": "risk"
+    },
+    {
+      "name": "Z3 历史可用跑道",
+      "tone": "good"
+    }
+  ],
+  "rows": [
+    {
+      "label": "代码助手（200k / 65轮）",
+      "values": [32.5, 157.8]
+    },
+    {
+      "label": "值班排障（200k / 46轮）",
+      "values": [44.0, 148.0]
+    },
+    {
+      "label": "深度调研（200k / 43轮）",
+      "values": [64.0, 122.8]
+    },
+    {
+      "label": "客服路由（128k / 68轮）",
+      "values": [27.0, 95.9]
+    },
+    {
+      "label": "臃肿工具集（128k / 13轮）",
+      "values": [84.0, 33.8]
+    }
+  ]
+}

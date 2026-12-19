@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 516" width="1200" height="516">
+<rect x="0" y="0" width="1200" height="516" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">四层结构化 Trace 模型把每次推理与工具调用钉在时间轴上</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">自上而下是 Agent 会话到外部依赖的 Span 树嵌套关系，右侧为全链路脱敏与成本账本旁路</text>
+<rect x="40" y="128" width="948" height="72" rx="12" fill="#F0F4FF" stroke="#82A7FC" stroke-width="1.5" data-role="layer"/>
+<text x="60" y="160.8" font-size="18" fill="#245BDB" font-weight="bold">会话根层</text>
+<text x="60" y="182.2" font-size="12" fill="#646A73">Trace Root</text>
+<rect x="196" y="144" width="185" height="40" rx="8" fill="#FFFFFF" stroke="#82A7FC" stroke-width="1" data-role="layer-chip"/>
+<text x="288.5" y="169" font-size="14" fill="#1F2329" text-anchor="middle">session_id</text>
+<rect x="393" y="144" width="185" height="40" rx="8" fill="#FFFFFF" stroke="#82A7FC" stroke-width="1" data-role="layer-chip"/>
+<text x="485.5" y="169" font-size="14" fill="#1F2329" text-anchor="middle">用户意图哈希</text>
+<rect x="590" y="144" width="185" height="40" rx="8" fill="#FFFFFF" stroke="#82A7FC" stroke-width="1" data-role="layer-chip"/>
+<text x="682.5" y="169" font-size="14" fill="#1F2329" text-anchor="middle">终局评测状态</text>
+<rect x="787" y="144" width="185" height="40" rx="8" fill="#FFFFFF" stroke="#82A7FC" stroke-width="1" data-role="layer-chip"/>
+<text x="879.5" y="169" font-size="14" fill="#1F2329" text-anchor="middle">总美元账单</text>
+<rect x="40" y="212" width="948" height="72" rx="12" fill="#FFFFFF" stroke="#DEE0E3" stroke-width="1.5" data-role="layer"/>
+<text x="60" y="244.8" font-size="18" fill="#646A73" font-weight="bold">规划推理层</text>
+<text x="60" y="266.2" font-size="12" fill="#646A73">LLM Span</text>
+<rect x="196" y="228" width="185" height="40" rx="8" fill="#FFFFFF" stroke="#FFBA6B" stroke-width="1" data-role="layer-chip"/>
+<text x="288.5" y="253" font-size="14" fill="#1F2329" text-anchor="middle">提示版本哈希</text>
+<rect x="393" y="228" width="185" height="40" rx="8" fill="#FFFFFF" stroke="#C9CDD4" stroke-width="1" data-role="layer-chip"/>
+<text x="485.5" y="253" font-size="14" fill="#1F2329" text-anchor="middle">输入与缓存词元</text>
+<rect x="590" y="228" width="185" height="40" rx="8" fill="#FFFFFF" stroke="#C9CDD4" stroke-width="1" data-role="layer-chip"/>
+<text x="682.5" y="253" font-size="14" fill="#1F2329" text-anchor="middle">输出与思维词元</text>
+<rect x="787" y="228" width="185" height="40" rx="8" fill="#FFFFFF" stroke="#C9CDD4" stroke-width="1" data-role="layer-chip"/>
+<text x="879.5" y="253" font-size="14" fill="#1F2329" text-anchor="middle">模型档位与 TTFT</text>
+<rect x="40" y="296" width="948" height="72" rx="12" fill="#FFFFFF" stroke="#DEE0E3" stroke-width="1.5" data-role="layer"/>
+<text x="60" y="328.8" font-size="18" fill="#646A73" font-weight="bold">上下文装配</text>
+<text x="60" y="350.2" font-size="12" fill="#646A73">Context Span</text>
+<rect x="196" y="312" width="250.7" height="40" rx="8" fill="#FFFFFF" stroke="#C9CDD4" stroke-width="1" data-role="layer-chip"/>
+<text x="321.3" y="337" font-size="14" fill="#1F2329" text-anchor="middle">四区预算占比</text>
+<rect x="458.7" y="312" width="250.7" height="40" rx="8" fill="#FEF1F1" stroke="#F54A45" stroke-width="2" data-role="layer-chip"/>
+<text x="584" y="337" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">截断告警位</text>
+<rect x="721.3" y="312" width="250.7" height="40" rx="8" fill="#FFFFFF" stroke="#C9CDD4" stroke-width="1" data-role="layer-chip"/>
+<text x="846.7" y="337" font-size="14" fill="#1F2329" text-anchor="middle">摘要压缩版本</text>
+<rect x="40" y="380" width="948" height="72" rx="12" fill="#FFFFFF" stroke="#DEE0E3" stroke-width="1.5" data-role="layer"/>
+<text x="60" y="412.8" font-size="18" fill="#646A73" font-weight="bold">工具与检索</text>
+<text x="60" y="434.2" font-size="12" fill="#646A73">Leaf Span</text>
+<rect x="196" y="396" width="185" height="40" rx="8" fill="#FFFFFF" stroke="#C9CDD4" stroke-width="1" data-role="layer-chip"/>
+<text x="288.5" y="421" font-size="14" fill="#1F2329" text-anchor="middle">工具名与入参哈希</text>
+<rect x="393" y="396" width="185" height="40" rx="8" fill="#FFFFFF" stroke="#C9CDD4" stroke-width="1" data-role="layer-chip"/>
+<text x="485.5" y="421" font-size="14" fill="#1F2329" text-anchor="middle">HTTP 状态与重试</text>
+<rect x="590" y="396" width="185" height="40" rx="8" fill="#FFFFFF" stroke="#C9CDD4" stroke-width="1" data-role="layer-chip"/>
+<text x="682.5" y="421" font-size="14" fill="#1F2329" text-anchor="middle">Recall@K 与新鲜度</text>
+<rect x="787" y="396" width="185" height="40" rx="8" fill="#FFFFFF" stroke="#C9CDD4" stroke-width="1" data-role="layer-chip"/>
+<text x="879.5" y="421" font-size="14" fill="#1F2329" text-anchor="middle">外部 I/O 耗时</text>
+<rect x="1000" y="128" width="160" height="324" rx="12" fill="#F0FBEF" stroke="#8EE085" stroke-width="1.5" data-role="side"/>
+<text x="1080" y="162" font-size="18" fill="#2EA121" font-weight="bold" text-anchor="middle">隐私与采样</text>
+<rect x="1016" y="184" width="128" height="44" rx="8" fill="#FFFFFF" stroke="#8EE085" stroke-width="1"/>
+<text x="1080" y="211" font-size="14" fill="#1F2329" text-anchor="middle">PII 脱敏</text>
+<rect x="1016" y="238" width="128" height="44" rx="8" fill="#FFFFFF" stroke="#8EE085" stroke-width="1"/>
+<text x="1080" y="265" font-size="14" fill="#1F2329" text-anchor="middle">尾部全采</text>
+<rect x="1016" y="292" width="128" height="44" rx="8" fill="#FFFFFF" stroke="#8EE085" stroke-width="1"/>
+<text x="1080" y="319" font-size="14" fill="#1F2329" text-anchor="middle">大载荷外链</text>
+<text x="40" y="492" font-size="12" fill="#646A73" data-role="source">来源：AGT-14 语义约定与 OTel Span 模型</text>
+</svg>

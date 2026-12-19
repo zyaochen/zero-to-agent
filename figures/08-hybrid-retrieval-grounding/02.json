@@ -1,0 +1,54 @@
+{
+  "type": "bars",
+  "title": "BM25 与向量在符号和语义查询上互补，RRF 重排拉满 0.958",
+  "subtitle": "24 块语料、12 条评测查询下的分项 MRR@10；单路检索必然在一类查询上明显掉分",
+  "source": "来源：08-hybrid-retrieval-grounding/sim_retrieval.py --scenario fusion",
+  "series": [
+    {
+      "name": "精确符号 MRR",
+      "tone": "main"
+    },
+    {
+      "name": "语义改写 MRR",
+      "tone": "contrast"
+    },
+    {
+      "name": "总 MRR@10",
+      "tone": "good"
+    }
+  ],
+  "rows": [
+    {
+      "label": "仅 BM25 词法检索",
+      "values": [
+        1.0,
+        0.25,
+        0.75
+      ]
+    },
+    {
+      "label": "仅稠密向量检索",
+      "values": [
+        0.508,
+        1.0,
+        0.836
+      ]
+    },
+    {
+      "label": "倒数排名融合 (RRF)",
+      "values": [
+        1.0,
+        0.75,
+        0.917
+      ]
+    },
+    {
+      "label": "RRF + 交叉编码重排",
+      "values": [
+        1.0,
+        0.875,
+        0.958
+      ]
+    }
+  ]
+}

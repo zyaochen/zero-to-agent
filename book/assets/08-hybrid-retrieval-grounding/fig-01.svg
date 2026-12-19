@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 435.5" width="1200" height="435.5">
+<rect x="0" y="0" width="1200" height="435.5" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">混合检索四阶段漏斗把 58.5 毫秒换来 94.8% 溯源准确率</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">双路召回补齐精确符号与语义改写短板，经 RRF 融合、交叉重排、同源合并与锚点核验后入模</text>
+<text x="144" y="143" font-size="13" fill="#646A73" font-weight="bold" text-anchor="middle">双路召回</text>
+<text x="448" y="143" font-size="13" fill="#646A73" font-weight="bold" text-anchor="middle">排序融合</text>
+<text x="752" y="143" font-size="13" fill="#646A73" font-weight="bold" text-anchor="middle">预算打包</text>
+<text x="1056" y="143" font-size="13" fill="#646A73" font-weight="bold" text-anchor="middle">溯源注入</text>
+<polyline points="252,190.5 293,190.5 293,240 330,240" fill="none" stroke="#8F959E" stroke-width="2"/>
+<polygon points="330,234 340,240 330,246" fill="#8F959E"/>
+<polyline points="252,289.5 293,289.5 293,240 330,240" fill="none" stroke="#8F959E" stroke-width="2"/>
+<polygon points="330,234 340,240 330,246" fill="#8F959E"/>
+<polyline points="556,339 634,339" fill="none" stroke="#34C724" stroke-width="2"/>
+<polygon points="634,333 644,339 634,345" fill="#34C724"/>
+<polyline points="860,339 938,339" fill="none" stroke="#8F959E" stroke-width="2"/>
+<polygon points="938,333 948,339 938,345" fill="#8F959E"/>
+<polyline points="448,276.5 448,292.5" fill="none" stroke="#3370FF" stroke-width="2"/>
+<polygon points="442,292.5 448,302.5 454,292.5" fill="#3370FF"/>
+<rect x="40" y="158" width="208" height="65" rx="8" fill="#F0F4FF" stroke="#82A7FC" stroke-width="1.5" data-role="node"/>
+<text x="144" y="185.9" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">BM25 词法索引</text>
+<text x="144" y="205.7" font-size="12" fill="#646A73" text-anchor="middle">精确符号 MRR 1.000</text>
+<rect x="40" y="257" width="208" height="65" rx="8" fill="#F0F4FF" stroke="#82A7FC" stroke-width="1.5" data-role="node"/>
+<text x="144" y="284.9" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">稠密向量索引</text>
+<text x="144" y="304.7" font-size="12" fill="#646A73" text-anchor="middle">语义改写 MRR 1.000</text>
+<rect x="344" y="207.5" width="208" height="65" rx="8" fill="#FFF5EB" stroke="#FFBA6B" stroke-width="1.5" data-role="node"/>
+<text x="448" y="235.4" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">RRF 排名融合</text>
+<text x="448" y="255.2" font-size="12" fill="#646A73" text-anchor="middle">k=60，过滤 BM25 零分</text>
+<rect x="344" y="306.5" width="208" height="65" rx="8" fill="#E4FAE1" stroke="#34C724" stroke-width="2" data-role="node"/>
+<text x="448" y="334.4" font-size="14" fill="#2EA121" font-weight="bold" text-anchor="middle">交叉编码重排</text>
+<text x="448" y="354.2" font-size="12" fill="#646A73" text-anchor="middle">M=30 池精排 Top-K</text>
+<rect x="648" y="306.5" width="208" height="65" rx="8" fill="#F0FBEF" stroke="#8EE085" stroke-width="1.5" data-role="node"/>
+<text x="752" y="334.4" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">同源窗合并 + MMR</text>
+<text x="752" y="354.2" font-size="12" fill="#646A73" text-anchor="middle">冗余 0%，1,680 Token</text>
+<rect x="952" y="306.5" width="208" height="65" rx="8" fill="#F0F4FF" stroke="#82A7FC" stroke-width="1.5" data-role="node"/>
+<text x="1056" y="334.4" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">不可变锚点核验</text>
+<text x="1056" y="354.2" font-size="12" fill="#646A73" text-anchor="middle">引用精确率 96.2%</text>
+<text x="40" y="411.5" font-size="12" fill="#646A73" data-role="source">来源：本文整理（对齐 08-hybrid-retrieval-grounding/sim_retrieval.py 流水线）</text>
+</svg>

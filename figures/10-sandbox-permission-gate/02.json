@@ -1,0 +1,31 @@
+{
+  "type": "matrix",
+  "title": "四级权限矩阵把九成日常操作留给沙箱，高危写进审批门",
+  "subtitle": "横轴是变更爆炸半径，纵轴是操作可逆性；按两轴划定自动放行、人工审批与硬阻断边界",
+  "source": "来源：10-sandbox-permission-gate/sim_sandbox_gate.py --scenario matrix",
+  "x": {"label": "爆炸半径", "low": "工作区内", "high": "跨系统生产"},
+  "y": {"label": "可逆性", "low": "不可逆", "high": "完全可逆"},
+  "quadrants": [
+    {
+      "title": "L0 只读 / L1 沙箱写（86% 自动）",
+      "items": ["文件检索与代码差异", "沙箱内改代码跑单测", "失败可秒级回滚快照"],
+      "tone": "good",
+      "highlight": true
+    },
+    {
+      "title": "L2 外部变更（审批门 6 次）",
+      "items": ["推送远端分支与建 PR", "预发环境接口写操作", "超时 120s 降级提案"],
+      "tone": "contrast"
+    },
+    {
+      "title": "L1 受限清理（只读隔离）",
+      "items": ["清理工作区构建产物", "严格锁死 /workspace 根", "禁止符号链接越狱"],
+      "tone": "base"
+    },
+    {
+      "title": "L3 破坏与提权（默认硬拒）",
+      "items": ["rm -rf 与 force push", "读私钥与外传环境变量", "管道拉脚本执行零容忍"],
+      "tone": "risk"
+    }
+  ]
+}

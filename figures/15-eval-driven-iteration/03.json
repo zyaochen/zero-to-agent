@@ -1,0 +1,14 @@
+{
+  "type": "bars",
+  "title": "回归集不足百题时，统计噪声吞没 5% 以内真实改动",
+  "subtitle": "基准成功率 72% 下，不同回归集规模用配对检验检出真实 +5% 提升的统计功效（右侧注 CI 费用）",
+  "source": "来源：15-eval-driven-iteration/sim_eval_harness.py --scenario power",
+  "unit": "%",
+  "ref": {"value": 80, "label": "工程统计功效基准 80%"},
+  "rows": [
+    {"label": "N = 30 题 (CI95 ±16.1%)", "value": 11.7, "tone": "risk", "note": "盲测噪声极大，单轮 $0.91"},
+    {"label": "N = 100 题 (CI95 ±8.8%)", "value": 27.8, "tone": "contrast", "note": "仅够冒烟拦 P0，单轮 $3.02"},
+    {"label": "N = 300 题 (CI95 ±5.1%)", "value": 66.1, "tone": "main", "note": "日常 PR 发布门禁，单轮 $9.06"},
+    {"label": "N = 1,000 题 (CI95 ±2.8%)", "value": 99.1, "tone": "good", "note": "大版本夜间全量，单轮 $30.20"}
+  ]
+}

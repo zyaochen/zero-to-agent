@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 457" width="1200" height="457">
+<rect x="0" y="0" width="1200" height="457" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">分层错误状态机让运行时消化瞬态故障，只把语义错交回模型</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">按传输、校验、业务前提与致命四类分流，避免把 503 与 401 抛给 LLM 空转</text>
+<text x="180" y="143" font-size="13" fill="#646A73" font-weight="bold" text-anchor="middle">工具返回</text>
+<text x="600" y="143" font-size="13" fill="#646A73" font-weight="bold" text-anchor="middle">错误分类器</text>
+<text x="1020" y="143" font-size="13" fill="#646A73" font-weight="bold" text-anchor="middle">分流处置</text>
+<polyline points="294,275.5 387,275.5 387,190.5 476,190.5" fill="none" stroke="#8F959E" stroke-width="2"/>
+<polygon points="476,184.5 486,190.5 476,196.5" fill="#8F959E"/>
+<polyline points="294,275.5 476,275.5" fill="none" stroke="#8F959E" stroke-width="2"/>
+<polygon points="476,269.5 486,275.5 476,281.5" fill="#8F959E"/>
+<polyline points="294,275.5 387,275.5 387,360.5 476,360.5" fill="none" stroke="#8F959E" stroke-width="2"/>
+<polygon points="476,354.5 486,360.5 476,366.5" fill="#8F959E"/>
+<polyline points="714,190.5 896,190.5" fill="none" stroke="#34C724" stroke-width="2"/>
+<polygon points="896,184.5 906,190.5 896,196.5" fill="#34C724"/>
+<polyline points="714,275.5 896,275.5" fill="none" stroke="#3370FF" stroke-width="2"/>
+<polygon points="896,269.5 906,275.5 896,281.5" fill="#3370FF"/>
+<polyline points="714,360.5 896,360.5" fill="none" stroke="#F54A45" stroke-width="2"/>
+<polygon points="896,354.5 906,360.5 896,366.5" fill="#F54A45"/>
+<rect x="70" y="243" width="220" height="65" rx="8" fill="#F0F4FF" stroke="#82A7FC" stroke-width="1.5" data-role="node"/>
+<text x="180" y="270.9" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">工具调用异常</text>
+<text x="180" y="290.7" font-size="12" fill="#646A73" text-anchor="middle">原始错误与状态码</text>
+<rect x="490" y="158" width="220" height="65" rx="8" fill="#F0FBEF" stroke="#8EE085" stroke-width="1.5" data-role="node"/>
+<text x="600" y="185.9" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">瞬态传输错 (45%)</text>
+<text x="600" y="205.7" font-size="12" fill="#646A73" text-anchor="middle">503 / 超时 / 断连</text>
+<rect x="490" y="243" width="220" height="65" rx="8" fill="#FFF5EB" stroke="#FFBA6B" stroke-width="1.5" data-role="node"/>
+<text x="600" y="270.9" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">校验与语义错 (45%)</text>
+<text x="600" y="290.7" font-size="12" fill="#646A73" text-anchor="middle">缺字段 / 版本冲突</text>
+<rect x="490" y="328" width="220" height="65" rx="8" fill="#FEF1F1" stroke="#F98E8B" stroke-width="1.5" data-role="node"/>
+<text x="600" y="355.9" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">致命权限错 (10%)</text>
+<text x="600" y="375.7" font-size="12" fill="#646A73" text-anchor="middle">401 / 403 / 预算尽</text>
+<rect x="910" y="158" width="220" height="65" rx="8" fill="#E4FAE1" stroke="#34C724" stroke-width="2" data-role="node"/>
+<text x="1020" y="185.9" font-size="14" fill="#2EA121" font-weight="bold" text-anchor="middle">全抖动退避重试</text>
+<text x="1020" y="205.7" font-size="12" fill="#646A73" text-anchor="middle">0 轮模型消耗</text>
+<rect x="910" y="243" width="220" height="65" rx="8" fill="#F0F4FF" stroke="#82A7FC" stroke-width="1.5" data-role="node"/>
+<text x="1020" y="270.9" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">结构化错误信封</text>
+<text x="1020" y="290.7" font-size="12" fill="#646A73" text-anchor="middle">140 Token 回传 LLM</text>
+<rect x="910" y="328" width="220" height="65" rx="8" fill="#FEF1F1" stroke="#F98E8B" stroke-width="1.5" data-role="node"/>
+<text x="1020" y="355.9" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">立即中断并升级</text>
+<text x="1020" y="375.7" font-size="12" fill="#646A73" text-anchor="middle">45 ms 快失败</text>
+<text x="40" y="433" font-size="12" fill="#646A73" data-role="source">来源：本文整理（对齐 AGT-06 错误分类与退避恢复状态机）</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 420" width="1200" height="420">
+<rect x="0" y="0" width="1200" height="420" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">追加式延迟发现比全量预挂载省下 62% 会话费用</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">180 工具目录 20 轮会话总美元成本（Frontier 档）；改写 tools 数组因 4 次缓存失效贵于静态子集</text>
+<text x="251" y="176.5" font-size="14" fill="#1F2329" text-anchor="end">追加式延迟发现（0 次失效）</text>
+<rect x="265" y="157.6" width="895" height="28" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="265" y="157.6" width="237.5" height="28" rx="4" fill="#34C724" data-role="bar"/>
+<text x="510.6" y="176.1" font-size="13" fill="#2EA121" font-weight="bold">0.2904 $</text>
+<text x="586.6" y="176.1" font-size="13" fill="#646A73">· 命中 91.8% / 成功 94.6%</text>
+<text x="251" y="218.5" font-size="14" fill="#1F2329" text-anchor="end">静态子集 35 工具（0 次失效）</text>
+<rect x="265" y="199.6" width="895" height="28" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="265" y="199.6" width="295.3" height="28" rx="4" fill="#BBBFC4" data-role="bar"/>
+<text x="568.3" y="218.1" font-size="13" fill="#646A73">0.361 $</text>
+<text x="621.6" y="218.1" font-size="13" fill="#646A73">· 命中 92.9% / 成功 81.5%</text>
+<text x="251" y="260.5" font-size="14" fill="#1F2329" text-anchor="end">改写 tools 数组（4 次失效）</text>
+<rect x="265" y="241.6" width="895" height="28" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="265" y="241.6" width="327.8" height="28" rx="4" fill="#FF8800" data-role="bar"/>
+<text x="600.9" y="260.1" font-size="13" fill="#D46B08" font-weight="bold">0.4008 $</text>
+<text x="676.9" y="260.1" font-size="13" fill="#646A73">· 命中 79.7% / 成功 92.8%</text>
+<text x="251" y="302.5" font-size="14" fill="#1F2329" text-anchor="end">全量预挂载 180 工具</text>
+<rect x="265" y="283.6" width="895" height="28" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="265" y="283.6" width="625.5" height="28" rx="4" fill="#F54A45" data-role="bar"/>
+<text x="898.5" y="302.1" font-size="13" fill="#D83931" font-weight="bold">0.7647 $</text>
+<text x="974.5" y="302.1" font-size="13" fill="#646A73">· 命中 94.3% / 成功 79.4%</text>
+<text x="40" y="396" font-size="12" fill="#646A73" data-role="source">来源：05-mcp-ondemand-loading/sim_mcp_loader.py --scenario discovery</text>
+</svg>

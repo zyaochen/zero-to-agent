@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 568" width="1200" height="568">
+<rect x="0" y="0" width="1200" height="568" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">四十轮累加输入近两百万词元，热缓存省去八成三费用</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">Frontier 档位（初始 6.6k，每轮新增 2.22k）；不缓存按二次方爬升至 $6.24，追加热缓存压至 $1.06</text>
+<text x="40" y="140" font-size="12" fill="#646A73">累计推理费用（美元）</text>
+<line x1="65.2" y1="452" x2="937.3" y2="452" stroke="#C9CDD4" stroke-width="1"/>
+<text x="55.2" y="456" font-size="12" fill="#646A73" text-anchor="end">0</text>
+<line x1="65.2" y1="377" x2="937.3" y2="377" stroke="#EFF0F1" stroke-width="1"/>
+<text x="55.2" y="381" font-size="12" fill="#646A73" text-anchor="end">2</text>
+<line x1="65.2" y1="302" x2="937.3" y2="302" stroke="#EFF0F1" stroke-width="1"/>
+<text x="55.2" y="306" font-size="12" fill="#646A73" text-anchor="end">4</text>
+<line x1="65.2" y1="227" x2="937.3" y2="227" stroke="#EFF0F1" stroke-width="1"/>
+<text x="55.2" y="231" font-size="12" fill="#646A73" text-anchor="end">6</text>
+<line x1="65.2" y1="152" x2="937.3" y2="152" stroke="#EFF0F1" stroke-width="1"/>
+<text x="55.2" y="156" font-size="12" fill="#646A73" text-anchor="end">8</text>
+<text x="65.2" y="474" font-size="12" fill="#646A73" text-anchor="middle">1轮</text>
+<text x="210.6" y="474" font-size="12" fill="#646A73" text-anchor="middle">3轮</text>
+<text x="355.9" y="474" font-size="12" fill="#646A73" text-anchor="middle">5轮</text>
+<text x="501.3" y="474" font-size="12" fill="#646A73" text-anchor="middle">10轮</text>
+<text x="646.6" y="474" font-size="12" fill="#646A73" text-anchor="middle">20轮</text>
+<text x="792" y="474" font-size="12" fill="#646A73" text-anchor="middle">30轮</text>
+<text x="937.3" y="474" font-size="12" fill="#646A73" text-anchor="middle">40轮</text>
+<text x="501.3" y="498" font-size="12" fill="#646A73" text-anchor="middle">Agent 循环执行轮数 N</text>
+<polyline points="65.2,451 210.6,448.3 355.9,444.6 501.3,431 646.6,385 792,314 937.3,218" fill="none" stroke="#F54A45" stroke-width="2.5"/>
+<circle cx="65.2" cy="451" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="73.2" y="441" font-size="12" fill="#D83931" font-weight="bold">0.026</text>
+<circle cx="210.6" cy="448.3" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="210.6" y="436.3" font-size="12" fill="#D83931" font-weight="bold" text-anchor="middle">0.098</text>
+<circle cx="355.9" cy="444.6" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="355.9" y="432.6" font-size="12" fill="#D83931" font-weight="bold" text-anchor="middle">0.197</text>
+<circle cx="501.3" cy="431" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="493.3" y="421" font-size="12" fill="#D83931" font-weight="bold" text-anchor="end">0.561</text>
+<circle cx="646.6" cy="385" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="646.6" y="407" font-size="12" fill="#D83931" font-weight="bold" text-anchor="middle">1.787</text>
+<circle cx="792" cy="314" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="800" y="334" font-size="12" fill="#D83931" font-weight="bold">3.68</text>
+<circle cx="937.3" cy="218" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<polyline points="65.2,451 210.6,450 355.9,448.8 501.3,445.5 646.6,436.9 792,425.9 937.3,412.3" fill="none" stroke="#34C724" stroke-width="2.5"/>
+<circle cx="65.2" cy="451" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<circle cx="210.6" cy="450" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<circle cx="355.9" cy="448.8" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<circle cx="501.3" cy="445.5" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<circle cx="646.6" cy="436.9" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<text x="646.6" y="424.9" font-size="12" fill="#2EA121" font-weight="bold" text-anchor="middle">0.402</text>
+<circle cx="792" cy="425.9" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<text x="792" y="413.9" font-size="12" fill="#2EA121" font-weight="bold" text-anchor="middle">0.697</text>
+<circle cx="937.3" cy="412.3" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<text x="949.3" y="219" font-size="13" fill="#D83931" font-weight="bold">冷预填充（0% 命中）</text>
+<text x="949.3" y="235" font-size="12" fill="#D83931">6.239</text>
+<text x="949.3" y="413.3" font-size="13" fill="#2EA121" font-weight="bold">追加热缓存（96.2% 命中）</text>
+<text x="949.3" y="429.3" font-size="12" fill="#2EA121">1.058</text>
+<text x="929.3" y="208" font-size="13" fill="#D83931" font-weight="bold" text-anchor="end">40 轮冷跑 $6.24</text>
+<text x="40" y="544" font-size="12" fill="#646A73" data-role="source">来源：sim_loop.py --scenario quadratic --tier frontier</text>
+</svg>

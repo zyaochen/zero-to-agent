@@ -1,0 +1,26 @@
+{
+  "type": "sequence",
+  "title": "预写意图加幂等令牌把 99 次非幂等破坏压到零",
+  "subtitle": "崩溃发生在远端写入成功、本地回写前时，备机凭确定性幂等键直接命中网关缓存结果",
+  "source": "来源：09-checkpoint-resume/sim_checkpoint.py --scenario idempotency",
+  "actors": [
+    {"name": "原工作进程", "sub": "Epoch 7"},
+    {"name": "意图日志", "sub": "持久化 WAL", "tone": "good"},
+    {"name": "幂等网关", "sub": "去重表", "tone": "main"},
+    {"name": "接管进程", "sub": "Epoch 8", "tone": "contrast"}
+  ],
+  "messages": [
+    {"from": "原工作进程", "to": "意图日志", "text": "预写意图与幂等键 K"},
+    {"from": "原工作进程", "to": "幂等网关", "text": "执行扣款（Key=K）"},
+    {"from": "幂等网关", "to": "幂等网关", "text": "首次执行并缓存回执"},
+    {"from": "原工作进程", "to": "原工作进程", "text": "回执落盘前崩溃"},
+    {"from": "接管进程", "to": "意图日志", "text": "读取未决意图 Key=K"},
+    {"from": "接管进程", "to": "幂等网关", "text": "重发请求（Key=K）"},
+    {"from": "幂等网关", "to": "接管进程", "text": "命中缓存，零重复执行", "reply": true},
+    {"from": "接管进程", "to": "意图日志", "text": "提交完成事件（Epoch 8）"}
+  ],
+  "sections": [
+    {"at": 0, "label": "故障前执行"},
+    {"at": 4, "label": "跨进程安全续跑"}
+  ]
+}

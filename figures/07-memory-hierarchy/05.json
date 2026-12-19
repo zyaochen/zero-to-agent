@@ -1,0 +1,35 @@
+{
+  "type": "cycle",
+  "title": "未校验长期记忆把单次幻觉放大为 11.87% 的跨会话级联故障",
+  "subtitle": "外部网页注入或模型臆测一旦落入长期库，会在后续会话被反复召回并自我强化；绿色环节切断反馈",
+  "source": "来源：07-memory-hierarchy/sim_memory_tiers.py --scenario poisoning",
+  "center": "级联会话 11.87% 降至 0.35%",
+  "steps": [
+    {
+      "title": "单次幻觉或注入",
+      "sub": "外部网页夹带指令或模型臆断",
+      "tone": "risk"
+    },
+    {
+      "title": "无校验直写 L3",
+      "sub": "被当成高置信度事实持久化",
+      "tone": "risk"
+    },
+    {
+      "title": "跨会话再次召回",
+      "sub": "混入系统背景提升可信权重",
+      "tone": "contrast"
+    },
+    {
+      "title": "生成二次错误",
+      "sub": "幻觉率从 4% 跃升至 32%",
+      "tone": "risk"
+    },
+    {
+      "title": "隔离舱与冲突审计",
+      "sub": "来源打标、双源核验、按代回滚",
+      "tone": "good",
+      "emph": true
+    }
+  ]
+}

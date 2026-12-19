@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 568" width="1200" height="568">
+<rect x="0" y="0" width="1200" height="568" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">工具数增至 400 时选型准确率跌至 62%，窗口占掉 64%</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">Frontier 档（200k 窗口，单工具 320 Token）：干扰项膨胀同步推高上下文占比并压缩选型精度</text>
+<text x="40" y="140" font-size="12" fill="#646A73">百分比（%）</text>
+<line x1="79.6" y1="452" x2="953.2" y2="452" stroke="#C9CDD4" stroke-width="1"/>
+<text x="69.6" y="456" font-size="12" fill="#646A73" text-anchor="end">0</text>
+<line x1="79.6" y1="392" x2="953.2" y2="392" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="396" font-size="12" fill="#646A73" text-anchor="end">25</text>
+<line x1="79.6" y1="332" x2="953.2" y2="332" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="336" font-size="12" fill="#646A73" text-anchor="end">50</text>
+<line x1="79.6" y1="272" x2="953.2" y2="272" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="276" font-size="12" fill="#646A73" text-anchor="end">75</text>
+<line x1="79.6" y1="212" x2="953.2" y2="212" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="216" font-size="12" fill="#646A73" text-anchor="end">100</text>
+<line x1="79.6" y1="152" x2="953.2" y2="152" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="156" font-size="12" fill="#646A73" text-anchor="end">125</text>
+<text x="79.6" y="474" font-size="12" fill="#646A73" text-anchor="middle">10</text>
+<text x="254.3" y="474" font-size="12" fill="#646A73" text-anchor="middle">30</text>
+<text x="429" y="474" font-size="12" fill="#646A73" text-anchor="middle">60</text>
+<text x="603.8" y="474" font-size="12" fill="#646A73" text-anchor="middle">120</text>
+<text x="778.5" y="474" font-size="12" fill="#646A73" text-anchor="middle">240</text>
+<text x="953.2" y="474" font-size="12" fill="#646A73" text-anchor="middle">400</text>
+<text x="516.4" y="498" font-size="12" fill="#646A73" text-anchor="middle">全量预挂载 MCP 工具数</text>
+<polyline points="79.6,220.9 254.3,222.1 429,224.2 603.8,229.8 778.5,249.2 953.2,303" fill="none" stroke="#3370FF" stroke-width="2.5"/>
+<circle cx="79.6" cy="220.9" r="4" fill="#FFFFFF" stroke="#3370FF" stroke-width="2" data-role="series-point"/>
+<text x="87.6" y="210.9" font-size="12" fill="#245BDB" font-weight="bold">96.3</text>
+<circle cx="254.3" cy="222.1" r="4" fill="#FFFFFF" stroke="#3370FF" stroke-width="2" data-role="series-point"/>
+<text x="254.3" y="210.1" font-size="12" fill="#245BDB" font-weight="bold" text-anchor="middle">95.8</text>
+<circle cx="429" cy="224.2" r="4" fill="#FFFFFF" stroke="#3370FF" stroke-width="2" data-role="series-point"/>
+<text x="429" y="212.2" font-size="12" fill="#245BDB" font-weight="bold" text-anchor="middle">94.9</text>
+<circle cx="603.8" cy="229.8" r="4" fill="#FFFFFF" stroke="#3370FF" stroke-width="2" data-role="series-point"/>
+<text x="603.8" y="217.8" font-size="12" fill="#245BDB" font-weight="bold" text-anchor="middle">92.6</text>
+<circle cx="778.5" cy="249.2" r="4" fill="#FFFFFF" stroke="#3370FF" stroke-width="2" data-role="series-point"/>
+<text x="778.5" y="237.2" font-size="12" fill="#245BDB" font-weight="bold" text-anchor="middle">84.5</text>
+<circle cx="953.2" cy="303" r="4" fill="#FFFFFF" stroke="#3370FF" stroke-width="2" data-role="series-point"/>
+<polyline points="79.6,448.2 254.3,440.5 429,429 603.8,405.9 778.5,359.8 953.2,298.4" fill="none" stroke="#F54A45" stroke-width="2.5"/>
+<circle cx="79.6" cy="448.2" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="87.6" y="438.2" font-size="12" fill="#D83931" font-weight="bold">1.6</text>
+<circle cx="254.3" cy="440.5" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="254.3" y="428.5" font-size="12" fill="#D83931" font-weight="bold" text-anchor="middle">4.8</text>
+<circle cx="429" cy="429" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="429" y="417" font-size="12" fill="#D83931" font-weight="bold" text-anchor="middle">9.6</text>
+<circle cx="603.8" cy="405.9" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="603.8" y="393.9" font-size="12" fill="#D83931" font-weight="bold" text-anchor="middle">19.2</text>
+<circle cx="778.5" cy="359.8" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="778.5" y="381.8" font-size="12" fill="#D83931" font-weight="bold" text-anchor="middle">38.4</text>
+<circle cx="953.2" cy="298.4" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="965.2" y="299.4" font-size="13" fill="#D83931" font-weight="bold">Schema 占 200k 窗口比</text>
+<text x="965.2" y="315.4" font-size="12" fill="#D83931">64</text>
+<text x="965.2" y="333.4" font-size="13" fill="#245BDB" font-weight="bold">Top-1 选型准确率</text>
+<text x="965.2" y="349.4" font-size="12" fill="#245BDB">62.1</text>
+<text x="40" y="544" font-size="12" fill="#646A73" data-role="source">来源：05-mcp-ondemand-loading/sim_mcp_loader.py --scenario explosion</text>
+</svg>

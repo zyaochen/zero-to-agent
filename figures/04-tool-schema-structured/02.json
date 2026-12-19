@@ -1,0 +1,19 @@
+{
+  "type": "bars",
+  "title": "全量工具定义收隐性税，六十冗余工具二十轮冷耗近两美元",
+  "subtitle": "Frontier 档位 20 轮仅 Schema 本身账单；120 标准工具占 28.8k 词元，60 冗余工具占 31.2k",
+  "source": "来源：sim_tool_schema.py --scenario schema_tax --tier frontier",
+  "unit": " 美元",
+  "series": [
+    { "name": "20 轮冷预填充 Schema 费", "tone": "risk" },
+    { "name": "20 轮热缓存 Schema 费", "tone": "main" }
+  ],
+  "rows": [
+    { "label": "5 标准工具（1.2k · 准 99.2%）", "values": [0.0720, 0.0104] },
+    { "label": "15 标准工具（3.6k · 准 95.5%）", "values": [0.2160, 0.0313] },
+    { "label": "30 标准工具（7.2k · 准 90.2%）", "values": [0.4320, 0.0626] },
+    { "label": "60 标准工具（14.4k · 准 80.5%）", "values": [0.8640, 0.1253] },
+    { "label": "120 标准工具（28.8k · 准 64.1%）", "values": [1.7280, 0.2506] },
+    { "label": "60 冗余工具（31.2k · 准 76.2%）", "values": [1.8720, 0.2714] }
+  ]
+}

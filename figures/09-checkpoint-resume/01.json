@@ -1,0 +1,46 @@
+{
+  "type": "graph",
+  "title": "事件日志加周期快照把崩溃恢复变成毫秒级接管",
+  "subtitle": "每轮工具意图先写预写日志再执行，每十轮落一次状态快照，备机按纪元围栏无损接管",
+  "source": "来源：AGT-09 运行时持久化架构整理",
+  "stages": [
+    {
+      "name": "执行状态机",
+      "nodes": [
+        {"id": "loop", "title": "推理与工具循环", "sub": "维护步号与消息栈", "tone": "main", "emph": true},
+        {"id": "idem", "title": "幂等令牌生成", "sub": "基于任务与步号哈希", "tone": "base"}
+      ]
+    },
+    {
+      "name": "持久化日志层",
+      "nodes": [
+        {"id": "wal", "title": "预写事件日志", "sub": "每轮追加 7.6 KiB", "tone": "good", "emph": true},
+        {"id": "snap", "title": "周期状态快照", "sub": "每 10 轮压缩物化", "tone": "contrast"}
+      ]
+    },
+    {
+      "name": "外部工具网关",
+      "nodes": [
+        {"id": "gw", "title": "幂等工具网关", "sub": "命中键即重放缓存", "tone": "good"},
+        {"id": "ext", "title": "外部真实系统", "sub": "数据库与业务接口", "tone": "base"}
+      ]
+    },
+    {
+      "name": "租约与接管",
+      "nodes": [
+        {"id": "lease", "title": "单调纪元租约", "sub": "TTL 15 秒心跳续期", "tone": "main"},
+        {"id": "standby", "title": "备用接管进程", "sub": "72 ms 加载并续跑", "tone": "risk"}
+      ]
+    }
+  ],
+  "edges": [
+    {"from": "loop", "to": "idem"},
+    {"from": "idem", "to": "wal", "tone": "good", "weight": "heavy"},
+    {"from": "wal", "to": "snap"},
+    {"from": "wal", "to": "gw", "label": "调用", "tone": "main", "weight": "heavy"},
+    {"from": "gw", "to": "ext"},
+    {"from": "gw", "to": "wal", "label": "回执", "dashed": true},
+    {"from": "lease", "to": "standby", "label": "接管", "tone": "risk", "dashed": true},
+    {"from": "snap", "to": "standby", "tone": "contrast"}
+  ]
+}

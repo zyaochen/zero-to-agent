@@ -1,0 +1,70 @@
+{
+  "type": "table",
+  "title": "Streamable HTTP 连接池单机并发上限是独占 stdio 的 21 倍",
+  "subtitle": "32 并发会话、32 GiB 宿主机（80% 可用内存）下四种 MCP 传输模式对比",
+  "source": "来源：05-mcp-ondemand-loading/sim_mcp_loader.py --scenario transport",
+  "columns": [
+    "传输模式",
+    "握手耗时",
+    "P50 延迟",
+    "P99 延迟",
+    "单会话 RSS",
+    "32G 并发上限"
+  ],
+  "rows": [
+    [
+      "stdio 冷启动子进程",
+      {
+        "text": "310.0 ms",
+        "tone": "risk"
+      },
+      "347.2 ms",
+      {
+        "text": "555.2 ms",
+        "tone": "risk"
+      },
+      "210.0 MB",
+      "124"
+    ],
+    [
+      "stdio 每会话常驻",
+      "0.0 ms",
+      "16.2 ms",
+      "32.5 ms",
+      {
+        "text": "384.0 MB",
+        "tone": "risk"
+      },
+      {
+        "text": "68",
+        "tone": "risk"
+      }
+    ],
+    [
+      "HTTP 短连接",
+      "68.0 ms",
+      "91.5 ms",
+      "158.2 ms",
+      "26.0 MB",
+      "1,008"
+    ],
+    [
+      "HTTP 复用连接池",
+      {
+        "text": "0.0 ms",
+        "tone": "good"
+      },
+      "17.2 ms",
+      {
+        "text": "28.4 ms",
+        "tone": "good"
+      },
+      "18.0 MB",
+      {
+        "text": "1,456",
+        "tone": "good"
+      }
+    ]
+  ],
+  "highlight_row": 3
+}

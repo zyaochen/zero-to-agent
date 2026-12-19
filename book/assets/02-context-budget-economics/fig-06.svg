@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 446" width="1200" height="446">
+<rect x="0" y="0" width="1200" height="446" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">日均万单分层路由把月账单从十二万压到三万八千美元</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">14 轮标准任务（热缓存命中 88.5%），按每月 30 万单核算；分层路由取 15% 旗舰 + 35% 主力 + 50% 快速</text>
+<rect x="40" y="128" width="1120" height="254" rx="12" fill="#FFFFFF" stroke="#DEE0E3" stroke-width="1" data-role="table"/>
+<rect x="41" y="129" width="1118" height="43" rx="11" fill="#F5F6F7"/>
+<rect x="41" y="160" width="1118" height="12" fill="#F5F6F7"/>
+<line x1="40" y1="172" x2="1160" y2="172" stroke="#DEE0E3" stroke-width="1"/>
+<line x1="41" y1="214" x2="1159" y2="214" stroke="#EFF0F1" stroke-width="1"/>
+<line x1="41" y1="256" x2="1159" y2="256" stroke="#EFF0F1" stroke-width="1"/>
+<line x1="41" y1="298" x2="1159" y2="298" stroke="#EFF0F1" stroke-width="1"/>
+<line x1="41" y1="340" x2="1159" y2="340" stroke="#EFF0F1" stroke-width="1"/>
+<text x="58" y="155" font-size="14" fill="#1F2329" font-weight="bold">部署方案</text>
+<text x="361.6" y="155" font-size="14" fill="#1F2329" font-weight="bold">单任务费用</text>
+<text x="644.7" y="155" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">单任务时延</text>
+<text x="763" y="155" font-size="14" fill="#1F2329" font-weight="bold">月度账单</text>
+<text x="1051.2" y="155" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">较纯旗舰省费</text>
+<text x="58" y="197.9" font-size="14" fill="#1F2329">纯 Frontier 旗舰</text>
+<text x="361.6" y="197.9" font-size="14" fill="#D83931" font-weight="bold">$0.4142</text>
+<text x="644.7" y="197.9" font-size="14" fill="#1F2329" text-anchor="middle">96.9 s</text>
+<text x="763" y="197.9" font-size="14" fill="#D83931" font-weight="bold">$124,263</text>
+<text x="1051.2" y="197.9" font-size="14" fill="#1F2329" text-anchor="middle">0.0%</text>
+<text x="58" y="239.9" font-size="14" fill="#1F2329">纯 Balanced 主力</text>
+<text x="361.6" y="239.9" font-size="14" fill="#1F2329">$0.1381</text>
+<text x="644.7" y="239.9" font-size="14" fill="#1F2329" text-anchor="middle">65.3 s</text>
+<text x="763" y="239.9" font-size="14" fill="#1F2329">$41,421</text>
+<text x="1051.2" y="239.9" font-size="14" fill="#1F2329" text-anchor="middle">66.7%</text>
+<text x="58" y="281.9" font-size="14" fill="#1F2329">分层路由（15/35/50）</text>
+<text x="361.6" y="281.9" font-size="14" fill="#2EA121" font-weight="bold">$0.1277</text>
+<text x="644.7" y="281.9" font-size="14" fill="#2EA121" font-weight="bold" text-anchor="middle">57.8 s</text>
+<text x="763" y="281.9" font-size="14" fill="#2EA121" font-weight="bold">$38,314</text>
+<text x="1051.2" y="281.9" font-size="14" fill="#2EA121" font-weight="bold" text-anchor="middle">69.2%</text>
+<text x="58" y="323.9" font-size="14" fill="#1F2329">纯 Fast 路由</text>
+<text x="361.6" y="323.9" font-size="14" fill="#1F2329">$0.0345</text>
+<text x="644.7" y="323.9" font-size="14" fill="#1F2329" text-anchor="middle">40.8 s</text>
+<text x="763" y="323.9" font-size="14" fill="#1F2329">$10,355</text>
+<text x="1051.2" y="323.9" font-size="14" fill="#1F2329" text-anchor="middle">91.7%</text>
+<text x="58" y="365.9" font-size="14" fill="#1F2329">自建 35B MoE</text>
+<text x="361.6" y="365.9" font-size="14" fill="#1F2329">$0.0296</text>
+<text x="644.7" y="365.9" font-size="14" fill="#1F2329" text-anchor="middle">50.6 s</text>
+<text x="763" y="365.9" font-size="14" fill="#1F2329">$8,880</text>
+<text x="1051.2" y="365.9" font-size="14" fill="#1F2329" text-anchor="middle">92.9%</text>
+<text x="40" y="422" font-size="12" fill="#646A73" data-role="source">来源：sim_context_budget.py --scenario unit_econ --tasks-per-day 10000</text>
+</svg>

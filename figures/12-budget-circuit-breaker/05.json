@@ -1,0 +1,36 @@
+{
+  "type": "timeline",
+  "title": "多租户滑动窗在 18 秒定向止血，避免 292 美元重试风暴",
+  "subtitle": "50 并发 Agent 遭遇上游 500 故障 10 分钟内，三种防护层的熔断耗时、资金损失与健康租户影响",
+  "source": "来源：12-budget-circuit-breaker/sim_circuit_breaker.py --scenario tenant_burst",
+  "axis": {"min": 0, "max": 600, "ticks": [0, 60, 180, 300, 450, 600], "unit": "s"},
+  "lanes": [
+    {
+      "label": "仅单任务预算",
+      "spans": [
+        {"start": 0, "end": 600, "text": "持续重试 10 轮烧掉 $292.50，伤及 38% 共享配额", "tone": "risk", "emph": true}
+      ]
+    },
+    {
+      "label": "全局紧急开关",
+      "spans": [
+        {"start": 0, "end": 45, "text": "$25.29", "tone": "contrast"},
+        {"start": 45, "end": 600, "text": "全局停服：健康租户 100% 受阻", "tone": "risk"}
+      ]
+    },
+    {
+      "label": "租户令牌桶加熔断",
+      "spans": [
+        {"start": 0, "end": 18, "text": "$10.12", "tone": "good", "emph": true},
+        {"start": 18, "end": 600, "text": "18s 定向隔离故障租户，健康租户 0% 影响", "tone": "good"}
+      ]
+    }
+  ],
+  "markers": [
+    {"at": 18, "label": "租户定向止血 18s", "tone": "good"}
+  ],
+  "legend": [
+    {"label": "定向安全隔离", "tone": "good"},
+    {"label": "全局误伤或失血", "tone": "risk"}
+  ]
+}

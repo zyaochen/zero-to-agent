@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 446" width="1200" height="446">
+<rect x="0" y="0" width="1200" height="446" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">混合进展检测在第 6 至 8 步拦住三类死循环且零误杀</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">四类检测器在精确重复、乒乓震荡、语义漂移（上限 50 步）与 18 步正常深排障中的命中对比</text>
+<rect x="40" y="128" width="1120" height="254" rx="12" fill="#FFFFFF" stroke="#DEE0E3" stroke-width="1" data-role="table"/>
+<rect x="41" y="129" width="1118" height="43" rx="11" fill="#F5F6F7"/>
+<rect x="41" y="160" width="1118" height="12" fill="#F5F6F7"/>
+<rect x="920.9" y="129" width="238.1" height="252" rx="11" fill="#F0FBEF"/>
+<rect x="920.9" y="129" width="11" height="11" fill="#F0FBEF"/>
+<rect x="920.9" y="370" width="11" height="11" fill="#F0FBEF"/>
+<rect x="920.9" y="129" width="238.1" height="43" rx="11" fill="#E4FAE1"/>
+<rect x="920.9" y="129" width="11" height="11" fill="#E4FAE1"/>
+<rect x="920.9" y="161" width="11" height="11" fill="#E4FAE1"/>
+<rect x="1148" y="161" width="11" height="11" fill="#E4FAE1"/>
+<line x1="40" y1="172" x2="1160" y2="172" stroke="#DEE0E3" stroke-width="1"/>
+<line x1="41" y1="214" x2="1159" y2="214" stroke="#EFF0F1" stroke-width="1"/>
+<line x1="41" y1="256" x2="1159" y2="256" stroke="#EFF0F1" stroke-width="1"/>
+<line x1="41" y1="298" x2="1159" y2="298" stroke="#EFF0F1" stroke-width="1"/>
+<line x1="41" y1="340" x2="1159" y2="340" stroke="#EFF0F1" stroke-width="1"/>
+<line x1="920.9" y1="129" x2="920.9" y2="381" stroke="#8EE085" stroke-width="1"/>
+<rect x="40" y="128" width="1120" height="254" rx="12" fill="none" stroke="#DEE0E3" stroke-width="1"/>
+<text x="58" y="155" font-size="14" fill="#1F2329" font-weight="bold">指标</text>
+<text x="313.9" y="155" font-size="14" fill="#1F2329" font-weight="bold">无检测</text>
+<text x="522.2" y="155" font-size="14" fill="#1F2329" font-weight="bold">精确哈希</text>
+<text x="730.6" y="155" font-size="14" fill="#1F2329" font-weight="bold">窗口周期</text>
+<text x="938.9" y="155" font-size="14" fill="#2EA121" font-weight="bold">混合进展检测</text>
+<text x="58" y="197.9" font-size="14" fill="#1F2329">精确重复发现步</text>
+<text x="313.9" y="197.9" font-size="14" fill="#D83931" font-weight="bold">50 步</text>
+<text x="522.2" y="197.9" font-size="14" fill="#1F2329">6 步</text>
+<text x="730.6" y="197.9" font-size="14" fill="#1F2329">6 步</text>
+<text x="938.9" y="197.9" font-size="14" fill="#2EA121" font-weight="bold">6 步</text>
+<text x="58" y="239.9" font-size="14" fill="#1F2329">乒乓震荡发现步</text>
+<text x="313.9" y="239.9" font-size="14" fill="#D83931" font-weight="bold">50 步</text>
+<text x="522.2" y="239.9" font-size="14" fill="#1F2329">8 步</text>
+<text x="730.6" y="239.9" font-size="14" fill="#1F2329">7 步</text>
+<text x="938.9" y="239.9" font-size="14" fill="#2EA121" font-weight="bold">7 步</text>
+<text x="58" y="281.9" font-size="14" fill="#1F2329">语义漂移发现步</text>
+<text x="313.9" y="281.9" font-size="14" fill="#D83931" font-weight="bold">50 步</text>
+<text x="522.2" y="281.9" font-size="14" fill="#D83931" font-weight="bold">50 步</text>
+<text x="730.6" y="281.9" font-size="14" fill="#D83931" font-weight="bold">50 步</text>
+<text x="938.9" y="281.9" font-size="14" fill="#2EA121" font-weight="bold">8 步</text>
+<text x="58" y="323.9" font-size="14" fill="#1F2329">正常深排障误杀</text>
+<text x="313.9" y="323.9" font-size="14" fill="#1F2329">否</text>
+<text x="522.2" y="323.9" font-size="14" fill="#1F2329">否</text>
+<text x="730.6" y="323.9" font-size="14" fill="#1F2329">否</text>
+<text x="938.9" y="323.9" font-size="14" fill="#2EA121" font-weight="bold">否 (0%)</text>
+<text x="58" y="365.9" font-size="14" fill="#1F2329">平均浪费费用</text>
+<text x="313.9" y="365.9" font-size="14" fill="#D83931" font-weight="bold">$1.1165</text>
+<text x="522.2" y="365.9" font-size="14" fill="#1F2329">$0.4071</text>
+<text x="730.6" y="365.9" font-size="14" fill="#1F2329">$0.4020</text>
+<text x="938.9" y="365.9" font-size="14" fill="#2EA121" font-weight="bold">$0.0524</text>
+<text x="40" y="422" font-size="12" fill="#646A73" data-role="source">来源：12-budget-circuit-breaker/sim_circuit_breaker.py --scenario loop_detect</text>
+</svg>

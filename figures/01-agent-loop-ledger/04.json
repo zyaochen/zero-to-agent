@@ -1,0 +1,46 @@
+{
+  "type": "timeline",
+  "title": "十五轮时延结构里模型解码占主力，常规工具仅占一成",
+  "subtitle": "每轮输出 420 tok、工具执行 650 ms（末轮无工具共 9.10 s）；模型档位决定端到端墙钟时间",
+  "source": "来源：sim_loop.py --scenario tiers --turns 15",
+  "axis": {
+    "min": 0,
+    "max": 120,
+    "ticks": [0, 20, 40, 60, 80, 100, 120],
+    "unit": "s"
+  },
+  "lanes": [
+    {
+      "label": "Frontier 旗舰",
+      "spans": [
+        { "start": 0, "end": 104.98, "text": "模型推理 105.0s (92.0%)", "tone": "risk", "emph": true },
+        { "start": 104.98, "end": 114.08, "text": "工具", "tone": "contrast" }
+      ]
+    },
+    {
+      "label": "Balanced 主力",
+      "spans": [
+        { "start": 0, "end": 71.03, "text": "模型推理 71.0s (88.6%)", "tone": "main" },
+        { "start": 71.03, "end": 80.13, "text": "工具", "tone": "contrast" }
+      ]
+    },
+    {
+      "label": "自建 35B MoE",
+      "spans": [
+        { "start": 0, "end": 55.28, "text": "模型推理 55.3s (85.9%)", "tone": "main" },
+        { "start": 55.28, "end": 64.38, "text": "工具", "tone": "contrast" }
+      ]
+    },
+    {
+      "label": "Fast 路由",
+      "spans": [
+        { "start": 0, "end": 44.61, "text": "模型推理 44.6s (83.1%)", "tone": "good" },
+        { "start": 44.61, "end": 53.71, "text": "工具", "tone": "contrast" }
+      ]
+    }
+  ],
+  "legend": [
+    { "label": "模型 Prefill 与 Decode 累计耗时", "tone": "main" },
+    { "label": "外部工具调用累计耗时（9.10s）", "tone": "contrast" }
+  ]
+}

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 420" width="1200" height="420">
+<rect x="0" y="0" width="1200" height="420" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">事件流推送较 5 秒轮询省下 98.6% 通知成本</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">300 秒后台构建任务在 Frontier 档位下的总通知费用（美元），对比五种状态感知策略</text>
+<text x="166.5" y="159.7" font-size="14" fill="#1F2329" text-anchor="end">固定 5 秒轮询</text>
+<rect x="180.5" y="140.8" width="979.5" height="28" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="180.5" y="140.8" width="693.9" height="28" rx="4" fill="#F54A45" data-role="bar"/>
+<text x="882.4" y="159.3" font-size="13" fill="#D83931" font-weight="bold">0.5729$</text>
+<text x="953.4" y="159.3" font-size="13" fill="#646A73">· 60 轮空查，浪费 24,000 词元</text>
+<text x="166.5" y="201.7" font-size="14" fill="#1F2329" text-anchor="end">固定 30 秒轮询</text>
+<rect x="180.5" y="182.8" width="979.5" height="28" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="180.5" y="182.8" width="87.1" height="28" rx="4" fill="#FF8800" data-role="bar"/>
+<text x="275.6" y="201.3" font-size="13" fill="#D46B08" font-weight="bold">0.0719$</text>
+<text x="346.6" y="201.3" font-size="13" fill="#646A73">· 10 轮空查，感知延迟 15.0 秒</text>
+<text x="166.5" y="243.7" font-size="14" fill="#1F2329" text-anchor="end">指数退避 5-60 秒</text>
+<rect x="180.5" y="224.8" width="979.5" height="28" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="180.5" y="224.8" width="70.4" height="28" rx="4" fill="#FF8800" data-role="bar"/>
+<text x="258.9" y="243.3" font-size="13" fill="#D46B08" font-weight="bold">0.0581$</text>
+<text x="329.9" y="243.3" font-size="13" fill="#646A73">· 8 轮空查，感知延迟 30.0 秒</text>
+<text x="166.5" y="285.7" font-size="14" fill="#1F2329" text-anchor="end">同步阻塞死等</text>
+<rect x="180.5" y="266.8" width="979.5" height="28" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="180.5" y="266.8" width="9.3" height="28" rx="4" fill="#BBBFC4" data-role="bar"/>
+<text x="197.8" y="285.3" font-size="13" fill="#646A73">0.0077$</text>
+<text x="255" y="285.3" font-size="13" fill="#646A73">· 主循环槽位被独占 300 秒</text>
+<text x="166.5" y="327.7" font-size="14" fill="#1F2329" text-anchor="end">事件流 SSE 推送</text>
+<rect x="180.5" y="308.8" width="979.5" height="28" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="180.5" y="308.8" width="9.3" height="28" rx="4" fill="#34C724" data-role="bar"/>
+<text x="197.8" y="327.3" font-size="13" fill="#2EA121" font-weight="bold">0.0077$</text>
+<text x="268.9" y="327.3" font-size="13" fill="#646A73">· 0 浪费词元，槽位仅占 0.8 秒</text>
+<text x="40" y="396" font-size="12" fill="#646A73" data-role="source">来源：13-async-long-tasks/sim_async_tasks.py --scenario polling</text>
+</svg>

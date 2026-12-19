@@ -1,0 +1,33 @@
+{
+  "type": "bars",
+  "title": "追加式延迟发现比全量预挂载省下 62% 会话费用",
+  "subtitle": "180 工具目录 20 轮会话总美元成本（Frontier 档）；改写 tools 数组因 4 次缓存失效贵于静态子集",
+  "source": "来源：05-mcp-ondemand-loading/sim_mcp_loader.py --scenario discovery",
+  "unit": " $",
+  "rows": [
+    {
+      "label": "追加式延迟发现（0 次失效）",
+      "value": 0.2904,
+      "tone": "good",
+      "note": "命中 91.8% / 成功 94.6%"
+    },
+    {
+      "label": "静态子集 35 工具（0 次失效）",
+      "value": 0.3610,
+      "tone": "base",
+      "note": "命中 92.9% / 成功 81.5%"
+    },
+    {
+      "label": "改写 tools 数组（4 次失效）",
+      "value": 0.4008,
+      "tone": "contrast",
+      "note": "命中 79.7% / 成功 92.8%"
+    },
+    {
+      "label": "全量预挂载 180 工具",
+      "value": 0.7647,
+      "tone": "risk",
+      "note": "命中 94.3% / 成功 79.4%"
+    }
+  ]
+}

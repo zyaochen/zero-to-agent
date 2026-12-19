@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 568" width="1200" height="568">
+<rect x="0" y="0" width="1200" height="568" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">单步失败率升至四成时，十二步任务成功率跌至七成三</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">每步允许最多重试 3 次（共 4 次尝试）；单步高通过率经 12 次串联乘方后产生陡峭悬崖</text>
+<text x="40" y="140" font-size="12" fill="#646A73">端到端通过率（%）</text>
+<line x1="79.6" y1="452" x2="968.8" y2="452" stroke="#C9CDD4" stroke-width="1"/>
+<text x="69.6" y="456" font-size="12" fill="#646A73" text-anchor="end">60</text>
+<line x1="79.6" y1="392" x2="968.8" y2="392" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="396" font-size="12" fill="#646A73" text-anchor="end">70</text>
+<line x1="79.6" y1="332" x2="968.8" y2="332" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="336" font-size="12" fill="#646A73" text-anchor="end">80</text>
+<line x1="79.6" y1="272" x2="968.8" y2="272" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="276" font-size="12" fill="#646A73" text-anchor="end">90</text>
+<line x1="79.6" y1="212" x2="968.8" y2="212" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="216" font-size="12" fill="#646A73" text-anchor="end">100</text>
+<line x1="79.6" y1="152" x2="968.8" y2="152" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="156" font-size="12" fill="#646A73" text-anchor="end">110</text>
+<text x="79.6" y="474" font-size="12" fill="#646A73" text-anchor="middle">0%</text>
+<text x="257.4" y="474" font-size="12" fill="#646A73" text-anchor="middle">5%</text>
+<text x="435.3" y="474" font-size="12" fill="#646A73" text-anchor="middle">10%</text>
+<text x="613.1" y="474" font-size="12" fill="#646A73" text-anchor="middle">20%</text>
+<text x="791" y="474" font-size="12" fill="#646A73" text-anchor="middle">30%</text>
+<text x="968.8" y="474" font-size="12" fill="#646A73" text-anchor="middle">40%</text>
+<text x="524.2" y="498" font-size="12" fill="#646A73" text-anchor="middle">单次工具调用的校验失败概率 p_f</text>
+<polyline points="79.6,212 257.4,212 435.3,212 613.1,213.2 791,216.8 968.8,227.6" fill="none" stroke="#3370FF" stroke-width="2.5"/>
+<circle cx="79.6" cy="212" r="4" fill="#FFFFFF" stroke="#3370FF" stroke-width="2" data-role="series-point"/>
+<text x="87.6" y="202" font-size="12" fill="#245BDB" font-weight="bold">100</text>
+<circle cx="257.4" cy="212" r="4" fill="#FFFFFF" stroke="#3370FF" stroke-width="2" data-role="series-point"/>
+<text x="257.4" y="200" font-size="12" fill="#245BDB" font-weight="bold" text-anchor="middle">100</text>
+<circle cx="435.3" cy="212" r="4" fill="#FFFFFF" stroke="#3370FF" stroke-width="2" data-role="series-point"/>
+<text x="435.3" y="200" font-size="12" fill="#245BDB" font-weight="bold" text-anchor="middle">100</text>
+<circle cx="613.1" cy="213.2" r="4" fill="#FFFFFF" stroke="#3370FF" stroke-width="2" data-role="series-point"/>
+<text x="613.1" y="201.2" font-size="12" fill="#245BDB" font-weight="bold" text-anchor="middle">99.8</text>
+<circle cx="791" cy="216.8" r="4" fill="#FFFFFF" stroke="#3370FF" stroke-width="2" data-role="series-point"/>
+<text x="791" y="204.8" font-size="12" fill="#245BDB" font-weight="bold" text-anchor="middle">99.2</text>
+<circle cx="968.8" cy="227.6" r="4" fill="#FFFFFF" stroke="#3370FF" stroke-width="2" data-role="series-point"/>
+<polyline points="79.6,212 257.4,212 435.3,212.6 613.1,223.4 791,267.8 968.8,372.2" fill="none" stroke="#F54A45" stroke-width="2.5"/>
+<circle cx="79.6" cy="212" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="87.6" y="232" font-size="12" fill="#D83931" font-weight="bold">100</text>
+<circle cx="257.4" cy="212" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="257.4" y="234" font-size="12" fill="#D83931" font-weight="bold" text-anchor="middle">100</text>
+<circle cx="435.3" cy="212.6" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="435.3" y="234.6" font-size="12" fill="#D83931" font-weight="bold" text-anchor="middle">99.9</text>
+<circle cx="613.1" cy="223.4" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="613.1" y="245.4" font-size="12" fill="#D83931" font-weight="bold" text-anchor="middle">98.1</text>
+<circle cx="791" cy="267.8" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="791" y="255.8" font-size="12" fill="#D83931" font-weight="bold" text-anchor="middle">90.7</text>
+<circle cx="968.8" cy="372.2" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="980.8" y="228.6" font-size="13" fill="#245BDB" font-weight="bold">单步 4 次内通过率</text>
+<text x="980.8" y="244.6" font-size="12" fill="#245BDB">97.4</text>
+<text x="980.8" y="373.2" font-size="13" fill="#D83931" font-weight="bold">12 步串联整任务成功率</text>
+<text x="980.8" y="389.2" font-size="12" fill="#D83931">73.3</text>
+<text x="783" y="287.8" font-size="13" fill="#D83931" font-weight="bold" text-anchor="end">p_f=30% 跌至 90.7%</text>
+<text x="960.8" y="392.2" font-size="13" fill="#D83931" font-weight="bold" text-anchor="end">p_f=40% 跌至 73.3%</text>
+<text x="40" y="544" font-size="12" fill="#646A73" data-role="source">来源：sim_tool_schema.py --scenario retry_amp --tier frontier --calls 12</text>
+</svg>

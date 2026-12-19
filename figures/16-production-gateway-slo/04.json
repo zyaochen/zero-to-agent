@@ -1,0 +1,16 @@
+{
+  "type": "table",
+  "title": "三轴配额隔离让 8 倍噪声突刺零波及 P0 核心业务",
+  "subtitle": "总容量 1,200k TPM 下 runaway-bot 死循环突刺至 800k TPM，对比共享池与三轴配额隔离效果",
+  "source": "来源：16-production-gateway-slo/sim_prod_slo.py --scenario quota",
+  "columns": ["租户与优先级", "需求 TPM", "共享池放行率", "隔离后放行率", "核心 P99 变化", "日预算越界"],
+  "rows": [
+    ["core-prod (P0)", "350k", {"text": "75.0%", "tone": "risk"}, {"text": "100.0%", "tone": "good", "bold": true}, {"text": "1850ms 降至 110ms", "tone": "good"}, "否 ($185)"],
+    ["dev-copilot (P1)", "250k", "75.0%", {"text": "100.0%", "tone": "good"}, "2120ms 降至 180ms", "否 ($108)"],
+    ["batch-etl (P2)", "200k", "75.0%", {"text": "100.0%", "tone": "good"}, "2120ms 降至 240ms", "否 ($56)"],
+    ["runaway-bot (噪声)", "800k", {"text": "75.0% ($246)", "tone": "risk"}, {"text": "25.0% ($60)", "tone": "main"}, "在网关边缘直接限流", {"text": "原越界 4.1x，现拦截", "tone": "good"}]
+  ],
+  "highlight_row": 0,
+  "tone": "good",
+  "callout": {"label": "隔离法则", "text": "单设 RPM 挡不住长上下文吸干 TPM；只有 TPM、RPM 与日美元上限三轴同锁，才能彻底困住失控循环。", "tone": "main"}
+}

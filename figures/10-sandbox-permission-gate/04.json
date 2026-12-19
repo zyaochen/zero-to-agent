@@ -1,0 +1,23 @@
+{
+  "type": "line",
+  "title": "会话人工审批超过八次后，审批疲劳推高盲点误放风险",
+  "subtitle": "100 次混合工具调用中，不同策略触发的审批次数对应的人工疲劳盲点率与高危逃逸数",
+  "source": "来源：10-sandbox-permission-gate/sim_sandbox_gate.py --scenario matrix",
+  "x": {
+    "title": "单会话人工审批次数",
+    "labels": ["6 次(分级)", "8 次(阈值)", "12 次(粗放)", "30 次", "60 次", "100 次(全问)"]
+  },
+  "y": {
+    "title": "人工审批疲劳盲点率 (%)",
+    "min": 0,
+    "max": 100
+  },
+  "series": [
+    {"name": "疲劳盲点率 (%)", "values": [0.0, 0.0, 8.0, 36.8, 66.2, 85.3], "tone": "risk", "labels": true}
+  ],
+  "notes": [
+    {"series": 0, "index": 0, "text": "分级审批 6 次，盲点 0%"},
+    {"series": 0, "index": 2, "text": "粗放白名单 12 次，盲点 8.0%"},
+    {"series": 0, "index": 5, "text": "步步弹窗 100 次，盲点飙至 85.3%"}
+  ]
+}

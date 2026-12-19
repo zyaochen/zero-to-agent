@@ -1,0 +1,39 @@
+{
+  "type": "line",
+  "title": "水位线呈 U 型代价曲线，四成五至七成五落在成本低谷",
+  "subtitle": "Frontier 档位 60 轮结构化压缩；水位 20% 触发 23 次重算飙至 $2.94，95% 逼近溢出且费用回升",
+  "source": "来源：sim_compaction.py --scenario watermark --tier frontier --turns 60",
+  "x": {
+    "labels": ["20%", "30%", "45%", "60%", "75%", "85%", "95%"],
+    "title": "触发压缩的上下文水位线比例 θ"
+  },
+  "y": {
+    "title": "60 轮总费用（美元）",
+    "min": 0,
+    "max": 3.2
+  },
+  "series": [
+    {
+      "name": "总费用（主推理 + 摘要）",
+      "values": [2.94, 1.79, 1.75, 1.98, 1.96, 2.09, 2.25],
+      "tone": "risk",
+      "labels": true
+    },
+    {
+      "name": "主模型推理费用",
+      "values": [2.27, 1.56, 1.61, 1.79, 1.84, 1.96, 2.10],
+      "tone": "main",
+      "labels": false
+    },
+    {
+      "name": "摘要模型调用费用",
+      "values": [0.67, 0.23, 0.14, 0.19, 0.12, 0.14, 0.15],
+      "tone": "contrast",
+      "labels": true
+    }
+  ],
+  "notes": [
+    { "series": 0, "index": 0, "text": "23 次压缩 · 保真跌至 24.3%" },
+    { "series": 0, "index": 4, "text": "75% 水位仅压 1 次 · 93.1% 保真" }
+  ]
+}

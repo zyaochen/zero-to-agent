@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 420" width="1200" height="420">
+<rect x="0" y="0" width="1200" height="420" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">主区故障时三级熔断降级链守住 99.99% 可用性</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">连续 5 次主区报错即打开熔断器，请求按同档备区、工作马与自建 MoE 顺序毫秒级平滑降级</text>
+<text x="144" y="162.2" font-size="13" fill="#646A73" font-weight="bold" text-anchor="middle">流量入口</text>
+<text x="448" y="162.2" font-size="13" fill="#646A73" font-weight="bold" text-anchor="middle">一级主备</text>
+<text x="752" y="162.2" font-size="13" fill="#646A73" font-weight="bold" text-anchor="middle">二级降级</text>
+<text x="1056" y="162.2" font-size="13" fill="#646A73" font-weight="bold" text-anchor="middle">三级应急</text>
+<polyline points="252,252.2 293,252.2 293,209.7 330,209.7" fill="none" stroke="#8F959E" stroke-width="2"/>
+<polygon points="330,203.7 340,209.7 330,215.7" fill="#8F959E"/>
+<polyline points="252,252.2 293,252.2 293,294.7 330,294.7" fill="none" stroke="#34C724" stroke-width="3.5"/>
+<polygon points="330,288.7 340,294.7 330,300.7" fill="#34C724"/>
+<polyline points="556,209.7 597,209.7 597,252.2 634,252.2" fill="none" stroke="#8F959E" stroke-width="2"/>
+<polygon points="634,246.2 644,252.2 634,258.2" fill="#8F959E"/>
+<polyline points="556,294.7 597,294.7 597,252.2 634,252.2" fill="none" stroke="#8F959E" stroke-width="2"/>
+<polygon points="634,246.2 644,252.2 634,258.2" fill="#8F959E"/>
+<polyline points="860,252.2 938,252.2" fill="none" stroke="#8F959E" stroke-width="2"/>
+<polygon points="938,246.2 948,252.2 938,258.2" fill="#8F959E"/>
+<rect x="40" y="219.7" width="208" height="65" rx="8" fill="#E1EAFF" stroke="#3370FF" stroke-width="2" data-role="node"/>
+<text x="144" y="247.6" font-size="14" fill="#245BDB" font-weight="bold" text-anchor="middle">熔断网关</text>
+<text x="144" y="267.4" font-size="12" fill="#646A73" text-anchor="middle">连续 5 错即摘除</text>
+<rect x="344" y="177.2" width="208" height="65" rx="8" fill="#FEF1F1" stroke="#F98E8B" stroke-width="1.5" data-role="node"/>
+<text x="448" y="205.1" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">Frontier 主区</text>
+<text x="448" y="224.9" font-size="12" fill="#646A73" text-anchor="middle">故障期 60% 报错</text>
+<rect x="344" y="262.2" width="208" height="65" rx="8" fill="#F0FBEF" stroke="#8EE085" stroke-width="1.5" data-role="node"/>
+<text x="448" y="290.1" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">Frontier 备区</text>
+<text x="448" y="309.9" font-size="12" fill="#646A73" text-anchor="middle">熔断直切 4.8s</text>
+<rect x="648" y="219.7" width="208" height="65" rx="8" fill="#FFF5EB" stroke="#FFBA6B" stroke-width="1.5" data-role="node"/>
+<text x="752" y="247.6" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">Balanced 池</text>
+<text x="752" y="267.4" font-size="12" fill="#646A73" text-anchor="middle">备区 429 降级 0.71%</text>
+<rect x="952" y="219.7" width="208" height="65" rx="8" fill="#FFFFFF" stroke="#DEE0E3" stroke-width="1.5" data-role="node"/>
+<text x="1056" y="247.6" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">自建 MoE 池</text>
+<text x="1056" y="267.4" font-size="12" fill="#646A73" text-anchor="middle">全云抖动本地 3.4s</text>
+<text x="301" y="234.9" font-size="12" fill="#646A73">主路</text>
+<text x="605" y="234.9" font-size="12" fill="#646A73">回退</text>
+<text x="899" y="243.2" font-size="12" fill="#646A73" text-anchor="middle">应急</text>
+<text x="40" y="396" font-size="12" fill="#646A73" data-role="source">来源：16-production-gateway-slo/sim_prod_slo.py --scenario failover</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 485" width="1200" height="485">
+<rect x="0" y="0" width="1200" height="485" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">写入准入闸门先滤闲聊再做冲突消解，将 90 天库体压小 95%</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">廉价前置过滤器拦截 70% 闲聊，再由抽取器判定 ADD、UPDATE、SUPERSEDE 或 NOOP</text>
+<text x="144" y="143" font-size="13" fill="#646A73" font-weight="bold" text-anchor="middle">对话输入</text>
+<text x="448" y="143" font-size="13" fill="#646A73" font-weight="bold" text-anchor="middle">廉价预筛</text>
+<text x="752" y="143" font-size="13" fill="#646A73" font-weight="bold" text-anchor="middle">抽取与检索</text>
+<text x="1056" y="143" font-size="13" fill="#646A73" font-weight="bold" text-anchor="middle">冲突消解动作</text>
+<polyline points="252,190.5 330,190.5" fill="none" stroke="#8F959E" stroke-width="2"/>
+<polygon points="330,184.5 340,190.5 330,196.5" fill="#8F959E"/>
+<polyline points="556,190.5 634,190.5" fill="none" stroke="#3370FF" stroke-width="2"/>
+<polygon points="634,184.5 644,190.5 634,196.5" fill="#3370FF"/>
+<polyline points="860,289.5 901,289.5 901,190.5 938,190.5" fill="none" stroke="#34C724" stroke-width="2"/>
+<polygon points="938,184.5 948,190.5 938,196.5" fill="#34C724"/>
+<polyline points="860,289.5 938,289.5" fill="none" stroke="#8F959E" stroke-width="2"/>
+<polygon points="938,283.5 948,289.5 938,295.5" fill="#8F959E"/>
+<polyline points="860,289.5 901,289.5 901,388.5 938,388.5" fill="none" stroke="#8F959E" stroke-width="2"/>
+<polygon points="938,382.5 948,388.5 938,394.5" fill="#8F959E"/>
+<polyline points="752,227 752,243" fill="none" stroke="#8F959E" stroke-width="2"/>
+<polygon points="746,243 752,253 758,243" fill="#8F959E"/>
+<rect x="40" y="158" width="208" height="65" rx="8" fill="#FFFFFF" stroke="#DEE0E3" stroke-width="1.5" data-role="node"/>
+<text x="144" y="185.9" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">会话轮次消息</text>
+<text x="144" y="205.7" font-size="12" fill="#646A73" text-anchor="middle">日均 40 条候选</text>
+<rect x="344" y="158" width="208" height="65" rx="8" fill="#F0FBEF" stroke="#8EE085" stroke-width="1.5" data-role="node"/>
+<text x="448" y="185.9" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">规则与分类预筛</text>
+<text x="448" y="205.7" font-size="12" fill="#646A73" text-anchor="middle">丢弃 70% 显性闲聊</text>
+<rect x="648" y="158" width="208" height="65" rx="8" fill="#F0F4FF" stroke="#82A7FC" stroke-width="1.5" data-role="node"/>
+<text x="752" y="185.9" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">三元组事实抽取</text>
+<text x="752" y="205.7" font-size="12" fill="#646A73" text-anchor="middle">附显著度与置信度</text>
+<rect x="648" y="257" width="208" height="65" rx="8" fill="#FFF5EB" stroke="#FFBA6B" stroke-width="1.5" data-role="node"/>
+<text x="752" y="284.9" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">召回旧记录比对</text>
+<text x="752" y="304.7" font-size="12" fill="#646A73" text-anchor="middle">定位同实体旧事实</text>
+<rect x="952" y="158" width="208" height="65" rx="8" fill="#E4FAE1" stroke="#34C724" stroke-width="2" data-role="node"/>
+<text x="1056" y="185.9" font-size="14" fill="#2EA121" font-weight="bold" text-anchor="middle">ADD 与 UPDATE</text>
+<text x="1056" y="205.7" font-size="12" fill="#646A73" text-anchor="middle">新增或原地覆盖</text>
+<rect x="952" y="257" width="208" height="65" rx="8" fill="#F0F4FF" stroke="#82A7FC" stroke-width="1.5" data-role="node"/>
+<text x="1056" y="284.9" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">SUPERSEDE 归档</text>
+<text x="1056" y="304.7" font-size="12" fill="#646A73" text-anchor="middle">旧值打失效时间戳</text>
+<rect x="952" y="356" width="208" height="65" rx="8" fill="#FFFFFF" stroke="#DEE0E3" stroke-width="1.5" data-role="node"/>
+<text x="1056" y="383.9" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">NOOP 丢弃</text>
+<text x="1056" y="403.7" font-size="12" fill="#646A73" text-anchor="middle">阻断重复与低质项</text>
+<text x="40" y="461" font-size="12" fill="#646A73" data-role="source">来源：本文整理（对齐 AGT-07 长期记忆写入与冲突消解流水线）</text>
+</svg>

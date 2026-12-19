@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 662" width="1200" height="662">
+<rect x="0" y="0" width="1200" height="662" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">服务端幂等账本在提交后超时场景下实现零重复副作用</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">按（租户、幂等键、参数摘要）原子落账；相同重试返回缓存结果，参数漂移立即报 409 冲突</text>
+<line x1="226.7" y1="186" x2="226.7" y2="598" stroke="#C9CDD4" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="126.7" y="128" width="200" height="58" rx="8" fill="#FFFFFF" stroke="#DEE0E3" stroke-width="1.5" data-role="actor"/>
+<text x="226.7" y="153" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">Agent 运行时</text>
+<text x="226.7" y="172" font-size="12" fill="#646A73" text-anchor="middle">生成稳定幂等键</text>
+<line x1="600" y1="186" x2="600" y2="598" stroke="#C9CDD4" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="500" y="128" width="200" height="58" rx="8" fill="#F0F4FF" stroke="#82A7FC" stroke-width="1.5" data-role="actor"/>
+<text x="600" y="153" font-size="14" fill="#245BDB" font-weight="bold" text-anchor="middle">幂等账本</text>
+<text x="600" y="172" font-size="12" fill="#646A73" text-anchor="middle">原子状态机</text>
+<line x1="973.3" y1="186" x2="973.3" y2="598" stroke="#C9CDD4" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="873.3" y="128" width="200" height="58" rx="8" fill="#F0FBEF" stroke="#8EE085" stroke-width="1.5" data-role="actor"/>
+<text x="973.3" y="153" font-size="14" fill="#2EA121" font-weight="bold" text-anchor="middle">下游写服务</text>
+<text x="973.3" y="172" font-size="12" fill="#646A73" text-anchor="middle">扣款 / 建单</text>
+<rect x="40" y="204" width="111" height="24" rx="12" fill="#F5F6F7" stroke="#DEE0E3" stroke-width="1" data-role="pill"/>
+<text x="95.5" y="220.2" font-size="12" fill="#646A73" text-anchor="middle" data-role="pill">提交后响应丢失</text>
+<line x1="159" y1="216" x2="1160" y2="216" stroke="#EFF0F1" stroke-width="1"/>
+<text x="236.7" y="254.6" font-size="13" fill="#1F2329">提交请求（key=k1, hash=h1）</text>
+<polyline points="226.7,263 588,263" fill="none" stroke="#8F959E" stroke-width="2"/>
+<polygon points="588,257 598,263 588,269" fill="#8F959E"/>
+<text x="610" y="295.6" font-size="13" fill="#1F2329">首次执行副作用并原子落账</text>
+<polyline points="600,304 961.3,304" fill="none" stroke="#8F959E" stroke-width="2"/>
+<polygon points="961.3,298 971.3,304 961.3,310" fill="#8F959E"/>
+<text x="963.3" y="336.6" font-size="13" fill="#1F2329" text-anchor="end">提交成功，状态置 COMMITTED</text>
+<polyline points="973.3,345 612,345" fill="none" stroke="#8F959E" stroke-width="2" stroke-dasharray="6 4"/>
+<polygon points="612,339 602,345 612,351" fill="#8F959E"/>
+<text x="590" y="377.6" font-size="13" fill="#1F2329" text-anchor="end">回包在网络中超时丢失</text>
+<polyline points="600,386 238.7,386" fill="none" stroke="#8F959E" stroke-width="2" stroke-dasharray="6 4"/>
+<polygon points="238.7,380 228.7,386 238.7,392" fill="#8F959E"/>
+<rect x="40" y="402" width="149.2" height="24" rx="12" fill="#F5F6F7" stroke="#DEE0E3" stroke-width="1" data-role="pill"/>
+<text x="114.6" y="418.2" font-size="12" fill="#646A73" text-anchor="middle" data-role="pill">同参数重放与漂移拦截</text>
+<line x1="197.2" y1="414" x2="1160" y2="414" stroke="#EFF0F1" stroke-width="1"/>
+<text x="236.7" y="452.6" font-size="13" fill="#1F2329">退避重试（同 key=k1, hash=h1）</text>
+<polyline points="226.7,461 588,461" fill="none" stroke="#8F959E" stroke-width="2"/>
+<polygon points="588,455 598,461 588,467" fill="#8F959E"/>
+<text x="590" y="493.6" font-size="13" fill="#1F2329" text-anchor="end">校验摘要一致，直接重放旧结果</text>
+<polyline points="600,502 238.7,502" fill="none" stroke="#8F959E" stroke-width="2" stroke-dasharray="6 4"/>
+<polygon points="238.7,496 228.7,502 238.7,508" fill="#8F959E"/>
+<text x="236.7" y="534.5" font-size="13" fill="#1F2329">若参数漂移（key=k1, hash=h2）</text>
+<polyline points="226.7,543 588,543" fill="none" stroke="#8F959E" stroke-width="2"/>
+<polygon points="588,537 598,543 588,549" fill="#8F959E"/>
+<text x="590" y="575.5" font-size="13" fill="#1F2329" text-anchor="end">拦截并返回 409 CONFLICT</text>
+<polyline points="600,584 238.7,584" fill="none" stroke="#8F959E" stroke-width="2" stroke-dasharray="6 4"/>
+<polygon points="238.7,578 228.7,584 238.7,590" fill="#8F959E"/>
+<text x="40" y="638" font-size="12" fill="#646A73" data-role="source">来源：06-idempotency-error-recovery/sim_idempotency.py --scenario dedup</text>
+</svg>

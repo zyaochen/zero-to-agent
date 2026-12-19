@@ -1,0 +1,35 @@
+{
+  "type": "layers",
+  "title": "生产 Agent 网关五层收口路由、缓存、配额与熔断",
+  "subtitle": "所有 Agent 实例不再直连上游模型密钥，统一经由生产网关完成安全鉴权、亲和调度与账单计量",
+  "source": "来源：AGT-16 生产网关参考架构",
+  "layers": [
+    {
+      "name": "租户接入层",
+      "note": "入口隔离",
+      "tone": "base",
+      "items": ["API 鉴权", "PII 脱敏检查", {"label": "三轴配额限流", "tone": "main", "emph": true}]
+    },
+    {
+      "name": "语义路由层",
+      "note": "成本优化",
+      "items": ["意图复杂度分级", {"label": "前缀缓存亲和", "tone": "good", "emph": true}, "A/B 灰度分流"]
+    },
+    {
+      "name": "容灾降级层",
+      "note": "SLO 守卫",
+      "items": ["健康探测", {"label": "三级熔断降级", "tone": "risk"}, "超时与对冲请求"]
+    },
+    {
+      "name": "模型连接池",
+      "note": "多供应商",
+      "tone": "base",
+      "items": ["Frontier 主备区", "Balanced 工作池", "Fast 路由池", "自建 MoE 节点"]
+    }
+  ],
+  "side": {
+    "title": "治理旁路",
+    "items": ["OTel Trace", "成本账本", "SLO 燃烧率"],
+    "tone": "contrast"
+  }
+}

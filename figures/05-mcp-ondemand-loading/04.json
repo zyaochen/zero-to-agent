@@ -1,0 +1,76 @@
+{
+  "type": "sequence",
+  "title": "延迟发现把工具定义追加到消息尾部，避免击穿前缀缓存",
+  "subtitle": "仅挂载检索元工具；发现后的完整 Schema 作为工具结果追加，保持系统前缀字节不变",
+  "source": "来源：本文整理（对齐 MCP tools/list 与追加式工具检索范式）",
+  "actors": [
+    {
+      "name": "大模型",
+      "sub": "稳定前缀 KV"
+    },
+    {
+      "name": "运行时",
+      "sub": "MCP 宿主",
+      "tone": "main"
+    },
+    {
+      "name": "目录索引",
+      "sub": "本地 BM25/向量"
+    },
+    {
+      "name": "目标 Server",
+      "sub": "隔离进程",
+      "tone": "good"
+    }
+  ],
+  "messages": [
+    {
+      "from": "大模型",
+      "to": "运行时",
+      "text": "调用 tool_search(关键词)"
+    },
+    {
+      "from": "运行时",
+      "to": "目录索引",
+      "text": "召回 Top-3 候选定义"
+    },
+    {
+      "from": "目录索引",
+      "to": "运行时",
+      "text": "返回精简 JSON Schema",
+      "reply": true
+    },
+    {
+      "from": "运行时",
+      "to": "大模型",
+      "text": "以 tool_result 追加到消息尾",
+      "reply": true
+    },
+    {
+      "from": "大模型",
+      "to": "运行时",
+      "text": "命中前缀缓存后调用目标工具"
+    },
+    {
+      "from": "运行时",
+      "to": "目标 Server",
+      "text": "经连接池发 JSON-RPC"
+    },
+    {
+      "from": "目标 Server",
+      "to": "运行时",
+      "text": "返回结构化执行结果",
+      "reply": true
+    }
+  ],
+  "sections": [
+    {
+      "at": 0,
+      "label": "按需发现阶段（不改写前缀）"
+    },
+    {
+      "at": 4,
+      "label": "隔离执行阶段"
+    }
+  ]
+}

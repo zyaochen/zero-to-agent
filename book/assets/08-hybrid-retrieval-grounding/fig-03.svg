@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 568" width="1200" height="568">
+<rect x="0" y="0" width="1200" height="568" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">M=30 重排加合并 Top-5 落在精度 94.8% 与低成本甜点区</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">Balanced 档端到端权衡：盲目注入 12 块（5,040 Token）费用翻倍至 $7.03，精度仅 86.1%</text>
+<text x="40" y="140" font-size="12" fill="#646A73">溯源准确率（%）</text>
+<line x1="79.6" y1="452" x2="977.3" y2="452" stroke="#C9CDD4" stroke-width="1"/>
+<text x="69.6" y="456" font-size="12" fill="#646A73" text-anchor="end">70</text>
+<line x1="79.6" y1="352" x2="977.3" y2="352" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="356" font-size="12" fill="#646A73" text-anchor="end">80</text>
+<line x1="79.6" y1="252" x2="977.3" y2="252" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="256" font-size="12" fill="#646A73" text-anchor="end">90</text>
+<line x1="79.6" y1="152" x2="977.3" y2="152" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="156" font-size="12" fill="#646A73" text-anchor="end">100</text>
+<text x="79.6" y="474" font-size="12" fill="#646A73" text-anchor="middle">直出Top3</text>
+<text x="259.1" y="474" font-size="12" fill="#646A73" text-anchor="middle">直出Top8</text>
+<text x="438.7" y="474" font-size="12" fill="#646A73" text-anchor="middle">直出Top12</text>
+<text x="618.2" y="474" font-size="12" fill="#646A73" text-anchor="middle">M20重排5</text>
+<text x="797.8" y="474" font-size="12" fill="#646A73" text-anchor="middle">M30合并5</text>
+<text x="977.3" y="474" font-size="12" fill="#646A73" text-anchor="middle">M100合并8</text>
+<text x="528.5" y="498" font-size="12" fill="#646A73" text-anchor="middle">检索与注入配置</text>
+<polyline points="79.6,370 259.1,298 438.7,291 618.2,236 797.8,204 977.3,196" fill="none" stroke="#34C724" stroke-width="2.5"/>
+<circle cx="79.6" cy="370" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<text x="87.6" y="390" font-size="12" fill="#2EA121" font-weight="bold">78.2</text>
+<circle cx="259.1" cy="298" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<text x="259.1" y="286" font-size="12" fill="#2EA121" font-weight="bold" text-anchor="middle">85.4</text>
+<circle cx="438.7" cy="291" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<text x="438.7" y="279" font-size="12" fill="#2EA121" font-weight="bold" text-anchor="middle">86.1</text>
+<circle cx="618.2" cy="236" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<text x="618.2" y="224" font-size="12" fill="#2EA121" font-weight="bold" text-anchor="middle">91.6</text>
+<circle cx="797.8" cy="204" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<text x="797.8" y="192" font-size="12" fill="#2EA121" font-weight="bold" text-anchor="middle">94.8</text>
+<circle cx="977.3" cy="196" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<text x="989.3" y="197" font-size="13" fill="#2EA121" font-weight="bold">端到端溯源准确率 (%)</text>
+<text x="989.3" y="213" font-size="12" fill="#2EA121">95.6</text>
+<text x="805.8" y="224" font-size="13" fill="#2EA121" font-weight="bold">甜点：$3.67 / 千次</text>
+<text x="438.7" y="313" font-size="13" fill="#2EA121" font-weight="bold" text-anchor="middle">冗余：$7.03 / 千次</text>
+<text x="40" y="544" font-size="12" fill="#646A73" data-role="source">来源：08-hybrid-retrieval-grounding/sim_retrieval.py --scenario budget</text>
+</svg>

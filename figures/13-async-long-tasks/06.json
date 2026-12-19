@@ -1,0 +1,15 @@
+{
+  "type": "table",
+  "title": "事件日志加幂等键将宕机恢复压缩到 23 秒且零重复副作用",
+  "subtitle": "节点在第 180 秒意外宕机后，三种持久化恢复机制在耗时、外部重复副作用与重跑费用上的对比",
+  "source": "来源：13-async-long-tasks/sim_async_tasks.py --scenario recovery",
+  "columns": ["崩溃恢复策略", "总恢复耗时", "重复外部副作用", "重跑词元数", "重跑成本($)"],
+  "rows": [
+    ["无检查点全量重跑", {"text": "240.0 秒", "tone": "risk"}, {"text": "2 次", "tone": "risk"}, "42,000", "0.0528"],
+    ["阶段检查点加租约接管", "55.0 秒", {"text": "1 次", "tone": "contrast"}, "11,500", "0.0091"],
+    ["事件日志重放加幂等键", {"text": "23.0 秒", "tone": "good", "bold": true}, {"text": "0 次", "tone": "good", "bold": true}, {"text": "3,200", "tone": "main"}, {"text": "0.0023", "tone": "good"}]
+  ],
+  "highlight_row": 2,
+  "tone": "good",
+  "callout": {"label": "核心收益", "text": "租约 15 秒过期接管叠加外部调用幂等键，既省下 95.6% 重跑成本，又杜绝重复发评论或扣款。", "tone": "main"}
+}

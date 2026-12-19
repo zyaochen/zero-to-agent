@@ -1,0 +1,33 @@
+{
+  "type": "line",
+  "title": "四十轮累加输入近两百万词元，热缓存省去八成三费用",
+  "subtitle": "Frontier 档位（初始 6.6k，每轮新增 2.22k）；不缓存按二次方爬升至 $6.24，追加热缓存压至 $1.06",
+  "source": "来源：sim_loop.py --scenario quadratic --tier frontier",
+  "x": {
+    "labels": ["1轮", "3轮", "5轮", "10轮", "20轮", "30轮", "40轮"],
+    "title": "Agent 循环执行轮数 N"
+  },
+  "y": {
+    "title": "累计推理费用（美元）",
+    "min": 0,
+    "max": 6.8
+  },
+  "series": [
+    {
+      "name": "冷预填充（0% 命中）",
+      "values": [0.026, 0.098, 0.197, 0.561, 1.787, 3.680, 6.239],
+      "tone": "risk",
+      "labels": true
+    },
+    {
+      "name": "追加热缓存（96.2% 命中）",
+      "values": [0.026, 0.054, 0.085, 0.174, 0.402, 0.697, 1.058],
+      "tone": "good",
+      "labels": true
+    }
+  ],
+  "notes": [
+    { "series": 0, "index": 6, "text": "40 轮冷跑 $6.24" },
+    { "series": 1, "index": 6, "text": "热缓存省 83.0%" }
+  ]
+}

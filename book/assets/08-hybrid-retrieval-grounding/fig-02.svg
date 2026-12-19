@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 556" width="1200" height="556">
+<rect x="0" y="0" width="1200" height="556" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">BM25 与向量在符号和语义查询上互补，RRF 重排拉满 0.958</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">24 块语料、12 条评测查询下的分项 MRR@10；单路检索必然在一类查询上明显掉分</text>
+<rect x="198.7" y="130" width="12" height="12" rx="3" fill="#3370FF"/>
+<text x="216.7" y="141" font-size="13" fill="#646A73">精确符号 MRR</text>
+<rect x="336.2" y="130" width="12" height="12" rx="3" fill="#FF8800"/>
+<text x="354.2" y="141" font-size="13" fill="#646A73">语义改写 MRR</text>
+<rect x="473.8" y="130" width="12" height="12" rx="3" fill="#34C724"/>
+<text x="491.8" y="141" font-size="13" fill="#646A73">总 MRR@10</text>
+<text x="184.7" y="198.9" font-size="14" fill="#1F2329" text-anchor="end">仅 BM25 词法检索</text>
+<rect x="198.7" y="160" width="961.3" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="198.7" y="160" width="896.4" height="20" rx="4" fill="#3370FF" data-role="bar"/>
+<text x="1103.1" y="174.5" font-size="13" fill="#646A73">1</text>
+<rect x="198.7" y="184" width="961.3" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="198.7" y="184" width="224.1" height="20" rx="4" fill="#FF8800" data-role="bar"/>
+<text x="430.8" y="198.5" font-size="13" fill="#646A73">0.25</text>
+<rect x="198.7" y="208" width="961.3" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="198.7" y="208" width="672.3" height="20" rx="4" fill="#34C724" data-role="bar"/>
+<text x="879" y="222.5" font-size="13" fill="#646A73">0.75</text>
+<text x="184.7" y="286.9" font-size="14" fill="#1F2329" text-anchor="end">仅稠密向量检索</text>
+<rect x="198.7" y="248" width="961.3" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="198.7" y="248" width="455.4" height="20" rx="4" fill="#3370FF" data-role="bar"/>
+<text x="662.1" y="262.5" font-size="13" fill="#646A73">0.508</text>
+<rect x="198.7" y="272" width="961.3" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="198.7" y="272" width="896.4" height="20" rx="4" fill="#FF8800" data-role="bar"/>
+<text x="1103.1" y="286.5" font-size="13" fill="#646A73">1</text>
+<rect x="198.7" y="296" width="961.3" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="198.7" y="296" width="749.4" height="20" rx="4" fill="#34C724" data-role="bar"/>
+<text x="956.1" y="310.5" font-size="13" fill="#646A73">0.836</text>
+<text x="184.7" y="374.9" font-size="14" fill="#1F2329" text-anchor="end">倒数排名融合 (RRF)</text>
+<rect x="198.7" y="336" width="961.3" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="198.7" y="336" width="896.4" height="20" rx="4" fill="#3370FF" data-role="bar"/>
+<text x="1103.1" y="350.5" font-size="13" fill="#646A73">1</text>
+<rect x="198.7" y="360" width="961.3" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="198.7" y="360" width="672.3" height="20" rx="4" fill="#FF8800" data-role="bar"/>
+<text x="879" y="374.5" font-size="13" fill="#646A73">0.75</text>
+<rect x="198.7" y="384" width="961.3" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="198.7" y="384" width="822" height="20" rx="4" fill="#34C724" data-role="bar"/>
+<text x="1028.7" y="398.5" font-size="13" fill="#646A73">0.917</text>
+<text x="184.7" y="462.9" font-size="14" fill="#1F2329" text-anchor="end">RRF + 交叉编码重排</text>
+<rect x="198.7" y="424" width="961.3" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="198.7" y="424" width="896.4" height="20" rx="4" fill="#3370FF" data-role="bar"/>
+<text x="1103.1" y="438.5" font-size="13" fill="#646A73">1</text>
+<rect x="198.7" y="448" width="961.3" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="198.7" y="448" width="784.4" height="20" rx="4" fill="#FF8800" data-role="bar"/>
+<text x="991" y="462.5" font-size="13" fill="#646A73">0.875</text>
+<rect x="198.7" y="472" width="961.3" height="20" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="198.7" y="472" width="858.8" height="20" rx="4" fill="#34C724" data-role="bar"/>
+<text x="1065.4" y="486.5" font-size="13" fill="#646A73">0.958</text>
+<text x="40" y="532" font-size="12" fill="#646A73" data-role="source">来源：08-hybrid-retrieval-grounding/sim_retrieval.py --scenario fusion</text>
+</svg>

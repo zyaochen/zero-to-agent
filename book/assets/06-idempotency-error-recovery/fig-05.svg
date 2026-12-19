@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 420" width="1200" height="420">
+<rect x="0" y="0" width="1200" height="420" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">持久化 Saga 加死信对账把多步写链脏残留从 13.1% 压到零</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">5,000 次 5 步写工作流仿真（补偿步骤单次失败率 14%）；仅 0.02% 需进入死信队列人工对账</text>
+<text x="242.9" y="193.3" font-size="14" fill="#1F2329" text-anchor="end">无回滚机制（部分提交遗留）</text>
+<rect x="256.9" y="174.4" width="903.1" height="28" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="256.9" y="174.4" width="607" height="28" rx="4" fill="#F54A45" data-role="bar"/>
+<text x="871.9" y="192.9" font-size="13" fill="#D83931" font-weight="bold">13.06%</text>
+<text x="939.1" y="192.9" font-size="13" fill="#646A73">· 干净回滚仅 1.38%</text>
+<text x="242.9" y="235.3" font-size="14" fill="#1F2329" text-anchor="end">单次逆序补偿（无重试队列）</text>
+<rect x="256.9" y="216.4" width="903.1" height="28" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="256.9" y="216.4" width="171" height="28" rx="4" fill="#FF8800" data-role="bar"/>
+<text x="435.9" y="234.9" font-size="13" fill="#D46B08" font-weight="bold">3.68%</text>
+<text x="493.3" y="234.9" font-size="13" fill="#646A73">· 干净回滚 10.08%</text>
+<text x="242.9" y="277.3" font-size="14" fill="#1F2329" text-anchor="end">持久化 Saga + 死信对账</text>
+<rect x="256.9" y="258.4" width="903.1" height="28" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="256.9" y="258.4" width="4" height="28" rx="4" fill="#34C724" data-role="bar"/>
+<text x="268.9" y="276.9" font-size="13" fill="#2EA121" font-weight="bold">0%</text>
+<text x="301.2" y="276.9" font-size="13" fill="#646A73">· 干净回滚 13.80% / 死信 0.02%</text>
+<text x="40" y="396" font-size="12" fill="#646A73" data-role="source">来源：06-idempotency-error-recovery/sim_idempotency.py --scenario saga</text>
+</svg>

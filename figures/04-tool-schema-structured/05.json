@@ -1,0 +1,15 @@
+{
+  "type": "bars",
+  "title": "四成校验失败率令十二步费用放大一点五二倍且拖长四十秒",
+  "subtitle": "Frontier 档位 12 步串联调用（热缓存，最多重试 3 次）；每次重试同时增加轮数与后续上下文长度",
+  "source": "来源：sim_tool_schema.py --scenario retry_amp --tier frontier --calls 12",
+  "unit": " 美元",
+  "rows": [
+    { "label": "失败 0%（12.0 轮 · 70.3s）", "value": 0.2061, "tone": "good" },
+    { "label": "失败 5%（12.6 轮 · 73.9s）", "value": 0.2229, "tone": "main" },
+    { "label": "失败 10%（13.3 轮 · 77.6s）", "value": 0.2312, "tone": "main" },
+    { "label": "失败 20%（15.0 轮 · 86.4s）", "value": 0.2510, "tone": "contrast" },
+    { "label": "失败 30%（17.0 轮 · 97.4s）", "value": 0.2766, "tone": "contrast" },
+    { "label": "失败 40%（19.5 轮 · 110.8s）", "value": 0.3126, "tone": "risk" }
+  ]
+}

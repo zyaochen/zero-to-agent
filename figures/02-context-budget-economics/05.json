@@ -1,0 +1,62 @@
+{
+  "type": "compare",
+  "title": "四类上下文排布取舍：仅尾部隔离能守住九成前缀命中",
+  "subtitle": "20 轮 Frontier 任务对照；任何靠前位置的动态改动都会把整条 KV 前缀缓存打穿",
+  "source": "来源：sim_context_budget.py --scenario placement",
+  "aspect": "wide",
+  "cards": [
+    {
+      "id": "①",
+      "title": "尾部隔离排布",
+      "subtitle": "Z1 与 Z2 冻结，Z4 锁末位",
+      "tone": "good",
+      "primary": true,
+      "verdict": "生产唯一推荐",
+      "rows": [
+        { "k": "前缀命中", "v": "91.2%", "tone": "good" },
+        { "k": "20轮费用", "v": "$0.7446", "tone": "good" },
+        { "k": "费用倍率", "v": "1.00x" },
+        { "k": "墙钟时延", "v": "156.8 s" }
+      ]
+    },
+    {
+      "id": "②",
+      "title": "历史中段改写",
+      "subtitle": "每轮就地更新中途笔记",
+      "tone": "main",
+      "verdict": "隐性漏钱",
+      "rows": [
+        { "k": "前缀命中", "v": "74.4%" },
+        { "k": "20轮费用", "v": "$1.2602" },
+        { "k": "费用倍率", "v": "1.69x" },
+        { "k": "墙钟时延", "v": "166.1 s" }
+      ]
+    },
+    {
+      "id": "③",
+      "title": "RAG 置前重排",
+      "subtitle": "每轮重排 Z2 挤在 Z3 之前",
+      "tone": "contrast",
+      "verdict": "缓存重伤",
+      "rows": [
+        { "k": "前缀命中", "v": "14.2%", "tone": "contrast" },
+        { "k": "20轮费用", "v": "$3.1069", "tone": "contrast" },
+        { "k": "费用倍率", "v": "4.17x" },
+        { "k": "墙钟时延", "v": "199.3 s" }
+      ]
+    },
+    {
+      "id": "④",
+      "title": "头部写时间戳",
+      "subtitle": "第 0 字节放时钟或追踪 ID",
+      "tone": "risk",
+      "verdict": "严禁上线",
+      "rows": [
+        { "k": "前缀命中", "v": "0.0%", "tone": "risk" },
+        { "k": "20轮费用", "v": "$3.5430", "tone": "risk" },
+        { "k": "费用倍率", "v": "4.76x", "tone": "risk" },
+        { "k": "墙钟时延", "v": "207.2 s" }
+      ]
+    }
+  ]
+}

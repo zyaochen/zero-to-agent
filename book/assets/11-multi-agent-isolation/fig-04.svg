@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 568" width="1200" height="568">
+<rect x="0" y="0" width="1200" height="568" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">自由文本跨三跳保真度跌破半数，工件指针守住九成细节</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">1 至 4 层层级交接下三种协议的关键约束保真度变化曲线（单跳保留率：自由文本 78%、结构 94%、指针 97.5%）</text>
+<text x="40" y="140" font-size="12" fill="#646A73">关键约束信息保真度 (%)</text>
+<line x1="79.6" y1="452" x2="979.9" y2="452" stroke="#C9CDD4" stroke-width="1"/>
+<text x="69.6" y="456" font-size="12" fill="#646A73" text-anchor="end">20</text>
+<line x1="79.6" y1="377" x2="979.9" y2="377" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="381" font-size="12" fill="#646A73" text-anchor="end">40</text>
+<line x1="79.6" y1="302" x2="979.9" y2="302" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="306" font-size="12" fill="#646A73" text-anchor="end">60</text>
+<line x1="79.6" y1="227" x2="979.9" y2="227" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="231" font-size="12" fill="#646A73" text-anchor="end">80</text>
+<line x1="79.6" y1="152" x2="979.9" y2="152" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="156" font-size="12" fill="#646A73" text-anchor="end">100</text>
+<text x="79.6" y="474" font-size="12" fill="#646A73" text-anchor="middle">1 跳</text>
+<text x="379.7" y="474" font-size="12" fill="#646A73" text-anchor="middle">2 跳</text>
+<text x="679.8" y="474" font-size="12" fill="#646A73" text-anchor="middle">3 跳</text>
+<text x="979.9" y="474" font-size="12" fill="#646A73" text-anchor="middle">4 跳</text>
+<text x="529.7" y="498" font-size="12" fill="#646A73" text-anchor="middle">层级编排交接跳数</text>
+<polyline points="79.6,161.4 379.7,170.4 679.8,179.4 979.9,188" fill="none" stroke="#34C724" stroke-width="2.5"/>
+<circle cx="79.6" cy="161.4" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<circle cx="379.7" cy="170.4" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<text x="379.7" y="158.4" font-size="12" fill="#2EA121" font-weight="bold" text-anchor="middle">95.1</text>
+<circle cx="679.8" cy="179.4" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<text x="679.8" y="167.4" font-size="12" fill="#2EA121" font-weight="bold" text-anchor="middle">92.7</text>
+<circle cx="979.9" cy="188" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<polyline points="79.6,174.5 379.7,195.5 679.8,215.4 979.9,234.1" fill="none" stroke="#3370FF" stroke-width="2.5"/>
+<circle cx="79.6" cy="174.5" r="4" fill="#FFFFFF" stroke="#3370FF" stroke-width="2" data-role="series-point"/>
+<circle cx="379.7" cy="195.5" r="4" fill="#FFFFFF" stroke="#3370FF" stroke-width="2" data-role="series-point"/>
+<circle cx="679.8" cy="215.4" r="4" fill="#FFFFFF" stroke="#3370FF" stroke-width="2" data-role="series-point"/>
+<circle cx="979.9" cy="234.1" r="4" fill="#FFFFFF" stroke="#3370FF" stroke-width="2" data-role="series-point"/>
+<polyline points="79.6,234.5 379.7,299 679.8,348.9 979.9,388.2" fill="none" stroke="#F54A45" stroke-width="2.5"/>
+<circle cx="79.6" cy="234.5" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="87.6" y="224.5" font-size="12" fill="#D83931" font-weight="bold">78</text>
+<circle cx="379.7" cy="299" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="379.7" y="287" font-size="12" fill="#D83931" font-weight="bold" text-anchor="middle">60.8</text>
+<circle cx="679.8" cy="348.9" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="679.8" y="336.9" font-size="12" fill="#D83931" font-weight="bold" text-anchor="middle">47.5</text>
+<circle cx="979.9" cy="388.2" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="991.9" y="189" font-size="13" fill="#2EA121" font-weight="bold">工件指针协议</text>
+<text x="991.9" y="205" font-size="12" fill="#2EA121">90.4</text>
+<text x="991.9" y="238.6" font-size="13" fill="#245BDB" font-weight="bold">结构化模式交接</text>
+<text x="991.9" y="389.2" font-size="13" fill="#D83931" font-weight="bold">自由文本摘要</text>
+<text x="991.9" y="405.2" font-size="12" fill="#D83931">37</text>
+<text x="671.8" y="368.9" font-size="13" fill="#D83931" font-weight="bold" text-anchor="end">3 跳保真 47.5%，返工 2.85x</text>
+<text x="971.9" y="208" font-size="13" fill="#2EA121" font-weight="bold" text-anchor="end">4 跳仍保真 90.4%，仅耗 880 tok</text>
+<text x="40" y="544" font-size="12" fill="#646A73" data-role="source">来源：11-multi-agent-isolation/sim_multi_agent.py --scenario attenuation</text>
+</svg>

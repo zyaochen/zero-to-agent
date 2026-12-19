@@ -1,0 +1,95 @@
+{
+  "type": "graph",
+  "title": "分层错误状态机让运行时消化瞬态故障，只把语义错交回模型",
+  "subtitle": "按传输、校验、业务前提与致命四类分流，避免把 503 与 401 抛给 LLM 空转",
+  "source": "来源：本文整理（对齐 AGT-06 错误分类与退避恢复状态机）",
+  "stages": [
+    {
+      "name": "工具返回",
+      "nodes": [
+        {
+          "id": "call",
+          "title": "工具调用异常",
+          "sub": "原始错误与状态码",
+          "tone": "main"
+        }
+      ]
+    },
+    {
+      "name": "错误分类器",
+      "nodes": [
+        {
+          "id": "tr",
+          "title": "瞬态传输错 (45%)",
+          "sub": "503 / 超时 / 断连",
+          "tone": "good"
+        },
+        {
+          "id": "val",
+          "title": "校验与语义错 (45%)",
+          "sub": "缺字段 / 版本冲突",
+          "tone": "contrast"
+        },
+        {
+          "id": "fat",
+          "title": "致命权限错 (10%)",
+          "sub": "401 / 403 / 预算尽",
+          "tone": "risk"
+        }
+      ]
+    },
+    {
+      "name": "分流处置",
+      "nodes": [
+        {
+          "id": "retry",
+          "title": "全抖动退避重试",
+          "sub": "0 轮模型消耗",
+          "tone": "good",
+          "emph": true
+        },
+        {
+          "id": "env",
+          "title": "结构化错误信封",
+          "sub": "140 Token 回传 LLM",
+          "tone": "main"
+        },
+        {
+          "id": "esc",
+          "title": "立即中断并升级",
+          "sub": "45 ms 快失败",
+          "tone": "risk"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "call",
+      "to": "tr"
+    },
+    {
+      "from": "call",
+      "to": "val"
+    },
+    {
+      "from": "call",
+      "to": "fat"
+    },
+    {
+      "from": "tr",
+      "to": "retry",
+      "tone": "good"
+    },
+    {
+      "from": "val",
+      "to": "env",
+      "tone": "main"
+    },
+    {
+      "from": "fat",
+      "to": "esc",
+      "tone": "risk"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 430" width="1200" height="430">
+<rect x="0" y="0" width="1200" height="430" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">修完下三层成功率飙至 82.5%，盲换大模型仅升至 42.0%</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">200 条复合故障任务的逐层反事实重放成功率对比，右侧标注单次成功任务成本（美元）</text>
+<text x="201.8" y="146.9" font-size="14" fill="#1F2329" text-anchor="end">0. 初始基线 (Balanced)</text>
+<rect x="215.8" y="128" width="944.2" height="28" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="215.8" y="128" width="240.3" height="28" rx="4" fill="#BBBFC4" data-role="bar"/>
+<text x="464.1" y="146.5" font-size="13" fill="#646A73">35.5%</text>
+<text x="510.5" y="146.5" font-size="13" fill="#646A73">· 单成功成本 $0.1278</text>
+<text x="201.8" y="188.9" font-size="14" fill="#1F2329" text-anchor="end">X. 盲升模型 (Frontier)</text>
+<rect x="215.8" y="170" width="944.2" height="28" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="215.8" y="170" width="284.3" height="28" rx="4" fill="#F54A45" data-role="bar"/>
+<text x="508.1" y="188.5" font-size="13" fill="#D83931" font-weight="bold">42%</text>
+<text x="550.2" y="188.5" font-size="13" fill="#646A73">· 仅涨 +6.5%，单成功飙至 $0.3168</text>
+<text x="201.8" y="230.9" font-size="14" fill="#1F2329" text-anchor="end">1. +修检索 Recall@K</text>
+<rect x="215.8" y="212" width="944.2" height="28" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="215.8" y="212" width="345.2" height="28" rx="4" fill="#FF8800" data-role="bar"/>
+<text x="569" y="230.5" font-size="13" fill="#D46B08" font-weight="bold">51%</text>
+<text x="611.2" y="230.5" font-size="13" fill="#646A73">· +15.5%，单成功降至 $0.0824</text>
+<text x="201.8" y="272.9" font-size="14" fill="#1F2329" text-anchor="end">2. +修工具模式与重试</text>
+<rect x="215.8" y="254" width="944.2" height="28" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="215.8" y="254" width="463.7" height="28" rx="4" fill="#FF8800" data-role="bar"/>
+<text x="687.5" y="272.5" font-size="13" fill="#D46B08" font-weight="bold">68.5%</text>
+<text x="744.8" y="272.5" font-size="13" fill="#646A73">· +17.5%，单成功降至 $0.0515</text>
+<text x="201.8" y="314.9" font-size="14" fill="#1F2329" text-anchor="end">3. +修提示与四区裁剪</text>
+<rect x="215.8" y="296" width="944.2" height="28" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="215.8" y="296" width="558.5" height="28" rx="4" fill="#34C724" data-role="bar"/>
+<text x="782.2" y="314.5" font-size="13" fill="#2EA121" font-weight="bold">82.5%</text>
+<text x="839.6" y="314.5" font-size="13" fill="#646A73">· +14.0%，单成功最低 $0.0375</text>
+<text x="201.8" y="356.9" font-size="14" fill="#1F2329" text-anchor="end">4. +最后升级 Frontier</text>
+<rect x="215.8" y="338" width="944.2" height="28" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="215.8" y="338" width="643.1" height="28" rx="4" fill="#3370FF" data-role="bar"/>
+<text x="866.8" y="356.5" font-size="13" fill="#245BDB" font-weight="bold">95%</text>
+<text x="909" y="356.5" font-size="13" fill="#646A73">· +12.5%，单成功 $0.0955</text>
+<text x="40" y="406" font-size="12" fill="#646A73" data-role="source">来源：14-trace-attribution/sim_trace_attr.py --scenario counterfactual</text>
+</svg>

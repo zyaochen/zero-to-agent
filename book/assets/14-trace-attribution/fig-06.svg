@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 505" width="1200" height="505">
+<rect x="0" y="0" width="1200" height="505" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">异常尾部全采加 2% 分层采样省下 97.9% 存储费用</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">日均 100 万会话规模下，三种 Trace 采样策略在月度存储成本、P0 故障捕获率与隐私合规上的对比</text>
+<rect x="40" y="128" width="357.3" height="313" rx="12" fill="#FFF5EB" stroke="#C9CDD4" stroke-width="1.5" data-role="card"/>
+<circle cx="71" cy="157" r="11" fill="#FFFFFF" stroke="#FF8800" stroke-width="2" data-role="card-id"/>
+<text x="71" y="162" font-size="13" fill="#D46B08" font-weight="bold" text-anchor="middle">①</text>
+<text x="90" y="168.5" font-size="20" fill="#D46B08" font-weight="bold" data-role="card-title">✗ 100% 全量原始落盘</text>
+<rect x="90" y="181" width="136.5" height="24" rx="12" fill="#FFF1E0" stroke="#FFBA6B" stroke-width="1" data-role="pill"/>
+<text x="158.2" y="197.2" font-size="12" fill="#D46B08" text-anchor="middle" data-role="pill">成本高且含敏感信息</text>
+<line x1="60" y1="225" x2="377.3" y2="225" stroke="#EFF0F1" stroke-width="1"/>
+<text x="60" y="259" font-size="14" fill="#646A73">日留存轨迹</text>
+<text x="377.3" y="259" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">1,000,000 条</text>
+<line x1="60" y1="273" x2="377.3" y2="273" stroke="#EFF0F1" stroke-width="1"/>
+<text x="60" y="297" font-size="14" fill="#646A73">月存储体积</text>
+<rect x="263.1" y="282" width="114.2" height="24" rx="8" fill="#FEF1F1" stroke="#F98E8B" stroke-width="1" data-role="value-chip"/>
+<text x="369.3" y="297" font-size="14" fill="#D83931" font-weight="bold" text-anchor="end">2,403.3 GB</text>
+<line x1="60" y1="311" x2="377.3" y2="311" stroke="#EFF0F1" stroke-width="1"/>
+<text x="60" y="335" font-size="14" fill="#646A73">月综合费用</text>
+<rect x="281.6" y="320" width="95.7" height="24" rx="8" fill="#FEF1F1" stroke="#F98E8B" stroke-width="1" data-role="value-chip"/>
+<text x="369.3" y="335" font-size="14" fill="#D83931" font-weight="bold" text-anchor="end">$1,946.6</text>
+<line x1="60" y1="349" x2="377.3" y2="349" stroke="#EFF0F1" stroke-width="1"/>
+<text x="60" y="373" font-size="14" fill="#646A73">P0 故障捕获</text>
+<text x="377.3" y="373" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">100.0%</text>
+<line x1="60" y1="387" x2="377.3" y2="387" stroke="#EFF0F1" stroke-width="1"/>
+<text x="60" y="411" font-size="14" fill="#646A73">PII 自动脱敏</text>
+<rect x="340.5" y="396" width="36.8" height="24" rx="8" fill="#FEF1F1" stroke="#F98E8B" stroke-width="1" data-role="value-chip"/>
+<text x="369.3" y="411" font-size="14" fill="#D83931" font-weight="bold" text-anchor="end">否</text>
+<rect x="421.3" y="128" width="357.3" height="313" rx="12" fill="#FEF1F1" stroke="#C9CDD4" stroke-width="1.5" data-role="card"/>
+<circle cx="452.3" cy="157" r="11" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="card-id"/>
+<text x="452.3" y="162" font-size="13" fill="#D83931" font-weight="bold" text-anchor="middle">②</text>
+<text x="471.3" y="168.5" font-size="20" fill="#D83931" font-weight="bold" data-role="card-title">✗ 5% 随机头部采样</text>
+<rect x="471.3" y="181" width="131.8" height="24" rx="12" fill="#FEF1F1" stroke="#F98E8B" stroke-width="1" data-role="pill"/>
+<text x="537.2" y="197.2" font-size="12" fill="#D83931" text-anchor="middle" data-role="pill">丢失 95% 线上故障</text>
+<line x1="441.3" y1="225" x2="758.7" y2="225" stroke="#EFF0F1" stroke-width="1"/>
+<text x="441.3" y="259" font-size="14" fill="#646A73">日留存轨迹</text>
+<text x="758.7" y="259" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">50,000 条</text>
+<line x1="441.3" y1="273" x2="758.7" y2="273" stroke="#EFF0F1" stroke-width="1"/>
+<text x="441.3" y="297" font-size="14" fill="#646A73">月存储体积</text>
+<text x="758.7" y="297" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">120.2 GB</text>
+<line x1="441.3" y1="311" x2="758.7" y2="311" stroke="#EFF0F1" stroke-width="1"/>
+<text x="441.3" y="335" font-size="14" fill="#646A73">月综合费用</text>
+<text x="758.7" y="335" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">$97.3</text>
+<line x1="441.3" y1="349" x2="758.7" y2="349" stroke="#EFF0F1" stroke-width="1"/>
+<text x="441.3" y="373" font-size="14" fill="#646A73">P0 故障捕获</text>
+<rect x="694" y="358" width="64.6" height="24" rx="8" fill="#FEF1F1" stroke="#F98E8B" stroke-width="1" data-role="value-chip"/>
+<text x="750.7" y="373" font-size="14" fill="#D83931" font-weight="bold" text-anchor="end">5.0%</text>
+<line x1="441.3" y1="387" x2="758.7" y2="387" stroke="#EFF0F1" stroke-width="1"/>
+<text x="441.3" y="411" font-size="14" fill="#646A73">PII 自动脱敏</text>
+<rect x="721.9" y="396" width="36.8" height="24" rx="8" fill="#FEF1F1" stroke="#F98E8B" stroke-width="1" data-role="value-chip"/>
+<text x="750.7" y="411" font-size="14" fill="#D83931" font-weight="bold" text-anchor="end">否</text>
+<rect x="802.7" y="128" width="357.3" height="313" rx="12" fill="#F0FBEF" stroke="#C9CDD4" stroke-width="1.5" data-role="card"/>
+<rect x="814.7" y="127" width="333.3" height="3" rx="1.5" fill="#34C724" data-role="colorline"/>
+<circle cx="833.7" cy="157" r="11" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="card-id"/>
+<text x="833.7" y="162" font-size="13" fill="#2EA121" font-weight="bold" text-anchor="middle">③</text>
+<text x="852.7" y="168.5" font-size="20" fill="#2EA121" font-weight="bold" data-role="card-title">✓ 尾部全采加 2% 分层</text>
+<rect x="852.7" y="181" width="98.3" height="24" rx="12" fill="#E4FAE1" stroke="#8EE085" stroke-width="1" data-role="pill"/>
+<text x="901.8" y="197.2" font-size="12" fill="#2EA121" text-anchor="middle" data-role="pill">推荐生产方案</text>
+<line x1="822.7" y1="225" x2="1140" y2="225" stroke="#EFF0F1" stroke-width="1"/>
+<text x="822.7" y="259" font-size="14" fill="#646A73">日留存轨迹</text>
+<text x="1140" y="259" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">64,000 条</text>
+<line x1="822.7" y1="273" x2="1140" y2="273" stroke="#EFF0F1" stroke-width="1"/>
+<text x="822.7" y="297" font-size="14" fill="#646A73">月存储体积</text>
+<rect x="1052.8" y="282" width="87.2" height="24" rx="8" fill="#F0FBEF" stroke="#8EE085" stroke-width="1" data-role="value-chip"/>
+<text x="1132" y="297" font-size="14" fill="#2EA121" font-weight="bold" text-anchor="end">51.3 GB</text>
+<line x1="822.7" y1="311" x2="1140" y2="311" stroke="#EFF0F1" stroke-width="1"/>
+<text x="822.7" y="335" font-size="14" fill="#646A73">月综合费用</text>
+<rect x="1071.3" y="320" width="68.7" height="24" rx="8" fill="#F0FBEF" stroke="#8EE085" stroke-width="1" data-role="value-chip"/>
+<text x="1132" y="335" font-size="14" fill="#2EA121" font-weight="bold" text-anchor="end">$41.5</text>
+<line x1="822.7" y1="349" x2="1140" y2="349" stroke="#EFF0F1" stroke-width="1"/>
+<text x="822.7" y="373" font-size="14" fill="#646A73">P0 故障捕获</text>
+<rect x="1054" y="358" width="86" height="24" rx="8" fill="#F0FBEF" stroke="#8EE085" stroke-width="1" data-role="value-chip"/>
+<text x="1132" y="373" font-size="14" fill="#2EA121" font-weight="bold" text-anchor="end">100.0%</text>
+<line x1="822.7" y1="387" x2="1140" y2="387" stroke="#EFF0F1" stroke-width="1"/>
+<text x="822.7" y="411" font-size="14" fill="#646A73">PII 自动脱敏</text>
+<rect x="1103.2" y="396" width="36.8" height="24" rx="8" fill="#F0FBEF" stroke="#8EE085" stroke-width="1" data-role="value-chip"/>
+<text x="1132" y="411" font-size="14" fill="#2EA121" font-weight="bold" text-anchor="end">是</text>
+<text x="40" y="481" font-size="12" fill="#646A73" data-role="source">来源：14-trace-attribution/sim_trace_attr.py --scenario sampling</text>
+</svg>

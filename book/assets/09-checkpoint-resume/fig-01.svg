@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 624.9" width="1200" height="624.9">
+<rect x="0" y="0" width="1200" height="624.9" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">事件日志加周期快照把崩溃恢复变成毫秒级接管</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">每轮工具意图先写预写日志再执行，每十轮落一次状态快照，备机按纪元围栏无损接管</text>
+<text x="144" y="143" font-size="13" fill="#646A73" font-weight="bold" text-anchor="middle">执行状态机</text>
+<text x="448" y="143" font-size="13" fill="#646A73" font-weight="bold" text-anchor="middle">持久化日志层</text>
+<text x="752" y="143" font-size="13" fill="#646A73" font-weight="bold" text-anchor="middle">外部工具网关</text>
+<text x="1056" y="143" font-size="13" fill="#646A73" font-weight="bold" text-anchor="middle">租约与接管</text>
+<polyline points="252,353.3 330,353.3" fill="none" stroke="#34C724" stroke-width="3.5"/>
+<polygon points="330,347.3 340,353.3 330,359.3" fill="#34C724"/>
+<polyline points="556,353.3 634,353.3" fill="none" stroke="#3370FF" stroke-width="3.5"/>
+<polygon points="634,347.3 644,353.3 634,359.3" fill="#3370FF"/>
+<polyline points="485.4,437.9 485.4,174 1018.6,174 1018.6,307" fill="none" stroke="#FF8800" stroke-width="2"/>
+<polygon points="1012.6,307 1018.6,317 1024.6,307" fill="#FF8800"/>
+<polyline points="714.6,389.8 714.6,532.9 485.4,532.9 485.4,399.8" fill="none" stroke="#8F959E" stroke-width="2" stroke-dasharray="6 4"/>
+<polygon points="479.4,399.8 485.4,389.8 491.4,399.8" fill="#8F959E"/>
+<polyline points="144,268.8 144,306.8" fill="none" stroke="#8F959E" stroke-width="2"/>
+<polygon points="138,306.8 144,316.8 150,306.8" fill="#8F959E"/>
+<polyline points="448,389.8 448,427.9" fill="none" stroke="#8F959E" stroke-width="2"/>
+<polygon points="442,427.9 448,437.9 454,427.9" fill="#8F959E"/>
+<polyline points="752,389.8 752,427.8" fill="none" stroke="#8F959E" stroke-width="2"/>
+<polygon points="746,427.8 752,437.8 758,427.8" fill="#8F959E"/>
+<polyline points="1056,269 1056,307" fill="none" stroke="#F54A45" stroke-width="2" stroke-dasharray="6 4"/>
+<polygon points="1050,307 1056,317 1062,307" fill="#F54A45"/>
+<rect x="40" y="199.8" width="208" height="65" rx="8" fill="#E1EAFF" stroke="#3370FF" stroke-width="2" data-role="node"/>
+<text x="144" y="227.7" font-size="14" fill="#245BDB" font-weight="bold" text-anchor="middle">推理与工具循环</text>
+<text x="144" y="247.5" font-size="12" fill="#646A73" text-anchor="middle">维护步号与消息栈</text>
+<rect x="40" y="320.8" width="208" height="65" rx="8" fill="#FFFFFF" stroke="#DEE0E3" stroke-width="1.5" data-role="node"/>
+<text x="144" y="348.7" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">幂等令牌生成</text>
+<text x="144" y="368.5" font-size="12" fill="#646A73" text-anchor="middle">基于任务与步号哈希</text>
+<rect x="344" y="320.8" width="208" height="65" rx="8" fill="#E4FAE1" stroke="#34C724" stroke-width="2" data-role="node"/>
+<text x="448" y="348.7" font-size="14" fill="#2EA121" font-weight="bold" text-anchor="middle">预写事件日志</text>
+<text x="448" y="368.5" font-size="12" fill="#646A73" text-anchor="middle">每轮追加 7.6 KiB</text>
+<rect x="344" y="441.9" width="208" height="65" rx="8" fill="#FFF5EB" stroke="#FFBA6B" stroke-width="1.5" data-role="node"/>
+<text x="448" y="469.8" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">周期状态快照</text>
+<text x="448" y="489.6" font-size="12" fill="#646A73" text-anchor="middle">每 10 轮压缩物化</text>
+<rect x="648" y="320.8" width="208" height="65" rx="8" fill="#F0FBEF" stroke="#8EE085" stroke-width="1.5" data-role="node"/>
+<text x="752" y="348.7" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">幂等工具网关</text>
+<text x="752" y="368.5" font-size="12" fill="#646A73" text-anchor="middle">命中键即重放缓存</text>
+<rect x="648" y="441.8" width="208" height="65" rx="8" fill="#FFFFFF" stroke="#DEE0E3" stroke-width="1.5" data-role="node"/>
+<text x="752" y="469.7" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">外部真实系统</text>
+<text x="752" y="489.5" font-size="12" fill="#646A73" text-anchor="middle">数据库与业务接口</text>
+<rect x="952" y="200" width="208" height="65" rx="8" fill="#F0F4FF" stroke="#82A7FC" stroke-width="1.5" data-role="node"/>
+<text x="1056" y="227.9" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">单调纪元租约</text>
+<text x="1056" y="247.7" font-size="12" fill="#646A73" text-anchor="middle">TTL 15 秒心跳续期</text>
+<rect x="952" y="321" width="208" height="65" rx="8" fill="#FEF1F1" stroke="#F98E8B" stroke-width="1.5" data-role="node"/>
+<text x="1056" y="348.9" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="middle">备用接管进程</text>
+<text x="1056" y="368.7" font-size="12" fill="#646A73" text-anchor="middle">72 ms 加载并续跑</text>
+<text x="595" y="344.3" font-size="12" fill="#245BDB" font-weight="bold" text-anchor="middle">调用</text>
+<text x="600" y="523.9" font-size="12" fill="#646A73" text-anchor="middle">回执</text>
+<text x="1064" y="292" font-size="12" fill="#D83931" font-weight="bold">接管</text>
+<text x="40" y="600.9" font-size="12" fill="#646A73" data-role="source">来源：AGT-09 运行时持久化架构整理</text>
+</svg>

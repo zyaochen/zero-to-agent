@@ -1,0 +1,14 @@
+{
+  "type": "bars",
+  "title": "混合检查点把 200 轮写放大从 110 MB 压降至 13 MB",
+  "subtitle": "200 轮长任务下四种持久化策略的累计写入量与冷恢复延迟（基础上下文 24 KiB，每轮增量 7.2 KiB）",
+  "source": "来源：09-checkpoint-resume/sim_checkpoint.py --scenario storage",
+  "unit": " MB",
+  "rows": [
+    {"label": "每轮整包快照", "value": 109.51, "tone": "risk", "note": "恢复 55.9 ms，但 O(N²) 写放大失控"},
+    {"label": "每 10 轮混合快照", "value": 12.90, "tone": "good", "note": "降写 88.2%，重放上限 9 步，恢复 72.1 ms"},
+    {"label": "每 25 轮混合快照", "value": 6.36, "tone": "main", "note": "降写 94.2%，重放上限 24 步，恢复 99.1 ms"},
+    {"label": "纯事件日志 WAL", "value": 1.48, "tone": "contrast", "note": "写入最少，但重放 200 步耗时 360.0 ms"}
+  ],
+  "callout": {"label": "结论", "text": "每 10 至 25 轮打一次快照加增量日志，同时守住低写入与百毫秒级冷恢复。", "tone": "good"}
+}

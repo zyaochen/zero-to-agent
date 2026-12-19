@@ -1,0 +1,24 @@
+{
+  "type": "sequence",
+  "title": "异步提交加事件流推送彻底解放主循环并发槽位",
+  "subtitle": "主 Agent 仅占用 0.8 秒提交任务并立即释放槽位，后台节点通过心跳续租与终态回调通知状态",
+  "source": "来源：AGT-13 异步任务调度协议",
+  "actors": [
+    {"name": "主循环 Agent", "sub": "低延迟编排", "tone": "main"},
+    {"name": "任务队列网关", "sub": "背压与租约", "tone": "base"},
+    {"name": "后台执行节点", "sub": "沙箱长跑", "tone": "contrast"},
+    {"name": "事件流总线", "sub": "SSE 摘要推送", "tone": "good"}
+  ],
+  "sections": [
+    {"at": 0, "label": "阶段一：非阻塞提交与入队"},
+    {"at": 3, "label": "阶段二：心跳续租与增量推送"}
+  ],
+  "messages": [
+    {"from": "主循环 Agent", "to": "任务队列网关", "text": "提交任务 + idempotency_key"},
+    {"from": "任务队列网关", "to": "主循环 Agent", "text": "立即返回 task_id（0.8 秒释放）", "reply": true},
+    {"from": "任务队列网关", "to": "后台执行节点", "text": "派发任务并授予 15 秒租约"},
+    {"from": "后台执行节点", "to": "任务队列网关", "text": "每 5 秒上报进度并续期租约"},
+    {"from": "后台执行节点", "to": "事件流总线", "text": "发布阶段摘要与终态结果"},
+    {"from": "事件流总线", "to": "主循环 Agent", "text": "0.4 秒推送终态摘要唤醒续写", "reply": true}
+  ]
+}

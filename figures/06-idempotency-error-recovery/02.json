@@ -1,0 +1,78 @@
+{
+  "type": "sequence",
+  "title": "服务端幂等账本在提交后超时场景下实现零重复副作用",
+  "subtitle": "按（租户、幂等键、参数摘要）原子落账；相同重试返回缓存结果，参数漂移立即报 409 冲突",
+  "source": "来源：06-idempotency-error-recovery/sim_idempotency.py --scenario dedup",
+  "actors": [
+    {
+      "name": "Agent 运行时",
+      "sub": "生成稳定幂等键"
+    },
+    {
+      "name": "幂等账本",
+      "sub": "原子状态机",
+      "tone": "main"
+    },
+    {
+      "name": "下游写服务",
+      "sub": "扣款 / 建单",
+      "tone": "good"
+    }
+  ],
+  "messages": [
+    {
+      "from": "Agent 运行时",
+      "to": "幂等账本",
+      "text": "提交请求（key=k1, hash=h1）"
+    },
+    {
+      "from": "幂等账本",
+      "to": "下游写服务",
+      "text": "首次执行副作用并原子落账"
+    },
+    {
+      "from": "下游写服务",
+      "to": "幂等账本",
+      "text": "提交成功，状态置 COMMITTED",
+      "reply": true
+    },
+    {
+      "from": "幂等账本",
+      "to": "Agent 运行时",
+      "text": "回包在网络中超时丢失",
+      "reply": true
+    },
+    {
+      "from": "Agent 运行时",
+      "to": "幂等账本",
+      "text": "退避重试（同 key=k1, hash=h1）"
+    },
+    {
+      "from": "幂等账本",
+      "to": "Agent 运行时",
+      "text": "校验摘要一致，直接重放旧结果",
+      "reply": true
+    },
+    {
+      "from": "Agent 运行时",
+      "to": "幂等账本",
+      "text": "若参数漂移（key=k1, hash=h2）"
+    },
+    {
+      "from": "幂等账本",
+      "to": "Agent 运行时",
+      "text": "拦截并返回 409 CONFLICT",
+      "reply": true
+    }
+  ],
+  "sections": [
+    {
+      "at": 0,
+      "label": "提交后响应丢失"
+    },
+    {
+      "at": 4,
+      "label": "同参数重放与漂移拦截"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 493" width="1200" height="493">
+<rect x="0" y="0" width="1200" height="493" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">追加式延迟发现同时保住低成本、高命中率与高成功率</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">180 工具目录 20 轮会话（Frontier 档）下三种工具加载架构的核心权衡</text>
+<rect x="40" y="128" width="357.3" height="301" rx="12" fill="#FEF1F1" stroke="#C9CDD4" stroke-width="1.5" data-role="card"/>
+<rect x="304.5" y="148" width="72.9" height="24" rx="12" fill="#FEF1F1" stroke="#F98E8B" stroke-width="1" data-role="pill"/>
+<text x="340.9" y="164.2" font-size="12" fill="#D83931" text-anchor="middle" data-role="pill">成本偏高</text>
+<circle cx="71" cy="157" r="11" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="card-id"/>
+<text x="71" y="162" font-size="13" fill="#D83931" font-weight="bold" text-anchor="middle">①</text>
+<text x="90" y="168.5" font-size="20" fill="#D83931" font-weight="bold" data-role="card-title">全量预挂载</text>
+<text x="90" y="191.6" font-size="13" fill="#646A73">首轮写入全部 180 个 Schema</text>
+<line x1="60" y1="213" x2="377.3" y2="213" stroke="#EFF0F1" stroke-width="1"/>
+<text x="60" y="247" font-size="14" fill="#646A73">初始 Schema</text>
+<text x="377.3" y="247" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">57,600 Token</text>
+<line x1="60" y1="261" x2="377.3" y2="261" stroke="#EFF0F1" stroke-width="1"/>
+<text x="60" y="285" font-size="14" fill="#646A73">前缀缓存失效</text>
+<text x="377.3" y="285" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">0 次（命中 94.3%）</text>
+<line x1="60" y1="299" x2="377.3" y2="299" stroke="#EFF0F1" stroke-width="1"/>
+<text x="60" y="323" font-size="14" fill="#646A73">首轮 TTFT</text>
+<text x="377.3" y="323" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">3,689.8 ms</text>
+<line x1="60" y1="337" x2="377.3" y2="337" stroke="#EFF0F1" stroke-width="1"/>
+<text x="60" y="361" font-size="14" fill="#646A73">20 轮会话成本</text>
+<text x="377.3" y="361" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">$0.7647</text>
+<line x1="60" y1="375" x2="377.3" y2="375" stroke="#EFF0F1" stroke-width="1"/>
+<text x="60" y="399" font-size="14" fill="#646A73">任务成功率</text>
+<text x="377.3" y="399" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">79.4%</text>
+<rect x="421.3" y="128" width="357.3" height="301" rx="12" fill="#FFF5EB" stroke="#C9CDD4" stroke-width="1.5" data-role="card"/>
+<rect x="685.8" y="148" width="72.9" height="24" rx="12" fill="#FFF1E0" stroke="#FFBA6B" stroke-width="1" data-role="pill"/>
+<text x="722.2" y="164.2" font-size="12" fill="#D46B08" text-anchor="middle" data-role="pill">击穿缓存</text>
+<circle cx="452.3" cy="157" r="11" fill="#FFFFFF" stroke="#FF8800" stroke-width="2" data-role="card-id"/>
+<text x="452.3" y="162" font-size="13" fill="#D46B08" font-weight="bold" text-anchor="middle">②</text>
+<text x="471.3" y="168.5" font-size="20" fill="#D46B08" font-weight="bold" data-role="card-title">改写 tools 数组</text>
+<text x="471.3" y="191.6" font-size="13" fill="#646A73">按需发现后动态修改顶层定义</text>
+<line x1="441.3" y1="213" x2="758.7" y2="213" stroke="#EFF0F1" stroke-width="1"/>
+<text x="441.3" y="247" font-size="14" fill="#646A73">初始 Schema</text>
+<text x="758.7" y="247" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">1,800 Token</text>
+<line x1="441.3" y1="261" x2="758.7" y2="261" stroke="#EFF0F1" stroke-width="1"/>
+<text x="441.3" y="285" font-size="14" fill="#646A73">前缀缓存失效</text>
+<text x="758.7" y="285" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">4 次（命中 79.7%）</text>
+<line x1="441.3" y1="299" x2="758.7" y2="299" stroke="#EFF0F1" stroke-width="1"/>
+<text x="441.3" y="323" font-size="14" fill="#646A73">首轮 TTFT</text>
+<text x="758.7" y="323" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">589.8 ms</text>
+<line x1="441.3" y1="337" x2="758.7" y2="337" stroke="#EFF0F1" stroke-width="1"/>
+<text x="441.3" y="361" font-size="14" fill="#646A73">20 轮会话成本</text>
+<text x="758.7" y="361" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">$0.4008</text>
+<line x1="441.3" y1="375" x2="758.7" y2="375" stroke="#EFF0F1" stroke-width="1"/>
+<text x="441.3" y="399" font-size="14" fill="#646A73">任务成功率</text>
+<text x="758.7" y="399" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">92.8%</text>
+<rect x="802.7" y="128" width="357.3" height="301" rx="12" fill="#F0FBEF" stroke="#C9CDD4" stroke-width="1.5" data-role="card"/>
+<rect x="814.7" y="127" width="333.3" height="3" rx="1.5" fill="#34C724" data-role="colorline"/>
+<rect x="1067.1" y="148" width="72.9" height="24" rx="12" fill="#E4FAE1" stroke="#8EE085" stroke-width="1" data-role="pill"/>
+<text x="1103.6" y="164.2" font-size="12" fill="#2EA121" text-anchor="middle" data-role="pill">推荐方案</text>
+<circle cx="833.7" cy="157" r="11" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="card-id"/>
+<text x="833.7" y="162" font-size="13" fill="#2EA121" font-weight="bold" text-anchor="middle">③</text>
+<text x="852.7" y="168.5" font-size="20" fill="#2EA121" font-weight="bold" data-role="card-title">追加式延迟发现</text>
+<text x="852.7" y="191.6" font-size="13" fill="#646A73">轻量索引常驻，结果流追加定义</text>
+<line x1="822.7" y1="213" x2="1140" y2="213" stroke="#EFF0F1" stroke-width="1"/>
+<text x="822.7" y="247" font-size="14" fill="#646A73">初始 Schema</text>
+<text x="1140" y="247" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">1,800 Token</text>
+<line x1="822.7" y1="261" x2="1140" y2="261" stroke="#EFF0F1" stroke-width="1"/>
+<text x="822.7" y="285" font-size="14" fill="#646A73">前缀缓存失效</text>
+<text x="1140" y="285" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">0 次（命中 91.8%）</text>
+<line x1="822.7" y1="299" x2="1140" y2="299" stroke="#EFF0F1" stroke-width="1"/>
+<text x="822.7" y="323" font-size="14" fill="#646A73">首轮 TTFT</text>
+<text x="1140" y="323" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">589.8 ms</text>
+<line x1="822.7" y1="337" x2="1140" y2="337" stroke="#EFF0F1" stroke-width="1"/>
+<text x="822.7" y="361" font-size="14" fill="#646A73">20 轮会话成本</text>
+<text x="1140" y="361" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">$0.2904</text>
+<line x1="822.7" y1="375" x2="1140" y2="375" stroke="#EFF0F1" stroke-width="1"/>
+<text x="822.7" y="399" font-size="14" fill="#646A73">任务成功率</text>
+<text x="1140" y="399" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">94.6%</text>
+<text x="40" y="469" font-size="12" fill="#646A73" data-role="source">来源：05-mcp-ondemand-loading/sim_mcp_loader.py --scenario discovery</text>
+</svg>

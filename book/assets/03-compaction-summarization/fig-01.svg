@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 420" width="1200" height="420">
+<rect x="0" y="0" width="1200" height="420" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">分级历史压缩先外置臃肿观测，触顶再折叠为结构化台账</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">把 KV 前缀缓存失效压成极少数的批量折点，兼顾窗口安全与精确标识符保真</text>
+<rect x="40" y="156" width="238" height="158" rx="12" fill="#FFFFFF" stroke="#DEE0E3" stroke-width="1.5" data-role="step"/>
+<circle cx="254" cy="182" r="13" fill="#F5F6F7" stroke="#BBBFC4" stroke-width="2"/>
+<text x="254" y="186.5" font-size="13" fill="#646A73" font-weight="bold" text-anchor="middle">1</text>
+<text x="60" y="196.3" font-size="18" fill="#1F2329" font-weight="bold">水位线监测</text>
+<text x="60" y="233.1" font-size="26" fill="#646A73" font-weight="bold">75% 水位</text>
+<text x="60" y="265.9" font-size="14" fill="#646A73">仅在触达阈值时触发</text>
+<text x="60" y="287.9" font-size="14" fill="#646A73">平时严格追加保缓存</text>
+<rect x="334" y="156" width="238" height="158" rx="12" fill="#F0F4FF" stroke="#82A7FC" stroke-width="1.5" data-role="step"/>
+<circle cx="548" cy="182" r="13" fill="#E1EAFF" stroke="#3370FF" stroke-width="2"/>
+<text x="548" y="186.5" font-size="13" fill="#245BDB" font-weight="bold" text-anchor="middle">2</text>
+<text x="354" y="196.3" font-size="18" fill="#1F2329" font-weight="bold">观测值外置</text>
+<text x="354" y="233.1" font-size="26" fill="#245BDB" font-weight="bold">220 tok</text>
+<text x="354" y="265.9" font-size="14" fill="#646A73">长 stdout 落盘外部存储</text>
+<text x="354" y="287.9" font-size="14" fill="#646A73">历史中换为指针与摘要</text>
+<rect x="628" y="156" width="238" height="158" rx="12" fill="#E4FAE1" stroke="#34C724" stroke-width="2" data-role="step"/>
+<circle cx="842" cy="182" r="13" fill="#E4FAE1" stroke="#34C724" stroke-width="2"/>
+<text x="842" y="186.5" font-size="13" fill="#2EA121" font-weight="bold" text-anchor="middle">3</text>
+<text x="648" y="196.3" font-size="18" fill="#1F2329" font-weight="bold">结构化合并</text>
+<text x="648" y="233.1" font-size="26" fill="#2EA121" font-weight="bold">97.8% 保真</text>
+<text x="648" y="265.9" font-size="14" fill="#646A73">独立抽取目标与报错码</text>
+<text x="648" y="287.9" font-size="14" fill="#646A73">拒绝自由文本递归改写</text>
+<rect x="922" y="156" width="238" height="158" rx="12" fill="#FFF5EB" stroke="#FFBA6B" stroke-width="1.5" data-role="step"/>
+<circle cx="1136" cy="182" r="13" fill="#FFF1E0" stroke="#FF8800" stroke-width="2"/>
+<text x="1136" y="186.5" font-size="13" fill="#D46B08" font-weight="bold" text-anchor="middle">4</text>
+<text x="942" y="196.3" font-size="18" fill="#1F2329" font-weight="bold">热尾原文保留</text>
+<text x="942" y="233.1" font-size="26" fill="#D46B08" font-weight="bold">95% 命中</text>
+<text x="942" y="265.9" font-size="14" fill="#646A73">近期 4 至 6 轮不压缩</text>
+<text x="942" y="287.9" font-size="14" fill="#646A73">重建前缀后重回高命中</text>
+<polyline points="284,235 318,235" fill="none" stroke="#8F959E" stroke-width="2"/>
+<polygon points="318,229 328,235 318,241" fill="#8F959E"/>
+<polyline points="578,235 612,235" fill="none" stroke="#8F959E" stroke-width="2"/>
+<polygon points="612,229 622,235 612,241" fill="#8F959E"/>
+<polyline points="872,235 906,235" fill="none" stroke="#8F959E" stroke-width="2"/>
+<polygon points="906,229 916,235 906,241" fill="#8F959E"/>
+<text x="40" y="396" font-size="12" fill="#646A73" data-role="source">来源：AGT-03 分层压缩状态机设计</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 568" width="1200" height="568">
+<rect x="0" y="0" width="1200" height="568" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">预算过紧误杀复杂任务，分层软硬上限落在收益拐点</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">对比四种预算配置在常规任务完成率、复杂任务完成率与单任务 P99 成本（美元×40缩放）上的权衡</text>
+<text x="40" y="140" font-size="12" fill="#646A73">任务完成率 (%) 与 P99 费用 (美分÷2.5)</text>
+<line x1="79.6" y1="452" x2="953.3" y2="452" stroke="#C9CDD4" stroke-width="1"/>
+<text x="69.6" y="456" font-size="12" fill="#646A73" text-anchor="end">0</text>
+<line x1="79.6" y1="392" x2="953.3" y2="392" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="396" font-size="12" fill="#646A73" text-anchor="end">25</text>
+<line x1="79.6" y1="332" x2="953.3" y2="332" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="336" font-size="12" fill="#646A73" text-anchor="end">50</text>
+<line x1="79.6" y1="272" x2="953.3" y2="272" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="276" font-size="12" fill="#646A73" text-anchor="end">75</text>
+<line x1="79.6" y1="212" x2="953.3" y2="212" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="216" font-size="12" fill="#646A73" text-anchor="end">100</text>
+<line x1="79.6" y1="152" x2="953.3" y2="152" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="156" font-size="12" fill="#646A73" text-anchor="end">125</text>
+<text x="79.6" y="474" font-size="12" fill="#646A73" text-anchor="middle">一刀切$0.15</text>
+<text x="370.8" y="474" font-size="12" fill="#646A73" text-anchor="middle">仅20步上限</text>
+<text x="662.1" y="474" font-size="12" fill="#646A73" text-anchor="middle">分层软硬上限</text>
+<text x="953.3" y="474" font-size="12" fill="#646A73" text-anchor="middle">无上限80步</text>
+<text x="516.5" y="498" font-size="12" fill="#646A73" text-anchor="middle">预算治理策略档位</text>
+<polyline points="79.6,452 370.8,339.9 662.1,212 953.3,212" fill="none" stroke="#3370FF" stroke-width="2.5"/>
+<circle cx="79.6" cy="452" r="4" fill="#FFFFFF" stroke="#3370FF" stroke-width="2" data-role="series-point"/>
+<circle cx="370.8" cy="339.9" r="4" fill="#FFFFFF" stroke="#3370FF" stroke-width="2" data-role="series-point"/>
+<text x="370.8" y="361.9" font-size="12" fill="#245BDB" font-weight="bold" text-anchor="middle">46.7</text>
+<circle cx="662.1" cy="212" r="4" fill="#FFFFFF" stroke="#3370FF" stroke-width="2" data-role="series-point"/>
+<text x="662.1" y="200" font-size="12" fill="#245BDB" font-weight="bold" text-anchor="middle">100</text>
+<circle cx="953.3" cy="212" r="4" fill="#FFFFFF" stroke="#3370FF" stroke-width="2" data-role="series-point"/>
+<polyline points="79.6,329.1 370.8,212 662.1,212 953.3,212" fill="none" stroke="#34C724" stroke-width="2.5"/>
+<circle cx="79.6" cy="329.1" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<circle cx="370.8" cy="212" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<circle cx="662.1" cy="212" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<circle cx="953.3" cy="212" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<polyline points="79.6,438.3 370.8,429.4 662.1,442.2 953.3,353.1" fill="none" stroke="#F54A45" stroke-width="2.5"/>
+<circle cx="79.6" cy="438.3" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="87.6" y="428.3" font-size="12" fill="#D83931" font-weight="bold">5.7</text>
+<circle cx="370.8" cy="429.4" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="370.8" y="417.4" font-size="12" fill="#D83931" font-weight="bold" text-anchor="middle">9.4</text>
+<circle cx="662.1" cy="442.2" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="662.1" y="430.2" font-size="12" fill="#D83931" font-weight="bold" text-anchor="middle">4.1</text>
+<circle cx="953.3" cy="353.1" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="965.3" y="213" font-size="13" fill="#245BDB" font-weight="bold">复杂任务完成率 (%)</text>
+<text x="965.3" y="229" font-size="12" fill="#245BDB">100</text>
+<text x="965.3" y="250.5" font-size="13" fill="#2EA121" font-weight="bold">常规任务完成率 (%)</text>
+<text x="965.3" y="354.1" font-size="13" fill="#D83931" font-weight="bold">失控尾部占总账单 (%)</text>
+<text x="965.3" y="370.1" font-size="12" fill="#D83931">41.2</text>
+<text x="945.3" y="343.1" font-size="13" fill="#D83931" font-weight="bold" text-anchor="end">无上限：5% 失控吞掉 41.2% 账单</text>
+<text x="40" y="544" font-size="12" fill="#646A73" data-role="source">来源：12-budget-circuit-breaker/sim_circuit_breaker.py --scenario budget_caps</text>
+</svg>

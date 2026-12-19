@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 420" width="1200" height="420">
+<rect x="0" y="0" width="1200" height="420" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">无熔断时 5% 死循环吞掉 41.2% 账单，分层上限压至 4.1%</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">200 条混合任务（80% 常规、15% 复杂、5% 失控死循环）下四种预算策略的失控成本占比</text>
+<rect x="40" y="129.6" width="1120" height="46" rx="8" fill="#F0FBEF" stroke="#8EE085" stroke-width="1" data-role="callout"/>
+<rect x="40" y="129.6" width="4" height="46" rx="2" fill="#34C724"/>
+<text x="60" y="157.5" font-size="14" fill="#2EA121" font-weight="bold">结论：</text>
+<text x="114.4" y="157.5" font-size="14" fill="#1F2329">长尾死循环是最隐蔽的成本黑洞；双层软硬上限加进展检测降均价 41.5% 且零误杀。</text>
+<text x="183.6" y="218.5" font-size="14" fill="#1F2329" text-anchor="end">无硬上限（80步）</text>
+<rect x="197.6" y="199.6" width="962.4" height="28" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="197.6" y="199.6" width="619.7" height="28" rx="4" fill="#F54A45" data-role="bar"/>
+<text x="825.2" y="218.1" font-size="13" fill="#D83931" font-weight="bold">41.2%</text>
+<text x="882.6" y="218.1" font-size="13" fill="#646A73">· P99 单任务 $2.2900，均价 $0.2780</text>
+<text x="183.6" y="260.5" font-size="14" fill="#1F2329" text-anchor="end">仅设 20 步上限</text>
+<rect x="197.6" y="241.6" width="962.4" height="28" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="197.6" y="241.6" width="141.4" height="28" rx="4" fill="#FF8800" data-role="bar"/>
+<text x="346.9" y="260.1" font-size="13" fill="#D46B08" font-weight="bold">9.4%</text>
+<text x="394.4" y="260.1" font-size="13" fill="#646A73">· 复杂任务完成率跌至 46.7%</text>
+<text x="183.6" y="302.5" font-size="14" fill="#1F2329" text-anchor="end">一刀切 $0.15 上限</text>
+<rect x="197.6" y="283.6" width="962.4" height="28" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="197.6" y="283.6" width="85.7" height="28" rx="4" fill="#FF8800" data-role="bar"/>
+<text x="291.3" y="302.1" font-size="13" fill="#D46B08" font-weight="bold">5.7%</text>
+<text x="338.7" y="302.1" font-size="13" fill="#646A73">· 复杂任务 0% 完成，常规也误杀一半</text>
+<text x="183.6" y="344.5" font-size="14" fill="#1F2329" text-anchor="end">分层软硬上限加检测</text>
+<rect x="197.6" y="325.6" width="962.4" height="28" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="197.6" y="325.6" width="61.7" height="28" rx="4" fill="#34C724" data-role="bar"/>
+<text x="267.2" y="344.1" font-size="13" fill="#2EA121" font-weight="bold">4.1%</text>
+<text x="314.7" y="344.1" font-size="13" fill="#646A73">· 常规与复杂 100% 完成，P99 锁 $0.3261</text>
+<text x="40" y="396" font-size="12" fill="#646A73" data-role="source">来源：12-budget-circuit-breaker/sim_circuit_breaker.py --scenario budget_caps</text>
+</svg>

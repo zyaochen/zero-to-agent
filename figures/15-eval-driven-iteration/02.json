@@ -1,0 +1,15 @@
+{
+  "type": "table",
+  "title": "三层混合评分器拿下 0.974 Kappa 且省下 97.2% 评审费用",
+  "subtitle": "300 题混合回归集（50% 代码校验、25% 模式断言、25% 开放分析）下三种评分流水线实测对比",
+  "source": "来源：15-eval-driven-iteration/sim_eval_harness.py --scenario grader",
+  "columns": ["评分流水线", "一致度 Kappa", "误放行率", "单轮耗时", "300 题费用($)"],
+  "rows": [
+    ["纯人工专家评审", "0.948", "1.3%", {"text": "180.0 分", "tone": "risk"}, {"text": "450.00", "tone": "risk"}],
+    ["单快模型裁判", {"text": "0.775", "tone": "risk"}, {"text": "15.6%", "tone": "risk"}, "2.4 分", "0.26"],
+    ["三层混合评分器", {"text": "0.974", "tone": "good", "bold": true}, {"text": "2.6%", "tone": "good"}, {"text": "3.8 分", "tone": "main"}, {"text": "12.59", "tone": "good", "bold": true}]
+  ],
+  "highlight_row": 2,
+  "tone": "good",
+  "callout": {"label": "校准原则", "text": "能用代码断言绝不请模型打分；开放题用双模型交换位置去偏，并保留 10% 人工锚点抽检。", "tone": "main"}
+}

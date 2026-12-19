@@ -1,0 +1,61 @@
+{
+  "type": "layers",
+  "title": "四层记忆架构把高频上下文留 L1，长尾事实下沉至 L2 到 L4",
+  "subtitle": "Balanced 档 25 轮会话账本；L1 零额外 I/O 但每会话花费 $0.1062，L3 承载主要存储体量",
+  "source": "来源：07-memory-hierarchy/sim_memory_tiers.py --scenario tiers",
+  "layers": [
+    {
+      "name": "L1 工作记忆",
+      "note": "0 ms I/O",
+      "tone": "risk",
+      "items": [
+        {
+          "label": "16,000 Token 活跃窗",
+          "emph": true,
+          "tone": "risk"
+        },
+        "KV 缓存内计算",
+        "25 轮花费 $0.1062"
+      ]
+    },
+    {
+      "name": "L2 情景会话库",
+      "note": "P50 3.2 ms",
+      "tone": "contrast",
+      "items": [
+        "1,800 Token 注入",
+        "Redis 或 SQLite",
+        "万用户 4.0 GB"
+      ]
+    },
+    {
+      "name": "L3 语义长期库",
+      "note": "P50 18.5 ms",
+      "tone": "main",
+      "items": [
+        "1,200 Token 注入",
+        "向量加键值实体库",
+        "万用户 26.7 GB"
+      ]
+    },
+    {
+      "name": "L4 程序技能库",
+      "note": "P50 12.0 ms",
+      "tone": "good",
+      "items": [
+        "900 Token 注入",
+        "版本化操作手册",
+        "25 轮花费 $0.0050"
+      ]
+    }
+  ],
+  "side": {
+    "title": "成本梯度",
+    "items": [
+      "L1 成本占比 71.5%",
+      "L3 存量占比 70.2%",
+      "按频次冷热分层"
+    ],
+    "tone": "main"
+  }
+}

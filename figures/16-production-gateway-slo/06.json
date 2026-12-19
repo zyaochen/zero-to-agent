@@ -1,0 +1,51 @@
+{
+  "type": "compare",
+  "title": "只有 12 条清单全绿且 P0 归零的版本才准予生产放量",
+  "subtitle": "三轮发布候选在可用性、缓存命中率与回滚演练 RTO 上的自动化上线评审对比",
+  "source": "来源：16-production-gateway-slo/sim_prod_slo.py --scenario checklist",
+  "cards": [
+    {
+      "id": "①",
+      "title": "v1.0-rc1 初始构建",
+      "tone": "risk",
+      "icon": "✗",
+      "verdict": "NO-GO 拦截",
+      "rows": [
+        {"k": "清单通过数", "v": "8 / 12", "tone": "risk"},
+        {"k": "P0 阻断项", "v": "3 项", "tone": "risk"},
+        {"k": "模拟可用性", "v": "99.12%"},
+        {"k": "前缀缓存命中", "v": "41.0%"},
+        {"k": "回滚演练 RTO", "v": "22.0 分钟"}
+      ]
+    },
+    {
+      "id": "②",
+      "title": "v1.0-rc2 网关修复版",
+      "tone": "contrast",
+      "icon": "✗",
+      "verdict": "NO-GO 待收尾",
+      "rows": [
+        {"k": "清单通过数", "v": "10 / 12"},
+        {"k": "P0 阻断项", "v": "1 项", "tone": "risk"},
+        {"k": "模拟可用性", "v": "99.94%", "tone": "good"},
+        {"k": "前缀缓存命中", "v": "76.5%", "tone": "good"},
+        {"k": "回滚演练 RTO", "v": "9.5 分钟"}
+      ]
+    },
+    {
+      "id": "③",
+      "title": "v1.0-prod 生产就绪版",
+      "tone": "good",
+      "icon": "✓",
+      "primary": true,
+      "verdict": "GO 准予全量",
+      "rows": [
+        {"k": "清单通过数", "v": "12 / 12", "tone": "good"},
+        {"k": "P0 阻断项", "v": "0 项", "tone": "good"},
+        {"k": "模拟可用性", "v": "99.98%", "tone": "good"},
+        {"k": "前缀缓存命中", "v": "80.0%", "tone": "good"},
+        {"k": "回滚演练 RTO", "v": "3.2 分钟", "tone": "good"}
+      ]
+    }
+  ]
+}

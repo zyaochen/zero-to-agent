@@ -1,0 +1,45 @@
+{
+  "type": "tree",
+  "title": "四层 Trace 归因把 76.6% 线上故障剥离出模型层",
+  "subtitle": "500 条失败轨迹按自底向上顺序逐层拆解：检索、工具与提示合计占 76.6%，纯模型仅占 23.4%",
+  "source": "来源：14-trace-attribution/sim_trace_attr.py --scenario taxonomy",
+  "root": {
+    "label": "500 条失败轨迹根因",
+    "sub": "非模型层占 76.6%",
+    "tone": "main",
+    "children": [
+      {
+        "label": "检索层 28.0% (140 条)",
+        "sub": "召回率不足或文档陈旧",
+        "tone": "risk",
+        "children": [
+          {"label": "自动召回 97.1%", "sub": "朴素排障 68% 误怪模型"}
+        ]
+      },
+      {
+        "label": "工具层 26.4% (132 条)",
+        "sub": "超时、422 校验或 429 限流",
+        "tone": "contrast",
+        "children": [
+          {"label": "自动召回 98.5%", "sub": "朴素排障 42% 误怪模型"}
+        ]
+      },
+      {
+        "label": "提示与上下文 22.2% (111 条)",
+        "sub": "截断丢指令或规则冲突",
+        "tone": "contrast",
+        "children": [
+          {"label": "自动召回 95.5%", "sub": "朴素排障 74% 误怪模型"}
+        ]
+      },
+      {
+        "label": "模型推理层 23.4% (117 条)",
+        "sub": "证据齐备仍出现幻觉误判",
+        "tone": "good",
+        "children": [
+          {"label": "自动召回 98.3%", "sub": "最后一步才考虑换模型"}
+        ]
+      }
+    ]
+  }
+}

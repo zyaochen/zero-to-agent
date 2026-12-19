@@ -1,0 +1,33 @@
+{
+  "type": "bars",
+  "title": "评分准入加冲突消解把 90 天 Top-5 检索精度推升至 95.5%",
+  "subtitle": "每日 40 条候选连跑 90 天；全量直写堆积 3,600 条导致信噪比跌至 3.8%、精度仅 39.6%",
+  "source": "来源：07-memory-hierarchy/sim_memory_tiers.py --scenario write-gate",
+  "unit": "%",
+  "rows": [
+    {
+      "label": "评分准入 + 冲突消解（182 条）",
+      "value": 95.5,
+      "tone": "good",
+      "note": "SNR 73.6% / 抽取 $0.55"
+    },
+    {
+      "label": "LLM 抽取无去重（568 条）",
+      "value": 79.7,
+      "tone": "main",
+      "note": "SNR 23.8% / 抽取 $0.96"
+    },
+    {
+      "label": "关键词规则筛选（848 条）",
+      "value": 68.9,
+      "tone": "contrast",
+      "note": "SNR 14.5% / 零模型费"
+    },
+    {
+      "label": "全量直写无筛选（3,600 条）",
+      "value": 39.6,
+      "tone": "risk",
+      "note": "SNR 3.8% / 噪声 3,462 条"
+    }
+  ]
+}

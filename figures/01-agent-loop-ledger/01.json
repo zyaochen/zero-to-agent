@@ -1,0 +1,36 @@
+{
+  "type": "cycle",
+  "title": "最小运行循环在推理与工具观测间往复，终止闸门防失控",
+  "subtitle": "Agent 状态机每轮完成五步推进；红色闸门在派发副作用工具前拦截预算、步数、超时与死循环",
+  "source": "来源：AGT-01 状态机模型与 sim_loop.py",
+  "center": "append-only 消息账本",
+  "steps": [
+    {
+      "title": "消息组装",
+      "sub": "静态前缀 + 追加历史",
+      "tone": "base"
+    },
+    {
+      "title": "模型推理",
+      "sub": "命中 KV 缓存并解码",
+      "tone": "main",
+      "emph": true
+    },
+    {
+      "title": "终止闸门",
+      "sub": "步数/预算/超时/重复",
+      "tone": "risk",
+      "emph": true
+    },
+    {
+      "title": "工具派发",
+      "sub": "执行外部调用与计时",
+      "tone": "contrast"
+    },
+    {
+      "title": "观测追加",
+      "sub": "仅尾部写入保持缓存",
+      "tone": "good"
+    }
+  ]
+}

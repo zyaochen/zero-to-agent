@@ -1,0 +1,33 @@
+{
+  "type": "line",
+  "title": "单步失败率升至四成时，十二步任务成功率跌至七成三",
+  "subtitle": "每步允许最多重试 3 次（共 4 次尝试）；单步高通过率经 12 次串联乘方后产生陡峭悬崖",
+  "source": "来源：sim_tool_schema.py --scenario retry_amp --tier frontier --calls 12",
+  "x": {
+    "labels": ["0%", "5%", "10%", "20%", "30%", "40%"],
+    "title": "单次工具调用的校验失败概率 p_f"
+  },
+  "y": {
+    "title": "端到端通过率（%）",
+    "min": 65,
+    "max": 102
+  },
+  "series": [
+    {
+      "name": "单步 4 次内通过率",
+      "values": [100.0, 100.0, 100.0, 99.8, 99.2, 97.4],
+      "tone": "main",
+      "labels": true
+    },
+    {
+      "name": "12 步串联整任务成功率",
+      "values": [100.0, 100.0, 99.9, 98.1, 90.7, 73.3],
+      "tone": "risk",
+      "labels": true
+    }
+  ],
+  "notes": [
+    { "series": 1, "index": 4, "text": "p_f=30% 跌至 90.7%" },
+    { "series": 1, "index": 5, "text": "p_f=40% 跌至 73.3%" }
+  ]
+}

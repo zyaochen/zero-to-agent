@@ -1,0 +1,49 @@
+{
+  "type": "line",
+  "title": "M=30 重排加合并 Top-5 落在精度 94.8% 与低成本甜点区",
+  "subtitle": "Balanced 档端到端权衡：盲目注入 12 块（5,040 Token）费用翻倍至 $7.03，精度仅 86.1%",
+  "source": "来源：08-hybrid-retrieval-grounding/sim_retrieval.py --scenario budget",
+  "x": {
+    "title": "检索与注入配置",
+    "labels": [
+      "直出Top3",
+      "直出Top8",
+      "直出Top12",
+      "M20重排5",
+      "M30合并5",
+      "M100合并8"
+    ]
+  },
+  "y": {
+    "title": "溯源准确率（%）",
+    "min": 70.0,
+    "max": 100.0
+  },
+  "series": [
+    {
+      "name": "端到端溯源准确率 (%)",
+      "values": [
+        78.2,
+        85.4,
+        86.1,
+        91.6,
+        94.8,
+        95.6
+      ],
+      "tone": "good",
+      "labels": true
+    }
+  ],
+  "notes": [
+    {
+      "series": 0,
+      "index": 4,
+      "text": "甜点：$3.67 / 千次"
+    },
+    {
+      "series": 0,
+      "index": 2,
+      "text": "冗余：$7.03 / 千次"
+    }
+  ]
+}

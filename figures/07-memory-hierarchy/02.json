@@ -1,0 +1,99 @@
+{
+  "type": "graph",
+  "title": "写入准入闸门先滤闲聊再做冲突消解，将 90 天库体压小 95%",
+  "subtitle": "廉价前置过滤器拦截 70% 闲聊，再由抽取器判定 ADD、UPDATE、SUPERSEDE 或 NOOP",
+  "source": "来源：本文整理（对齐 AGT-07 长期记忆写入与冲突消解流水线）",
+  "stages": [
+    {
+      "name": "对话输入",
+      "nodes": [
+        {
+          "id": "utt",
+          "title": "会话轮次消息",
+          "sub": "日均 40 条候选",
+          "tone": "base"
+        }
+      ]
+    },
+    {
+      "name": "廉价预筛",
+      "nodes": [
+        {
+          "id": "flt",
+          "title": "规则与分类预筛",
+          "sub": "丢弃 70% 显性闲聊",
+          "tone": "good"
+        }
+      ]
+    },
+    {
+      "name": "抽取与检索",
+      "nodes": [
+        {
+          "id": "ext",
+          "title": "三元组事实抽取",
+          "sub": "附显著度与置信度",
+          "tone": "main"
+        },
+        {
+          "id": "sim",
+          "title": "召回旧记录比对",
+          "sub": "定位同实体旧事实",
+          "tone": "contrast"
+        }
+      ]
+    },
+    {
+      "name": "冲突消解动作",
+      "nodes": [
+        {
+          "id": "upsert",
+          "title": "ADD 与 UPDATE",
+          "sub": "新增或原地覆盖",
+          "tone": "good",
+          "emph": true
+        },
+        {
+          "id": "sup",
+          "title": "SUPERSEDE 归档",
+          "sub": "旧值打失效时间戳",
+          "tone": "main"
+        },
+        {
+          "id": "noop",
+          "title": "NOOP 丢弃",
+          "sub": "阻断重复与低质项",
+          "tone": "base"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "utt",
+      "to": "flt"
+    },
+    {
+      "from": "flt",
+      "to": "ext",
+      "tone": "main"
+    },
+    {
+      "from": "ext",
+      "to": "sim"
+    },
+    {
+      "from": "sim",
+      "to": "upsert",
+      "tone": "good"
+    },
+    {
+      "from": "sim",
+      "to": "sup"
+    },
+    {
+      "from": "sim",
+      "to": "noop"
+    }
+  ]
+}

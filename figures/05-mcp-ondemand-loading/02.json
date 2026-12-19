@@ -1,0 +1,57 @@
+{
+  "type": "line",
+  "title": "工具数增至 400 时选型准确率跌至 62%，窗口占掉 64%",
+  "subtitle": "Frontier 档（200k 窗口，单工具 320 Token）：干扰项膨胀同步推高上下文占比并压缩选型精度",
+  "source": "来源：05-mcp-ondemand-loading/sim_mcp_loader.py --scenario explosion",
+  "x": {
+    "title": "全量预挂载 MCP 工具数",
+    "labels": [
+      "10",
+      "30",
+      "60",
+      "120",
+      "240",
+      "400"
+    ]
+  },
+  "y": {
+    "title": "百分比（%）",
+    "min": 0.0,
+    "max": 105.0
+  },
+  "series": [
+    {
+      "name": "Top-1 选型准确率",
+      "values": [
+        96.3,
+        95.8,
+        94.9,
+        92.6,
+        84.5,
+        62.1
+      ],
+      "tone": "main",
+      "labels": true
+    },
+    {
+      "name": "Schema 占 200k 窗口比",
+      "values": [
+        1.6,
+        4.8,
+        9.6,
+        19.2,
+        38.4,
+        64.0
+      ],
+      "tone": "risk",
+      "labels": true
+    }
+  ],
+  "notes": [
+    {
+      "series": 0,
+      "index": 5,
+      "text": "跌破 65% 可用线"
+    }
+  ]
+}

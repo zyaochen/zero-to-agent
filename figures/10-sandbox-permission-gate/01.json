@@ -1,0 +1,45 @@
+{
+  "type": "graph",
+  "title": "确定性策略引擎在模型输出与宿主机之间筑起三道硬闸",
+  "subtitle": "所有工具调用必须依次经过词法路径解析、四级权限矩阵裁决与隔离沙箱执行，绝不信任自然语言提示约束",
+  "source": "来源：AGT-10 沙箱与权限审批架构整理",
+  "stages": [
+    {
+      "name": "模型决策输出",
+      "nodes": [
+        {"id": "llm", "title": "模型工具调用", "sub": "不可信参数载荷", "tone": "contrast"}
+      ]
+    },
+    {
+      "name": "确定性策略闸",
+      "nodes": [
+        {"id": "ast", "title": "词法路径解析器", "sub": "禁拼接查越界", "tone": "main", "emph": true},
+        {"id": "tier", "title": "四级权限矩阵", "sub": "L0/L1/L2/L3 分级", "tone": "main"}
+      ]
+    },
+    {
+      "name": "执行与审批分流",
+      "nodes": [
+        {"id": "sb", "title": "隔离沙箱执行", "sub": "L0/L1 自动放行", "tone": "good", "emph": true},
+        {"id": "gate", "title": "人工审批门", "sub": "L2 摘要确认", "tone": "contrast"},
+        {"id": "deny", "title": "确定性硬拦截", "sub": "L3 零逃逸阻断", "tone": "risk"}
+      ]
+    },
+    {
+      "name": "审计与回执",
+      "nodes": [
+        {"id": "audit", "title": "不可变审计日志", "sub": "记录哈希与批准人", "tone": "base"}
+      ]
+    }
+  ],
+  "edges": [
+    {"from": "llm", "to": "ast", "weight": "heavy"},
+    {"from": "ast", "to": "tier"},
+    {"from": "tier", "to": "sb", "tone": "good", "weight": "heavy"},
+    {"from": "tier", "to": "gate", "tone": "contrast"},
+    {"from": "tier", "to": "deny", "tone": "risk"},
+    {"from": "gate", "to": "sb", "dashed": true},
+    {"from": "sb", "to": "audit"},
+    {"from": "deny", "to": "audit", "tone": "risk", "dashed": true}
+  ]
+}

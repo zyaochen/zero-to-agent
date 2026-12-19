@@ -1,0 +1,34 @@
+{
+  "type": "bars",
+  "title": "滑窗逐轮击穿前缀缓存，六十轮费用冲至结构化压缩三倍",
+  "subtitle": "Frontier 档位 60 轮长程任务（每轮增 2.8k tok，可用窗口 160k）；滑窗命中率跌至 26.8%",
+  "source": "来源：sim_compaction.py --scenario strategies --tier frontier --turns 60",
+  "unit": " 美元",
+  "rows": [
+    {
+      "label": "滑动窗口（48k 上限 · 命中 26.8%）",
+      "value": 5.9889,
+      "tone": "risk"
+    },
+    {
+      "label": "完全不压缩（172k 溢出 · 命中 97.3%）",
+      "value": 2.3847,
+      "tone": "contrast"
+    },
+    {
+      "label": "分层观测外置（命中 95.3% · 保真 97.8%）",
+      "value": 2.0532,
+      "tone": "good"
+    },
+    {
+      "label": "结构化检查点（命中 95.4% · 保真 93.1%）",
+      "value": 2.0013,
+      "tone": "main"
+    },
+    {
+      "label": "自由文本摘要（命中 95.4% · 保真 76.0%）",
+      "value": 1.8822,
+      "tone": "base"
+    }
+  ]
+}

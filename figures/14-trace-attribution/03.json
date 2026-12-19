@@ -1,0 +1,51 @@
+{
+  "type": "timeline",
+  "title": "串行多工具巡检的 48.9 秒里非模型耗时占去 57.8%",
+  "subtitle": "5 轮串行多工具任务关键路径拆解：模型 42.2%（20.6s），外部工具 49.1%（24.0s），检索与排队 8.7%",
+  "source": "来源：14-trace-attribution/sim_trace_attr.py --scenario latency_cost",
+  "axis": {
+    "min": 0,
+    "max": 50,
+    "ticks": [0, 10, 20, 30, 40, 50],
+    "unit": "s"
+  },
+  "lanes": [
+    {
+      "label": "模型推理",
+      "spans": [
+        {"start": 0, "end": 4.1, "text": "T1", "tone": "main"},
+        {"start": 10.2, "end": 14.3, "text": "T2", "tone": "main"},
+        {"start": 20.5, "end": 24.6, "text": "T3", "tone": "main"},
+        {"start": 30.8, "end": 34.9, "text": "T4", "tone": "main"},
+        {"start": 44.7, "end": 48.9, "text": "T5", "tone": "main"}
+      ]
+    },
+    {
+      "label": "工具 I/O",
+      "spans": [
+        {"start": 4.9, "end": 9.7, "text": "查库 4.8s", "tone": "risk"},
+        {"start": 14.3, "end": 19.7, "text": "查日志 5.4s", "tone": "risk"},
+        {"start": 24.6, "end": 30.0, "text": "调接口 5.4s", "tone": "risk"},
+        {"start": 34.9, "end": 43.3, "text": "执行校验 8.4s", "tone": "risk", "emph": true}
+      ]
+    },
+    {
+      "label": "检索与排队",
+      "spans": [
+        {"start": 4.1, "end": 4.9, "text": "检索", "tone": "contrast"},
+        {"start": 9.7, "end": 10.2, "text": "排队", "tone": "base"},
+        {"start": 19.7, "end": 20.5, "text": "排队", "tone": "base"},
+        {"start": 30.0, "end": 30.8, "text": "排队", "tone": "base"},
+        {"start": 43.3, "end": 44.7, "text": "聚合", "tone": "contrast"}
+      ]
+    }
+  ],
+  "markers": [
+    {"at": 48.9, "label": "总耗时 48.9s", "tone": "risk"}
+  ],
+  "legend": [
+    {"label": "模型推理 42.2%", "tone": "main"},
+    {"label": "工具 I/O 49.1%", "tone": "risk"},
+    {"label": "检索与排队 8.7%", "tone": "contrast"}
+  ]
+}

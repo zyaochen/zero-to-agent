@@ -1,0 +1,39 @@
+{
+  "type": "line",
+  "title": "过载时双轨背压把短任务 P99 等待压至 13.1 秒",
+  "subtitle": "8 节点池（70% 短任务与 30% 重任务混跑）下三种队列策略的短任务 P99 排队等待时长",
+  "source": "来源：13-async-long-tasks/sim_async_tasks.py --scenario backpressure",
+  "x": {
+    "labels": ["8 任务/分", "12 任务/分", "16 任务/分"],
+    "title": "系统到达率（理论饱和容量 13.6 任务/分）"
+  },
+  "y": {
+    "title": "短任务 P99 等待",
+    "unit": " s",
+    "min": 0
+  },
+  "series": [
+    {
+      "name": "无界 FIFO 队列",
+      "values": [32.4, 35.7, 149.2],
+      "tone": "risk",
+      "area": true,
+      "labels": true
+    },
+    {
+      "name": "有界尾部丢弃 Q=24",
+      "values": [32.4, 35.7, 111.6],
+      "tone": "contrast",
+      "labels": true
+    },
+    {
+      "name": "双轨优先背压 Q=24",
+      "values": [1.4, 10.0, 13.1],
+      "tone": "good",
+      "labels": true
+    }
+  ],
+  "notes": [
+    {"series": 0, "index": 2, "text": "队列堆积至 42"}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "type": "bars",
+  "title": "事件流推送较 5 秒轮询省下 98.6% 通知成本",
+  "subtitle": "300 秒后台构建任务在 Frontier 档位下的总通知费用（美元），对比五种状态感知策略",
+  "source": "来源：13-async-long-tasks/sim_async_tasks.py --scenario polling",
+  "unit": "$",
+  "rows": [
+    {"label": "固定 5 秒轮询", "value": 0.5729, "tone": "risk", "note": "60 轮空查，浪费 24,000 词元"},
+    {"label": "固定 30 秒轮询", "value": 0.0719, "tone": "contrast", "note": "10 轮空查，感知延迟 15.0 秒"},
+    {"label": "指数退避 5-60 秒", "value": 0.0581, "tone": "contrast", "note": "8 轮空查，感知延迟 30.0 秒"},
+    {"label": "同步阻塞死等", "value": 0.0077, "tone": "base", "note": "主循环槽位被独占 300 秒"},
+    {"label": "事件流 SSE 推送", "value": 0.0077, "tone": "good", "note": "0 浪费词元，槽位仅占 0.8 秒"}
+  ]
+}

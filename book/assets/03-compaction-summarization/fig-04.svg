@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 568" width="1200" height="568">
+<rect x="0" y="0" width="1200" height="568" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">自由摘要六代后精确标识跌破一成，外置台账守住八成八</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">追踪文件路径、行号与错误码等精确标识符在 0 至 6 轮递归压缩后的留存率</text>
+<text x="40" y="140" font-size="12" fill="#646A73">精确标识符留存率（%）</text>
+<line x1="79.6" y1="452" x2="911.5" y2="452" stroke="#C9CDD4" stroke-width="1"/>
+<text x="69.6" y="456" font-size="12" fill="#646A73" text-anchor="end">0</text>
+<line x1="79.6" y1="392" x2="911.5" y2="392" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="396" font-size="12" fill="#646A73" text-anchor="end">25</text>
+<line x1="79.6" y1="332" x2="911.5" y2="332" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="336" font-size="12" fill="#646A73" text-anchor="end">50</text>
+<line x1="79.6" y1="272" x2="911.5" y2="272" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="276" font-size="12" fill="#646A73" text-anchor="end">75</text>
+<line x1="79.6" y1="212" x2="911.5" y2="212" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="216" font-size="12" fill="#646A73" text-anchor="end">100</text>
+<line x1="79.6" y1="152" x2="911.5" y2="152" stroke="#EFF0F1" stroke-width="1"/>
+<text x="69.6" y="156" font-size="12" fill="#646A73" text-anchor="end">125</text>
+<text x="79.6" y="474" font-size="12" fill="#646A73" text-anchor="middle">0代</text>
+<text x="218.2" y="474" font-size="12" fill="#646A73" text-anchor="middle">1代</text>
+<text x="356.9" y="474" font-size="12" fill="#646A73" text-anchor="middle">2代</text>
+<text x="495.5" y="474" font-size="12" fill="#646A73" text-anchor="middle">3代</text>
+<text x="634.2" y="474" font-size="12" fill="#646A73" text-anchor="middle">4代</text>
+<text x="772.8" y="474" font-size="12" fill="#646A73" text-anchor="middle">5代</text>
+<text x="911.5" y="474" font-size="12" fill="#646A73" text-anchor="middle">6代</text>
+<text x="495.5" y="498" font-size="12" fill="#646A73" text-anchor="middle">历史经历的递归压缩代数 G</text>
+<polyline points="79.6,212 218.2,216.8 356.9,221.6 495.5,226.2 634.2,230.7 772.8,235 911.5,239.4" fill="none" stroke="#34C724" stroke-width="2.5"/>
+<circle cx="79.6" cy="212" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<text x="87.6" y="202" font-size="12" fill="#2EA121" font-weight="bold">100</text>
+<circle cx="218.2" cy="216.8" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<text x="218.2" y="204.8" font-size="12" fill="#2EA121" font-weight="bold" text-anchor="middle">98</text>
+<circle cx="356.9" cy="221.6" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<text x="356.9" y="209.6" font-size="12" fill="#2EA121" font-weight="bold" text-anchor="middle">96</text>
+<circle cx="495.5" cy="226.2" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<text x="495.5" y="214.2" font-size="12" fill="#2EA121" font-weight="bold" text-anchor="middle">94.1</text>
+<circle cx="634.2" cy="230.7" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<text x="634.2" y="218.7" font-size="12" fill="#2EA121" font-weight="bold" text-anchor="middle">92.2</text>
+<circle cx="772.8" cy="235" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<text x="772.8" y="223" font-size="12" fill="#2EA121" font-weight="bold" text-anchor="middle">90.4</text>
+<circle cx="911.5" cy="239.4" r="4" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="series-point"/>
+<polyline points="79.6,212 218.2,233.6 356.9,253.3 495.5,271 634.2,287.4 772.8,302.2 911.5,315.7" fill="none" stroke="#BBBFC4" stroke-width="2.5"/>
+<circle cx="79.6" cy="212" r="4" fill="#FFFFFF" stroke="#BBBFC4" stroke-width="2" data-role="series-point"/>
+<circle cx="218.2" cy="233.6" r="4" fill="#FFFFFF" stroke="#BBBFC4" stroke-width="2" data-role="series-point"/>
+<text x="218.2" y="255.6" font-size="12" fill="#646A73" font-weight="bold" text-anchor="middle">91</text>
+<circle cx="356.9" cy="253.3" r="4" fill="#FFFFFF" stroke="#BBBFC4" stroke-width="2" data-role="series-point"/>
+<text x="356.9" y="241.3" font-size="12" fill="#646A73" font-weight="bold" text-anchor="middle">82.8</text>
+<circle cx="495.5" cy="271" r="4" fill="#FFFFFF" stroke="#BBBFC4" stroke-width="2" data-role="series-point"/>
+<text x="495.5" y="259" font-size="12" fill="#646A73" font-weight="bold" text-anchor="middle">75.4</text>
+<circle cx="634.2" cy="287.4" r="4" fill="#FFFFFF" stroke="#BBBFC4" stroke-width="2" data-role="series-point"/>
+<text x="634.2" y="275.4" font-size="12" fill="#646A73" font-weight="bold" text-anchor="middle">68.6</text>
+<circle cx="772.8" cy="302.2" r="4" fill="#FFFFFF" stroke="#BBBFC4" stroke-width="2" data-role="series-point"/>
+<text x="772.8" y="290.2" font-size="12" fill="#646A73" font-weight="bold" text-anchor="middle">62.4</text>
+<circle cx="911.5" cy="315.7" r="4" fill="#FFFFFF" stroke="#BBBFC4" stroke-width="2" data-role="series-point"/>
+<polyline points="79.6,212 218.2,288.8 356.9,341.1 495.5,376.6 634.2,400.6 772.8,417.2 911.5,428.2" fill="none" stroke="#F54A45" stroke-width="2.5"/>
+<circle cx="79.6" cy="212" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<circle cx="218.2" cy="288.8" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="218.2" y="310.8" font-size="12" fill="#D83931" font-weight="bold" text-anchor="middle">68</text>
+<circle cx="356.9" cy="341.1" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="356.9" y="363.1" font-size="12" fill="#D83931" font-weight="bold" text-anchor="middle">46.2</text>
+<circle cx="495.5" cy="376.6" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="495.5" y="364.6" font-size="12" fill="#D83931" font-weight="bold" text-anchor="middle">31.4</text>
+<circle cx="634.2" cy="400.6" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="634.2" y="388.6" font-size="12" fill="#D83931" font-weight="bold" text-anchor="middle">21.4</text>
+<circle cx="772.8" cy="417.2" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="772.8" y="405.2" font-size="12" fill="#D83931" font-weight="bold" text-anchor="middle">14.5</text>
+<circle cx="911.5" cy="428.2" r="4" fill="#FFFFFF" stroke="#F54A45" stroke-width="2" data-role="series-point"/>
+<text x="923.5" y="240.4" font-size="13" fill="#2EA121" font-weight="bold">结构化 + 外置台账（98%/代）</text>
+<text x="923.5" y="256.4" font-size="12" fill="#2EA121">88.6</text>
+<text x="923.5" y="316.7" font-size="13" fill="#646A73" font-weight="bold">结构化字段合并（91%/代）</text>
+<text x="923.5" y="332.7" font-size="12" fill="#646A73">56.8</text>
+<text x="923.5" y="429.2" font-size="13" fill="#D83931" font-weight="bold">自由文本递归摘要（68%/代）</text>
+<text x="923.5" y="445.2" font-size="12" fill="#D83931">9.9</text>
+<text x="903.5" y="448.2" font-size="13" fill="#D83931" font-weight="bold" text-anchor="end">6 代仅剩 9.9%</text>
+<text x="40" y="544" font-size="12" fill="#646A73" data-role="source">来源：sim_compaction.py --scenario distortion</text>
+</svg>

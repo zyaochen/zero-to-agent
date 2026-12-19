@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;Source Han Sans SC&quot;, Helvetica, Arial, sans-serif" viewBox="0 0 1200 488" width="1200" height="488">
+<rect x="0" y="0" width="1200" height="488" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">微虚机快照仅占 0.53% 墙钟，却把隔离度拉到内核级满分</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">50 轮 Balanced 档编程任务下四类沙箱运行时的冷启动、内存开销、64 GiB 节点密度与耗时占比</text>
+<rect x="40" y="128" width="1120" height="296" rx="12" fill="#FFFFFF" stroke="#DEE0E3" stroke-width="1" data-role="table"/>
+<rect x="41" y="129" width="1118" height="43" rx="11" fill="#F5F6F7"/>
+<rect x="41" y="160" width="1118" height="12" fill="#F5F6F7"/>
+<rect x="947.6" y="129" width="211.4" height="294" rx="11" fill="#F0FBEF"/>
+<rect x="947.6" y="129" width="11" height="11" fill="#F0FBEF"/>
+<rect x="947.6" y="412" width="11" height="11" fill="#F0FBEF"/>
+<rect x="947.6" y="129" width="211.4" height="43" rx="11" fill="#E4FAE1"/>
+<rect x="947.6" y="129" width="11" height="11" fill="#E4FAE1"/>
+<rect x="947.6" y="161" width="11" height="11" fill="#E4FAE1"/>
+<rect x="1148" y="161" width="11" height="11" fill="#E4FAE1"/>
+<line x1="40" y1="172" x2="1160" y2="172" stroke="#DEE0E3" stroke-width="1"/>
+<line x1="41" y1="214" x2="1159" y2="214" stroke="#EFF0F1" stroke-width="1"/>
+<line x1="41" y1="256" x2="1159" y2="256" stroke="#EFF0F1" stroke-width="1"/>
+<line x1="41" y1="298" x2="1159" y2="298" stroke="#EFF0F1" stroke-width="1"/>
+<line x1="41" y1="340" x2="1159" y2="340" stroke="#EFF0F1" stroke-width="1"/>
+<line x1="41" y1="382" x2="1159" y2="382" stroke="#EFF0F1" stroke-width="1"/>
+<line x1="947.6" y1="129" x2="947.6" y2="423" stroke="#8EE085" stroke-width="1"/>
+<rect x="40" y="128" width="1120" height="296" rx="12" fill="none" stroke="#DEE0E3" stroke-width="1"/>
+<text x="58" y="155" font-size="14" fill="#1F2329" font-weight="bold">指标</text>
+<text x="315.5" y="155" font-size="14" fill="#1F2329" font-weight="bold">宿主机进程</text>
+<text x="528" y="155" font-size="14" fill="#1F2329" font-weight="bold">OS 轻量沙箱</text>
+<text x="753.1" y="155" font-size="14" fill="#1F2329" font-weight="bold">无特权容器</text>
+<text x="965.6" y="155" font-size="14" fill="#2EA121" font-weight="bold">微虚机快照</text>
+<text x="58" y="197.9" font-size="14" fill="#1F2329">冷启动耗时</text>
+<text x="315.5" y="197.9" font-size="14" fill="#1F2329">4.0 ms</text>
+<text x="528" y="197.9" font-size="14" fill="#1F2329">18.0 ms</text>
+<text x="753.1" y="197.9" font-size="14" fill="#D46B08" font-weight="bold">420.0 ms</text>
+<text x="965.6" y="197.9" font-size="14" fill="#2EA121" font-weight="bold">95.0 ms</text>
+<text x="58" y="239.9" font-size="14" fill="#1F2329">每实例内存开销</text>
+<text x="315.5" y="239.9" font-size="14" fill="#1F2329">16.0 MB</text>
+<text x="528" y="239.9" font-size="14" fill="#1F2329">48.0 MB</text>
+<text x="753.1" y="239.9" font-size="14" fill="#1F2329">192.0 MB</text>
+<text x="965.6" y="239.9" font-size="14" fill="#2EA121" font-weight="bold">320.0 MB</text>
+<text x="58" y="281.9" font-size="14" fill="#1F2329">64 GiB 并发密度</text>
+<text x="315.5" y="281.9" font-size="14" fill="#1F2329">204 路</text>
+<text x="528" y="281.9" font-size="14" fill="#1F2329">183 路</text>
+<text x="753.1" y="281.9" font-size="14" fill="#1F2329">124 路</text>
+<text x="965.6" y="281.9" font-size="14" fill="#2EA121" font-weight="bold">96 路</text>
+<text x="58" y="323.9" font-size="14" fill="#1F2329">隔离强度评分</text>
+<text x="315.5" y="323.9" font-size="14" fill="#D83931" font-weight="bold">1 / 5</text>
+<text x="528" y="323.9" font-size="14" fill="#1F2329">3 / 5</text>
+<text x="753.1" y="323.9" font-size="14" fill="#1F2329">4 / 5</text>
+<text x="965.6" y="323.9" font-size="14" fill="#2EA121" font-weight="bold">5 / 5</text>
+<text x="58" y="365.9" font-size="14" fill="#1F2329">50 轮总墙钟</text>
+<text x="315.5" y="365.9" font-size="14" fill="#1F2329">277.37 s</text>
+<text x="528" y="365.9" font-size="14" fill="#1F2329">277.68 s</text>
+<text x="753.1" y="365.9" font-size="14" fill="#1F2329">280.87 s</text>
+<text x="965.6" y="365.9" font-size="14" fill="#2EA121" font-weight="bold">278.73 s</text>
+<text x="58" y="407.9" font-size="14" fill="#1F2329">沙箱耗时占比</text>
+<text x="315.5" y="407.9" font-size="14" fill="#1F2329">0.04%</text>
+<text x="528" y="407.9" font-size="14" fill="#1F2329">0.15%</text>
+<text x="753.1" y="407.9" font-size="14" fill="#1F2329">1.28%</text>
+<text x="965.6" y="407.9" font-size="14" fill="#2EA121" font-weight="bold">0.53%</text>
+<text x="40" y="464" font-size="12" fill="#646A73" data-role="source">来源：10-sandbox-permission-gate/sim_sandbox_gate.py --scenario sandbox</text>
+</svg>

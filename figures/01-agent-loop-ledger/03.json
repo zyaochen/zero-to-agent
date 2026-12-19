@@ -1,0 +1,35 @@
+{
+  "type": "bars",
+  "title": "十五轮任务跨档位拆账，热缓存把全档位成本压低四分之三",
+  "subtitle": "固定 15 轮（初始 6.6k，每轮增 2.22k）；Frontier 热跑 $0.280，自建 MoE 低至 $0.019",
+  "source": "来源：sim_loop.py --scenario tiers --turns 15",
+  "unit": " 美元",
+  "series": [
+    {
+      "name": "冷预填充费用",
+      "tone": "risk"
+    },
+    {
+      "name": "热缓存费用",
+      "tone": "main"
+    }
+  ],
+  "rows": [
+    {
+      "label": "Frontier 旗舰",
+      "values": [1.0908, 0.2800]
+    },
+    {
+      "label": "Balanced 主力",
+      "values": [0.3636, 0.0933]
+    },
+    {
+      "label": "Fast 路由",
+      "values": [0.0909, 0.0233]
+    },
+    {
+      "label": "自建 35B MoE",
+      "values": [0.0643, 0.0193]
+    }
+  ]
+}
